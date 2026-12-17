@@ -1,0 +1,1169 @@
+{
+  "scope": "Installed Python wheels on the recorded development host; native libraries and models are reviewed separately in docs/LICENSES.md",
+  "packages": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.7",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/fastapi/annotated-doc",
+        "Documentation, https://github.com/fastapi/annotated-doc",
+        "Repository, https://github.com/fastapi/annotated-doc",
+        "Issues, https://github.com/fastapi/annotated-doc/issues",
+        "Changelog, https://github.com/fastapi/annotated-doc/release-notes.md"
+      ],
+      "license_files_in_distribution": [
+        "annotated_doc-0.0.7.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/annotated-types/annotated-types",
+        "Source, https://github.com/annotated-types/annotated-types",
+        "Changelog, https://github.com/annotated-types/annotated-types/releases"
+      ],
+      "license_files_in_distribution": [
+        "annotated_types-0.8.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "anyio",
+      "version": "4.16.0",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Documentation, https://anyio.readthedocs.io/en/latest/",
+        "Changelog, https://anyio.readthedocs.io/en/stable/versionhistory.html",
+        "Source code, https://github.com/agronholm/anyio",
+        "Issue tracker, https://github.com/agronholm/anyio/issues"
+      ],
+      "license_files_in_distribution": [
+        "anyio-4.16.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "audioop-lts",
+      "version": "0.2.2",
+      "declared_license": "PSF-2.0",
+      "project_urls": [
+        "github, https://github.com/AbstractUmbra/audioop",
+        "homepage, https://github.com/AbstractUmbra/audioop",
+        "issues, https://github.com/AbstractUmbra/audioop/issues",
+        "funding, https://github.com/sponsors/AbstractUmbra"
+      ],
+      "license_files_in_distribution": [
+        "audioop_lts-0.2.2.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "av",
+      "version": "18.1.1",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Bug Tracker, https://github.com/PyAV-Org/PyAV/issues",
+        "Source Code, https://github.com/PyAV-Org/PyAV",
+        "homepage, https://pyav.basswood.io"
+      ],
+      "license_files_in_distribution": [
+        "av-18.1.1.dist-info/licenses/AUTHORS.py",
+        "av-18.1.1.dist-info/licenses/AUTHORS.rst",
+        "av-18.1.1.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "brotli",
+      "version": "1.2.1",
+      "declared_license": "MIT",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "brotli-1.2.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "declared_license": "Mozilla Public License 2.0 (MPL 2.0)",
+      "project_urls": [
+        "Source, https://github.com/certifi/python-certifi"
+      ],
+      "license_files_in_distribution": [
+        "certifi-2026.11.20.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1",
+      "declared_license": "MIT-0",
+      "project_urls": [
+        "Documentation, https://cffi.readthedocs.io/",
+        "Changelog, https://cffi.readthedocs.io/en/latest/whatsnew.html",
+        "Download, https://github.com/python-cffi/cffi/releases",
+        "Contact, https://groups.google.com/forum/#!forum/python-cffi",
+        "Source Code, https://github.com/python-cffi/cffi",
+        "Issue Tracker, https://github.com/python-cffi/cffi/issues"
+      ],
+      "license_files_in_distribution": [
+        "cffi-2.1.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Changelog, https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md",
+        "Documentation, https://charset-normalizer.readthedocs.io/",
+        "Code, https://github.com/jawah/charset_normalizer",
+        "Issue tracker, https://github.com/jawah/charset_normalizer/issues"
+      ],
+      "license_files_in_distribution": [
+        "charset_normalizer-3.5.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "click",
+      "version": "8.5.1",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Changes, https://click.palletsprojects.com/page/changes/",
+        "Chat, https://discord.gg/pallets",
+        "Documentation, https://click.palletsprojects.com/",
+        "Donate, https://palletsprojects.com/donate",
+        "Source, https://github.com/pallets/click/"
+      ],
+      "license_files_in_distribution": [
+        "click-8.5.1.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.3",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Homepage, https://github.com/cloudpipe/cloudpickle"
+      ],
+      "license_files_in_distribution": [
+        "cloudpickle-3.1.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "ctranslate2",
+      "version": "4.9.2",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Documentation, https://opennmt.net/CTranslate2",
+        "Forum, https://forum.opennmt.net",
+        "Gitter, https://gitter.im/OpenNMT/CTranslate2",
+        "Source, https://github.com/OpenNMT/CTranslate2"
+      ],
+      "license_files_in_distribution": []
+    },
+    {
+      "name": "decorator",
+      "version": "5.3.2",
+      "declared_license": "BSD-2-Clause",
+      "project_urls": [
+        "Homepage, https://github.com/micheles/decorator",
+        "Repository, https://github.com/micheles/decorator"
+      ],
+      "license_files_in_distribution": [
+        "decorator-5.3.2.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "fastapi",
+      "version": "0.165.2",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/fastapi/fastapi",
+        "Documentation, https://fastapi.tiangolo.com/",
+        "Repository, https://github.com/fastapi/fastapi",
+        "Issues, https://github.com/fastapi/fastapi/issues",
+        "Changelog, https://fastapi.tiangolo.com/release-notes/"
+      ],
+      "license_files_in_distribution": [
+        "fastapi-0.165.2.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "faster-whisper",
+      "version": "1.2.1",
+      "declared_license": "MIT License",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "faster_whisper-1.2.1.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "filelock",
+      "version": "4.3.3",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Changelog, https://py-filelock.readthedocs.io/en/latest/changelog.html",
+        "Documentation, https://py-filelock.readthedocs.io",
+        "Homepage, https://github.com/tox-dev/filelock",
+        "Source, https://github.com/tox-dev/filelock",
+        "Tracker, https://github.com/tox-dev/filelock/issues"
+      ],
+      "license_files_in_distribution": [
+        "filelock-4.3.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "flatbuffers",
+      "version": "25.12.19",
+      "declared_license": "Apache Software License",
+      "project_urls": [
+        "Documentation, https://google.github.io/flatbuffers/",
+        "Source, https://github.com/google/flatbuffers"
+      ],
+      "license_files_in_distribution": []
+    },
+    {
+      "name": "fsspec",
+      "version": "2026.9.0",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Changelog, https://filesystem-spec.readthedocs.io/en/latest/changelog.html",
+        "Documentation, https://filesystem-spec.readthedocs.io/en/latest/",
+        "Homepage, https://github.com/fsspec/filesystem_spec"
+      ],
+      "license_files_in_distribution": [
+        "fsspec-2026.9.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "gradio",
+      "version": "6.33.0",
+      "declared_license": "Apache-2.0",
+      "project_urls": [
+        "Homepage, https://github.com/gradio-app/gradio"
+      ],
+      "license_files_in_distribution": [
+        "gradio-6.33.0.dist-info/licenses/LICENSE",
+        "gradio/_vendor/licenses/aiofiles.LICENSE",
+        "gradio/_vendor/licenses/aiofiles.NOTICE",
+        "gradio/_vendor/licenses/ffmpy.LICENSE",
+        "gradio/templates/node/build/node_modules/eventemitter3/LICENSE",
+        "gradio/templates/node/build/node_modules/follow-redirects/LICENSE",
+        "gradio/templates/node/build/node_modules/http-proxy/LICENSE",
+        "gradio/templates/node/build/node_modules/requires-port/LICENSE"
+      ]
+    },
+    {
+      "name": "gradio_client",
+      "version": "2.7.2",
+      "declared_license": "Apache-2.0",
+      "project_urls": [
+        "Homepage, https://github.com/gradio-app/gradio"
+      ],
+      "license_files_in_distribution": []
+    },
+    {
+      "name": "groovy",
+      "version": "0.1.2",
+      "declared_license": "MIT License",
+      "project_urls": [
+        "homepage, https://github.com/gradio-app/groovy",
+        "repository, https://github.com/gradio-app/groovy"
+      ],
+      "license_files_in_distribution": [
+        "groovy-0.1.2.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0",
+      "declared_license": "MIT License",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "h11-0.16.0.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "hf-gradio",
+      "version": "0.4.1",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/gradio-app/hf-gradio#"
+      ],
+      "license_files_in_distribution": [
+        "hf_gradio-0.4.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "hf-xet",
+      "version": "1.8.0",
+      "declared_license": "Apache-2.0",
+      "project_urls": [
+        "Documentation, https://huggingface.co/docs/hub/xet/index",
+        "Homepage, https://github.com/huggingface/xet-core",
+        "Issues, https://github.com/huggingface/xet-core/issues",
+        "Repository, https://github.com/huggingface/xet-core.git"
+      ],
+      "license_files_in_distribution": [
+        "hf_xet-1.8.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "httpcore",
+      "version": "1.0.9",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Documentation, https://www.encode.io/httpcore",
+        "Homepage, https://www.encode.io/httpcore/",
+        "Source, https://github.com/encode/httpcore"
+      ],
+      "license_files_in_distribution": [
+        "httpcore-1.0.9.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "httpcore2",
+      "version": "2.18.1",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpcore2/CHANGELOG.md",
+        "Homepage, https://github.com/pydantic/httpx2",
+        "Source, https://github.com/pydantic/httpx2/blob/main/src/httpcore2"
+      ],
+      "license_files_in_distribution": [
+        "httpcore2-2.18.1.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "httpx",
+      "version": "0.29.0",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Changelog, https://github.com/encode/httpx/blob/master/CHANGELOG.md",
+        "Documentation, https://www.python-httpx.org",
+        "Homepage, https://github.com/encode/httpx",
+        "Source, https://github.com/encode/httpx"
+      ],
+      "license_files_in_distribution": [
+        "httpx-0.29.0.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "httpx2",
+      "version": "2.18.1",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpx2/CHANGELOG.md",
+        "Homepage, https://github.com/pydantic/httpx2",
+        "Source, https://github.com/pydantic/httpx2"
+      ],
+      "license_files_in_distribution": [
+        "httpx2-2.18.1.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "huggingface_hub",
+      "version": "2.6.0",
+      "declared_license": "Apache Software License",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "huggingface_hub-2.6.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.21",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md",
+        "Issue tracker, https://github.com/kjd/idna/issues",
+        "Source, https://github.com/kjd/idna"
+      ],
+      "license_files_in_distribution": [
+        "idna-3.21.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6",
+      "declared_license": "BSD License",
+      "project_urls": [
+        "Changes, https://jinja.palletsprojects.com/changes/",
+        "Chat, https://discord.gg/pallets",
+        "Documentation, https://jinja.palletsprojects.com/",
+        "Donate, https://palletsprojects.com/donate",
+        "Source, https://github.com/pallets/jinja/"
+      ],
+      "license_files_in_distribution": [
+        "jinja2-3.1.6.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "joblib",
+      "version": "1.6.0",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Homepage, https://joblib.readthedocs.io",
+        "Source, https://github.com/joblib/joblib"
+      ],
+      "license_files_in_distribution": [
+        "joblib-1.6.0.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "kaldi_native_fbank",
+      "version": "1.23.3",
+      "declared_license": "Apache-2.0",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "kaldi_native_fbank-1.23.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "lazy-loader",
+      "version": "0.6",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Home, https://scientific-python.org/specs/spec-0001/",
+        "Source, https://github.com/scientific-python/lazy-loader"
+      ],
+      "license_files_in_distribution": [
+        "lazy_loader-0.6.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "librosa",
+      "version": "1.0.1",
+      "declared_license": "ISC License (ISCL)",
+      "project_urls": [
+        "Documentation, https://librosa.org/doc",
+        "Download, https://github.com/librosa/librosa/releases",
+        "Source, https://github.com/librosa/librosa",
+        "Tracker, https://github.com/librosa/librosa/issues",
+        "Discussion forum, https://groups.google.com/g/librosa"
+      ],
+      "license_files_in_distribution": [
+        "librosa-1.0.1.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "llvmlite",
+      "version": "0.50.0",
+      "declared_license": "BSD-2-Clause AND Apache-2.0 WITH LLVM-exception",
+      "project_urls": [
+        "Source, https://github.com/numba/llvmlite"
+      ],
+      "license_files_in_distribution": [
+        "llvmlite-0.50.0.dist-info/licenses/LICENSE",
+        "llvmlite-0.50.0.dist-info/licenses/LICENSE.thirdparty"
+      ]
+    },
+    {
+      "name": "local-video-composer",
+      "version": "0.1.0",
+      "declared_license": "UNKNOWN",
+      "project_urls": [],
+      "license_files_in_distribution": []
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.3.0",
+      "declared_license": "MIT License",
+      "project_urls": [
+        "Documentation, https://markdown-it-py.readthedocs.io",
+        "Homepage, https://github.com/executablebooks/markdown-it-py"
+      ],
+      "license_files_in_distribution": [
+        "markdown_it_py-4.3.0.dist-info/licenses/LICENSE",
+        "markdown_it_py-4.3.0.dist-info/licenses/LICENSE.markdown-it"
+      ]
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.4",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Donate, https://palletsprojects.com/donate",
+        "Documentation, https://markupsafe.palletsprojects.com/",
+        "Changes, https://markupsafe.palletsprojects.com/page/changes/",
+        "Source, https://github.com/pallets/markupsafe/",
+        "Chat, https://discord.gg/pallets"
+      ],
+      "license_files_in_distribution": [
+        "markupsafe-3.0.4.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2",
+      "declared_license": "MIT License",
+      "project_urls": [
+        "Homepage, https://github.com/executablebooks/mdurl"
+      ],
+      "license_files_in_distribution": [
+        "mdurl-0.1.2.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "msgpack",
+      "version": "1.2.4",
+      "declared_license": "Apache-2.0",
+      "project_urls": [
+        "Homepage, https://msgpack.org/",
+        "Documentation, https://msgpack-python.readthedocs.io/",
+        "Repository, https://github.com/msgpack/msgpack-python/",
+        "Tracker, https://github.com/msgpack/msgpack-python/issues",
+        "Changelog, https://github.com/msgpack/msgpack-python/blob/main/CHANGELOG.md"
+      ],
+      "license_files_in_distribution": [
+        "msgpack-1.2.4.dist-info/licenses/COPYING"
+      ]
+    },
+    {
+      "name": "narwhals",
+      "version": "2.30.0",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/narwhals-dev/narwhals",
+        "Documentation, https://narwhals-dev.github.io/narwhals/",
+        "Repository, https://github.com/narwhals-dev/narwhals",
+        "Bug Tracker, https://github.com/narwhals-dev/narwhals/issues"
+      ],
+      "license_files_in_distribution": [
+        "narwhals-2.30.0.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "numba",
+      "version": "0.68.1",
+      "declared_license": "BSD License",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "numba-0.68.1.dist-info/licenses/LICENSE",
+        "numba-0.68.1.dist-info/licenses/LICENSES.third-party"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "declared_license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "project_urls": [
+        "homepage, https://numpy.org",
+        "documentation, https://numpy.org/doc/",
+        "source, https://github.com/numpy/numpy",
+        "download, https://pypi.org/project/numpy/#files",
+        "tracker, https://github.com/numpy/numpy/issues",
+        "release notes, https://numpy.org/doc/stable/release"
+      ],
+      "license_files_in_distribution": [
+        "numpy-2.5.5.dist-info/licenses/LICENSE.txt",
+        "numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+        "numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+        "numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+        "numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+        "numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+        "numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+        "numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+        "numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+        "numpy/_core/include/numpy/random/LICENSE.txt",
+        "numpy/ma/LICENSE",
+        "numpy/random/LICENSE.md"
+      ]
+    },
+    {
+      "name": "onnxruntime",
+      "version": "1.32.0",
+      "declared_license": "MIT License",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "onnxruntime/LICENSE",
+        "onnxruntime/ThirdPartyNotices.txt"
+      ]
+    },
+    {
+      "name": "opentelemetry-api",
+      "version": "1.46.1",
+      "declared_license": "Apache-2.0",
+      "project_urls": [
+        "Homepage, https://github.com/open-telemetry/opentelemetry-python/tree/main/opentelemetry-api",
+        "Repository, https://github.com/open-telemetry/opentelemetry-python"
+      ],
+      "license_files_in_distribution": [
+        "opentelemetry_api-1.46.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "orjson",
+      "version": "3.13.0",
+      "declared_license": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+      "project_urls": [
+        "changelog, https://github.com/ijl/orjson/blob/master/CHANGELOG.md",
+        "documentation, https://github.com/ijl/orjson",
+        "source, https://github.com/ijl/orjson"
+      ],
+      "license_files_in_distribution": [
+        "orjson-3.13.0.dist-info/licenses/LICENSE-APACHE",
+        "orjson-3.13.0.dist-info/licenses/LICENSE-MIT",
+        "orjson-3.13.0.dist-info/licenses/LICENSE-MPL-2.0"
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "declared_license": "Apache-2.0 OR BSD-2-Clause",
+      "project_urls": [
+        "Documentation, https://packaging.pypa.io/",
+        "Source, https://github.com/pypa/packaging"
+      ],
+      "license_files_in_distribution": [
+        "packaging-26.4.dist-info/licenses/LICENSE",
+        "packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+        "packaging-26.4.dist-info/licenses/LICENSE.BSD",
+        "packaging/licenses/__init__.py",
+        "packaging/licenses/_spdx.py"
+      ]
+    },
+    {
+      "name": "pandas",
+      "version": "3.1.2",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "homepage, https://pandas.pydata.org",
+        "source, https://github.com/pandas-dev/pandas",
+        "documentation, https://pandas.pydata.org/docs/",
+        "changelog, https://pandas.pydata.org/docs/whatsnew/index.html",
+        "issues, https://github.com/pandas-dev/pandas/issues",
+        "funding, https://opencollective.com/pandas"
+      ],
+      "license_files_in_distribution": [
+        "pandas-3.1.2.dist-info/licenses/LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/BOTTLENECK_LICENCE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/DATEUTIL_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/HAVEN_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/HAVEN_MIT",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/KLIB_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/MUSL_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/NUMPY_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/PACKAGING_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/PSF_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/PYPERCLIP_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/PYUPGRADE_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/SAS7BDAT_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/STATSBASE_JL_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/ULTRAJSON_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/LICENSES/XSIMD_LICENSE",
+        "pandas-3.1.2.dist-info/licenses/subprojects/fast_float-8.2.10/LICENSE-APACHE",
+        "pandas-3.1.2.dist-info/licenses/subprojects/fast_float-8.2.10/LICENSE-BOOST",
+        "pandas-3.1.2.dist-info/licenses/subprojects/fast_float-8.2.10/LICENSE-MIT"
+      ]
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "declared_license": "MIT-CMU",
+      "project_urls": [
+        "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+        "Changelog, https://github.com/python-pillow/Pillow/releases",
+        "Documentation, https://pillow.readthedocs.io",
+        "Funding, https://tidelift.com/lifter/search/pypi/pillow",
+        "Homepage, https://python-pillow.org",
+        "Mastodon, https://fosstodon.org/@pillow",
+        "Security, https://pillow.readthedocs.io/en/stable/handbook/security.html",
+        "Source, https://github.com/python-pillow/Pillow"
+      ],
+      "license_files_in_distribution": [
+        "pillow-13.0.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.14.9",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Changelog, https://platformdirs.readthedocs.io/en/latest/changelog.html",
+        "Documentation, https://platformdirs.readthedocs.io",
+        "Homepage, https://github.com/tox-dev/platformdirs",
+        "Source, https://github.com/tox-dev/platformdirs",
+        "Tracker, https://github.com/tox-dev/platformdirs/issues"
+      ],
+      "license_files_in_distribution": [
+        "platformdirs-4.14.9.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pooch",
+      "version": "1.9.0",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Documentation, https://www.fatiando.org/pooch",
+        "Changelog, https://www.fatiando.org/pooch/latest/changes.html",
+        "Bug Tracker, https://github.com/fatiando/pooch/issues",
+        "Source Code, https://github.com/fatiando/pooch"
+      ],
+      "license_files_in_distribution": [
+        "pooch-1.9.0.dist-info/licenses/AUTHORS.md",
+        "pooch-1.9.0.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "protobuf",
+      "version": "7.36.2",
+      "declared_license": "3-Clause BSD License",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "protobuf-7.36.2.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "psutil-7.2.2.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "pycparser",
+      "version": "3.12",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Homepage, https://github.com/eliben/pycparser"
+      ],
+      "license_files_in_distribution": [
+        "pycparser-3.12.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic",
+      "version": "2.14.4",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/pydantic/pydantic",
+        "Documentation, https://pydantic.dev/docs/validation/latest/get-started/",
+        "Funding, https://github.com/sponsors/samuelcolvin",
+        "Source, https://github.com/pydantic/pydantic",
+        "Changelog, https://pydantic.dev/docs/validation/latest/get-started/changelog/"
+      ],
+      "license_files_in_distribution": [
+        "pydantic-2.14.4.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.50.5",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Funding, https://github.com/sponsors/samuelcolvin",
+        "Homepage, https://github.com/pydantic",
+        "Source, https://github.com/pydantic/pydantic/tree/main/pydantic-core"
+      ],
+      "license_files_in_distribution": [
+        "pydantic_core-2.50.5.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pydub",
+      "version": "0.25.1",
+      "declared_license": "MIT License",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "pydub-0.25.1.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "declared_license": "BSD-2-Clause",
+      "project_urls": [
+        "Homepage, https://pygments.org",
+        "Documentation, https://pygments.org/docs",
+        "Source, https://github.com/pygments/pygments",
+        "Bug Tracker, https://github.com/pygments/pygments/issues",
+        "Changelog, https://github.com/pygments/pygments/blob/master/CHANGES"
+      ],
+      "license_files_in_distribution": [
+        "pygments-2.21.0.dist-info/licenses/AUTHORS",
+        "pygments-2.21.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Homepage, https://github.com/dateutil/dateutil",
+        "Documentation, https://dateutil.readthedocs.io/en/stable/",
+        "Source, https://github.com/dateutil/dateutil"
+      ],
+      "license_files_in_distribution": [
+        "python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md",
+        "python_dateutil-4.0.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "python-multipart",
+      "version": "0.0.34",
+      "declared_license": "Apache-2.0",
+      "project_urls": [
+        "Homepage, https://github.com/Kludex/python-multipart",
+        "Documentation, https://kludex.github.io/python-multipart/",
+        "Changelog, https://github.com/Kludex/python-multipart/blob/master/CHANGELOG.md",
+        "Source, https://github.com/Kludex/python-multipart"
+      ],
+      "license_files_in_distribution": [
+        "python_multipart-0.0.34.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "pytz",
+      "version": "2026.6",
+      "declared_license": "MIT License",
+      "project_urls": [
+        "Source, https://github.com/stub42/pytz.git",
+        "Issues, https://github.com/stub42/pytz/issues"
+      ],
+      "license_files_in_distribution": [
+        "pytz-2026.6.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.4",
+      "declared_license": "MIT License",
+      "project_urls": [
+        "Bug Tracker, https://github.com/yaml/pyyaml/issues",
+        "CI, https://github.com/yaml/pyyaml/actions",
+        "Documentation, https://pyyaml.org/wiki/PyYAMLDocumentation",
+        "Mailing lists, http://lists.sourceforge.net/lists/listinfo/yaml-core",
+        "Source Code, https://github.com/yaml/pyyaml"
+      ],
+      "license_files_in_distribution": [
+        "pyyaml-6.0.4.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "declared_license": "Apache Software License",
+      "project_urls": [
+        "Documentation, https://requests.readthedocs.io",
+        "Source, https://github.com/psf/requests"
+      ],
+      "license_files_in_distribution": [
+        "requests-2.34.2.dist-info/licenses/LICENSE",
+        "requests-2.34.2.dist-info/licenses/NOTICE"
+      ]
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0",
+      "declared_license": "MIT License",
+      "project_urls": [
+        "Documentation, https://rich.readthedocs.io/en/latest/",
+        "Homepage, https://github.com/Textualize/rich"
+      ],
+      "license_files_in_distribution": [
+        "rich-15.0.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "safehttpx",
+      "version": "0.1.7",
+      "declared_license": "MIT License",
+      "project_urls": [
+        "homepage, https://github.com/gradio-app/safehttpx",
+        "repository, https://github.com/gradio-app/safehttpx"
+      ],
+      "license_files_in_distribution": [
+        "safehttpx-0.1.7.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.9.1",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "homepage, https://scikit-learn.org",
+        "source, https://github.com/scikit-learn/scikit-learn",
+        "download, https://pypi.org/project/scikit-learn/#files",
+        "tracker, https://github.com/scikit-learn/scikit-learn/issues",
+        "release notes, https://scikit-learn.org/stable/whats_new"
+      ],
+      "license_files_in_distribution": [
+        "scikit_learn-1.9.1.dist-info/licenses/COPYING",
+        "sklearn/externals/array_api_compat/LICENSE",
+        "sklearn/externals/array_api_extra/LICENSE"
+      ]
+    },
+    {
+      "name": "scipy",
+      "version": "1.18.1",
+      "declared_license": "BSD License",
+      "project_urls": [
+        "homepage, https://scipy.org/",
+        "documentation, https://docs.scipy.org/doc/scipy/",
+        "source, https://github.com/scipy/scipy",
+        "download, https://github.com/scipy/scipy/releases",
+        "tracker, https://github.com/scipy/scipy/issues"
+      ],
+      "license_files_in_distribution": [
+        "scipy-1.18.1.dist-info/LICENSE.txt",
+        "scipy/_lib/_uarray/LICENSE",
+        "scipy/fft/_duccfft/LICENSE.md",
+        "scipy/integrate/LICENSE_DOP",
+        "scipy/spatial/qhull_src/COPYING_QHULL.txt"
+      ]
+    },
+    {
+      "name": "sea-g2p",
+      "version": "0.11.0",
+      "declared_license": "Apache Software License",
+      "project_urls": [
+        "Bug Tracker, https://github.com/pnnbao97/sea-g2p/issues",
+        "Changelog, https://github.com/pnnbao97/sea-g2p/releases",
+        "Documentation, https://github.com/pnnbao97/sea-g2p/blob/main/README.md",
+        "Homepage, https://github.com/pnnbao97/sea-g2p",
+        "Repository, https://github.com/pnnbao97/sea-g2p",
+        "Source Code, https://github.com/pnnbao97/sea-g2p"
+      ],
+      "license_files_in_distribution": [
+        "sea_g2p-0.11.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "semantic-version",
+      "version": "2.10.0",
+      "declared_license": "BSD License",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "semantic_version-2.10.0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "shellingham",
+      "version": "1.5.4",
+      "declared_license": "ISC License (ISCL)",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "shellingham-1.5.4.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "soundfile",
+      "version": "0.14.0",
+      "declared_license": "BSD License",
+      "project_urls": [],
+      "license_files_in_distribution": [
+        "_soundfile_data/COPYING",
+        "licensing/license_notes.md",
+        "soundfile-0.14.0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "soxr",
+      "version": "1.2.0",
+      "declared_license": "LGPL-2.1-or-later",
+      "project_urls": [
+        "Homepage, https://github.com/dofuuz/python-soxr",
+        "Documentation, https://python-soxr.readthedocs.io",
+        "Release Notes, https://github.com/dofuuz/python-soxr/releases",
+        "Source, https://github.com/dofuuz/python-soxr",
+        "Bug Tracker, https://github.com/dofuuz/python-soxr/issues"
+      ],
+      "license_files_in_distribution": [
+        "soxr-1.2.0.dist-info/licenses/COPYING.LGPL",
+        "soxr-1.2.0.dist-info/licenses/LICENSE-PFFFT.txt",
+        "soxr-1.2.0.dist-info/licenses/LICENSE-libsoxr.txt",
+        "soxr-1.2.0.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "starlette",
+      "version": "1.10.0",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Homepage, https://github.com/Kludex/starlette",
+        "Documentation, https://starlette.dev/",
+        "Changelog, https://starlette.dev/release-notes/",
+        "Funding, https://github.com/sponsors/Kludex",
+        "Source, https://github.com/Kludex/starlette"
+      ],
+      "license_files_in_distribution": [
+        "starlette-1.10.0.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.8.0",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "homepage, https://github.com/joblib/threadpoolctl"
+      ],
+      "license_files_in_distribution": [
+        "threadpoolctl-3.8.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.23.3",
+      "declared_license": "Apache Software License",
+      "project_urls": [
+        "Homepage, https://github.com/huggingface/tokenizers",
+        "Source, https://github.com/huggingface/tokenizers"
+      ],
+      "license_files_in_distribution": []
+    },
+    {
+      "name": "tomlkit",
+      "version": "0.14.0",
+      "declared_license": "MIT License",
+      "project_urls": [
+        "Homepage, https://github.com/sdispater/tomlkit",
+        "Repository, https://github.com/sdispater/tomlkit"
+      ],
+      "license_files_in_distribution": [
+        "tomlkit-0.14.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1",
+      "declared_license": "MPL-2.0 AND MIT",
+      "project_urls": [
+        "homepage, https://tqdm.github.io",
+        "repository, https://github.com/tqdm/tqdm",
+        "changelog, https://tqdm.github.io/releases",
+        "wiki, https://github.com/tqdm/tqdm/wiki"
+      ],
+      "license_files_in_distribution": [
+        "tqdm-4.70.1.dist-info/licenses/LICENCE"
+      ]
+    },
+    {
+      "name": "truststore",
+      "version": "0.10.5",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Documentation, https://truststore.readthedocs.io",
+        "Source, https://github.com/sethmlarson/truststore"
+      ],
+      "license_files_in_distribution": [
+        "truststore-0.10.5.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "typer",
+      "version": "0.29.3",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/fastapi/typer",
+        "Documentation, https://typer.tiangolo.com",
+        "Repository, https://github.com/fastapi/typer",
+        "Issues, https://github.com/fastapi/typer/issues",
+        "Changelog, https://typer.tiangolo.com/release-notes/"
+      ],
+      "license_files_in_distribution": [
+        "typer-0.29.3.dist-info/licenses/LICENSE",
+        "typer/_click/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Homepage, https://github.com/pydantic/typing-inspection",
+        "Documentation, https://pydantic.github.io/typing-inspection/dev/",
+        "Source, https://github.com/pydantic/typing-inspection",
+        "Changelog, https://github.com/pydantic/typing-inspection/blob/main/HISTORY.md"
+      ],
+      "license_files_in_distribution": [
+        "typing_inspection-0.4.5.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "declared_license": "PSF-2.0",
+      "project_urls": [
+        "Bug Tracker, https://github.com/python/typing_extensions/issues",
+        "Changes, https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+        "Documentation, https://typing-extensions.readthedocs.io/",
+        "Home, https://github.com/python/typing_extensions",
+        "Q & A, https://github.com/python/typing/discussions",
+        "Repository, https://github.com/python/typing_extensions"
+      ],
+      "license_files_in_distribution": [
+        "typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "declared_license": "Apache-2.0",
+      "project_urls": [
+        "Bug Reports, https://github.com/python/tzdata/issues",
+        "Source, https://github.com/python/tzdata",
+        "Documentation, https://tzdata.python.org"
+      ],
+      "license_files_in_distribution": [
+        "tzdata-2026.6.dist-info/licenses/LICENSE",
+        "tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE"
+      ]
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "declared_license": "MIT",
+      "project_urls": [
+        "Changelog, https://github.com/urllib3/urllib3/blob/main/CHANGES.rst",
+        "Documentation, https://urllib3.readthedocs.io",
+        "Code, https://github.com/urllib3/urllib3",
+        "Issue tracker, https://github.com/urllib3/urllib3/issues",
+        "Security policy, https://urllib3.readthedocs.io/en/latest/security.html"
+      ],
+      "license_files_in_distribution": [
+        "urllib3-2.8.0.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.56.0",
+      "declared_license": "BSD-3-Clause",
+      "project_urls": [
+        "Changelog, https://github.com/Kludex/uvicorn/releases",
+        "Funding, https://github.com/sponsors/Kludex",
+        "Homepage, https://uvicorn.dev/",
+        "Source, https://github.com/Kludex/uvicorn"
+      ],
+      "license_files_in_distribution": [
+        "uvicorn-0.56.0.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "vieneu",
+      "version": "3.8.7",
+      "declared_license": "Apache Software License",
+      "project_urls": [
+        "Homepage, https://github.com/pnnbao97/VieNeu-TTS",
+        "Repository, https://github.com/pnnbao97/VieNeu-TTS",
+        "Bug Tracker, https://github.com/pnnbao97/VieNeu-TTS/issues",
+        "Documentation, https://github.com/pnnbao97/VieNeu-TTS/blob/main/README.md",
+        "Source Code, https://github.com/pnnbao97/VieNeu-TTS",
+        "Changelog, https://github.com/pnnbao97/VieNeu-TTS/releases"
+      ],
+      "license_files_in_distribution": [
+        "vieneu-3.8.7.dist-info/licenses/LICENSE",
+        "vieneu-3.8.7.dist-info/licenses/NOTICE"
+      ]
+    }
+  ]
+}

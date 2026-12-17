@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+output/
+research/
+.env
+.env.*
+
+.venv-web/
+.demo-state/
+.vercel/
+# Keep only the safe environment template.
+!.env.example
+# Raw provider responses and generated research/demo artifacts stay local.
+validation/
+.DS_Store
+*.log
+# Offline research datasets/generated artifacts only; keep Python/source scripts.
+/scan_tiktok/**/*.json
+/scan_tiktok/**/*.jsonl
+/scan_tiktok/**/*.csv
+/scan_tiktok/**/*.xml
+/scan_tiktok/**/*.html
+/scan_tiktok/**/*.png
+/scan_tiktok/**/*.jpg
+/scan_tiktok/**/*.webp
+/scan_tiktok/**/*.mp4
+/scan_tiktok/**/*.parquet
+# This is source configuration for the local category crawler, not an output dataset.
+!/scan_tiktok/category_keywords_generated.json
+/scan_tiktok/**/*.zip

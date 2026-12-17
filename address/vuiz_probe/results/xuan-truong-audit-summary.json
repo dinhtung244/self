@@ -1,0 +1,90 @@
+{
+  "tested_at": "2026-12-05",
+  "provider": "https://diachi.vuiz.net",
+  "address": "Thôn Tân Tiến, xã Xuân Trường, tỉnh Ninh Bình",
+  "new_province_code": "37",
+  "new_ward_code": "14089",
+  "village_endpoint": "https://diachi.vuiz.net/api/villages?ward_code=14089",
+  "village_count": 54,
+  "tan_tien_found": false,
+  "verified_true_count": 0,
+  "verified_false_count": 54,
+  "old_names_still_present": [
+    {
+      "code": "14089015",
+      "name": "Thôn 17",
+      "verified": false
+    },
+    {
+      "code": "14089004",
+      "name": "Thôn 4",
+      "verified": false
+    }
+  ],
+  "official_2026_reorganization_reference_count": 23,
+  "names_matching_2026_reference": [
+    "Bùi Chu",
+    "Liên Trung",
+    "Đoài Nam",
+    "Ngọc Liên"
+  ],
+  "names_missing_from_2026_reference": [
+    "Phú Trung",
+    "Xuân Bảng",
+    "Bắc Tỉnh",
+    "Bắc Hải",
+    "Thống Nhất",
+    "Kiên Lao",
+    "Xuân Kiên",
+    "Minh Tiến",
+    "Tân Tiến",
+    "Xuân Tiến",
+    "Tiến Thành",
+    "Xuân Dương",
+    "Xuân Hòa",
+    "Lạc Quần",
+    "Xuân Lạc",
+    "Xuân Ninh",
+    "Nghĩa Xá",
+    "Xuân Nghĩa",
+    "Xuân Hưng"
+  ],
+  "reference_caveat": "The 23-name reference is extracted from the official commune reorganization proposal and announcement, not an independently downloaded enacted legal instrument. Tan Tien is also named in the official August 2026 health schedule. Counts alone do not establish a legally effective date.",
+  "old_ward_codes_from_conversion": [
+    "14089",
+    "14116",
+    "14143",
+    "14146"
+  ],
+  "old_ward_codes_from_local_csv": [
+    "14089",
+    "14116",
+    "14143",
+    "14146"
+  ],
+  "old_ward_code_sets_agree": true,
+  "old_wards_returned": [
+    {
+      "code": "14089",
+      "name": "Thị trấn Xuân Trường"
+    },
+    {
+      "code": "14116",
+      "name": "Xã Xuân Ngọc"
+    },
+    {
+      "code": "14143",
+      "name": "Xã Xuân Ninh"
+    },
+    {
+      "code": "14146",
+      "name": "Xã Xuân Phúc"
+    }
+  ],
+  "official_sources": [
+    "https://s3-cdn.ninhbinh.gov.vn/nbportalcdn/tenant-xuantruong1/de-an-sap-xep-to-chuc-lai-thon-1781255262-693527.pdf",
+    "https://xuantruong.ninhbinh.gov.vn/ban-thuong-vu-dang-uy-xa-xuan-truong-to-chuc-hoi-nghi-trien-khai-sap-xep-thanh-lap-to-chuc-dang-o-thon",
+    "https://xuantruong.ninhbinh.gov.vn/en/thong-bao-lich-kham-suc-khoe-dinh-ky-kham-sang-loc-cho-nguoi-dan-xa-xuan-truong"
+  ],
+  "conclusion": "Documented village enumeration endpoint works without a key, but this ward response does not contain Tan Tien and retains the old village names. Commune-level conversion matches the supplied local mapping for this case."
+}

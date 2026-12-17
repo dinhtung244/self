@@ -1,0 +1,980 @@
+{
+  "loaderData": {
+    "layout": null,
+    "(region)/pdp/(product_name_slug$)/(product_id)/page": {
+      "page_config": {
+        "components_map": [
+          {
+            "component_name": "product_info",
+            "component_data": {
+              "error_code": 0,
+              "error_message": "success",
+              "product_info": {
+                "status": 1,
+                "biz_code": 0,
+                "biz_type": 0,
+                "sold_count": "5",
+                "product_id": "1730339717680040451",
+                "seller_id": "7495363973584554499",
+                "title": "Dung dịch Wax Care - Chai xịt bóng đồ da ghế da nội thất đồ gỗ làm sạch làm bóng làm mềm mịn dưỡng bóng",
+                "sold_count_note": {
+                  "title": "Items sold",
+                  "text": "The number of items sold globally since this item was listed on TikTok Shop excluding items that have been returned."
+                },
+                "images": [
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-maliva-i-o3syd03w52-us/36336abdcc0b4396bc1692969f0d8214",
+                    "url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/36336abdcc0b4396bc1692969f0d8214~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/36336abdcc0b4396bc1692969f0d8214~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-maliva-i-o3syd03w52-us/36336abdcc0b4396bc1692969f0d8214",
+                    "thumb_url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/36336abdcc0b4396bc1692969f0d8214~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/36336abdcc0b4396bc1692969f0d8214~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-maliva-i-o3syd03w52-us/beab567a524145a98b1483c06b907d7e",
+                    "url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/beab567a524145a98b1483c06b907d7e~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/beab567a524145a98b1483c06b907d7e~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-maliva-i-o3syd03w52-us/beab567a524145a98b1483c06b907d7e",
+                    "thumb_url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/beab567a524145a98b1483c06b907d7e~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/beab567a524145a98b1483c06b907d7e~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-maliva-i-o3syd03w52-us/9861bf0031d44ec8b563ccc68e78cc4e",
+                    "url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/9861bf0031d44ec8b563ccc68e78cc4e~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/9861bf0031d44ec8b563ccc68e78cc4e~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-maliva-i-o3syd03w52-us/9861bf0031d44ec8b563ccc68e78cc4e",
+                    "thumb_url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/9861bf0031d44ec8b563ccc68e78cc4e~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/9861bf0031d44ec8b563ccc68e78cc4e~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-maliva-i-o3syd03w52-us/bdcd142fdac34d71a00cbfe216de552f",
+                    "url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/bdcd142fdac34d71a00cbfe216de552f~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/bdcd142fdac34d71a00cbfe216de552f~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-maliva-i-o3syd03w52-us/bdcd142fdac34d71a00cbfe216de552f",
+                    "thumb_url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/bdcd142fdac34d71a00cbfe216de552f~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/bdcd142fdac34d71a00cbfe216de552f~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-maliva-i-o3syd03w52-us/48f384e68b754cbf9c014978febf2c30",
+                    "url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/48f384e68b754cbf9c014978febf2c30~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/48f384e68b754cbf9c014978febf2c30~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-maliva-i-o3syd03w52-us/48f384e68b754cbf9c014978febf2c30",
+                    "thumb_url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/48f384e68b754cbf9c014978febf2c30~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/48f384e68b754cbf9c014978febf2c30~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-maliva-i-o3syd03w52-us/f22662519bf147628f5f347f345dd19d",
+                    "url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f22662519bf147628f5f347f345dd19d~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f22662519bf147628f5f347f345dd19d~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-maliva-i-o3syd03w52-us/f22662519bf147628f5f347f345dd19d",
+                    "thumb_url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f22662519bf147628f5f347f345dd19d~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/f22662519bf147628f5f347f345dd19d~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-maliva-i-o3syd03w52-us/e28ebb78f562471c98f3d25c84e69c7e",
+                    "url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e28ebb78f562471c98f3d25c84e69c7e~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e28ebb78f562471c98f3d25c84e69c7e~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-maliva-i-o3syd03w52-us/e28ebb78f562471c98f3d25c84e69c7e",
+                    "thumb_url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e28ebb78f562471c98f3d25c84e69c7e~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/e28ebb78f562471c98f3d25c84e69c7e~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-maliva-i-o3syd03w52-us/3348a7795d0c4d858d017be447f47ab8",
+                    "url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/3348a7795d0c4d858d017be447f47ab8~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/3348a7795d0c4d858d017be447f47ab8~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-maliva-i-o3syd03w52-us/3348a7795d0c4d858d017be447f47ab8",
+                    "thumb_url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/3348a7795d0c4d858d017be447f47ab8~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/3348a7795d0c4d858d017be447f47ab8~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  }
+                ],
+                "desc_blocks": [
+                  {
+                    "type": "text",
+                    "text": "Dung dịch Wax Care làm sạch đồ da được sử dụng cho mọi đồ da (da thật lẫn giả da) như : quần áo da, giày da, dép da , balo, cặp , túi xách da với tác dụng làm sạch đồ da, làm bóng, đệm dưỡng da và đặc biệt là làm sạch các vết ố lâu ngày do mốc ...Nếu biết cách sử dụng bạn sẽ trở thành người người luôn sử dụng những vật dụng da bền đẹp, lúc nào cũng như mới.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{RHVuZ_0}}",
+                      "arguments": {
+                        "{{RHVuZ_0}}": {
+                          "text_attribute": {
+                            "text": "Dung dịch Wax Care làm sạch đồ da được sử dụng cho mọi đồ da (da thật lẫn giả da) như : quần áo da, giày da, dép da , balo, cặp , túi xách da với tác dụng làm sạch đồ da, làm bóng, đệm dưỡng da và đặc biệt là làm sạch các vết ố lâu ngày do mốc ...Nếu biết cách sử dụng bạn sẽ trở thành người người luôn sử dụng những vật dụng da bền đẹp, lúc nào cũng như mới.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Dung dịch Wax Care làm sạch đồ da được sử dụng cho mọi đồ da (da thật lẫn giả da) như : quần áo da, giày da, dép da , balo, cặp , túi xách da với tác dụng làm sạch đồ da, làm bóng, đệm dưỡng da và đặc biệt là làm sạch các vết ố lâu ngày do mốc ...Nếu biết cách sử dụng bạn sẽ trở thành người người luôn sử dụng những vật dụng da bền đẹp, lúc nào cũng như mới.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{RHVuZ_0}}",
+                      "arguments": {
+                        "{{RHVuZ_0}}": {
+                          "text_attribute": {
+                            "text": "Dung dịch Wax Care làm sạch đồ da được sử dụng cho mọi đồ da (da thật lẫn giả da) như : quần áo da, giày da, dép da , balo, cặp , túi xách da với tác dụng làm sạch đồ da, làm bóng, đệm dưỡng da và đặc biệt là làm sạch các vết ố lâu ngày do mốc ...Nếu biết cách sử dụng bạn sẽ trở thành người người luôn sử dụng những vật dụng da bền đẹp, lúc nào cũng như mới.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Công dụng tuyệt vời của xịt bóng đồ da Wax Care",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{Q8O0b_0}}",
+                      "arguments": {
+                        "{{Q8O0b_0}}": {
+                          "text_attribute": {
+                            "text": "Công dụng tuyệt vời của xịt bóng đồ da Wax Care",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Xịt bóng Wax Care là sản phẩm chăm sóc xe rất thiết thực, mang lại sự hài lòng cho người sử dụng.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{WOG7i_0}}",
+                      "arguments": {
+                        "{{WOG7i_0}}": {
+                          "text_attribute": {
+                            "text": "Xịt bóng Wax Care là sản phẩm chăm sóc xe rất thiết thực, mang lại sự hài lòng cho người sử dụng.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "- Rất tiện dụng để mang theo và sử dụng khi cần vào mọi lúc mọi nơi",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{LSBS4_0}}",
+                      "arguments": {
+                        "{{LSBS4_0}}": {
+                          "text_attribute": {
+                            "text": "- Rất tiện dụng để mang theo và sử dụng khi cần vào mọi lúc mọi nơi",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "- Công thức mới ưu việt từ Thái Lan",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{LSBDw_0}}",
+                      "arguments": {
+                        "{{LSBDw_0}}": {
+                          "text_attribute": {
+                            "text": "- Công thức mới ưu việt từ Thái Lan",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "- Làm mềm da, chống nứt gãy da",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{LSBMw_0}}",
+                      "arguments": {
+                        "{{LSBMw_0}}": {
+                          "text_attribute": {
+                            "text": "- Làm mềm da, chống nứt gãy da",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "- Tăng độ bền cho da, kéo dài tuổi thọ cho ghế da ô tô",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{LSBUx_0}}",
+                      "arguments": {
+                        "{{LSBUx_0}}": {
+                          "text_attribute": {
+                            "text": "- Tăng độ bền cho da, kéo dài tuổi thọ cho ghế da ô tô",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "- Cho đồ da bóng đẹp, duy trì tính thẩm mỹ cho chiếc xe của bạn",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{LSBDa_0}}",
+                      "arguments": {
+                        "{{LSBDa_0}}": {
+                          "text_attribute": {
+                            "text": "- Cho đồ da bóng đẹp, duy trì tính thẩm mỹ cho chiếc xe của bạn",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "- Làm sạch và bảo vệ tất cả các bề mặt làm bằng vinyl, da, gỗ, lốp xe và bề mặt sơn",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{LSBMw_0}}",
+                      "arguments": {
+                        "{{LSBMw_0}}": {
+                          "text_attribute": {
+                            "text": "- Làm sạch và bảo vệ tất cả các bề mặt làm bằng vinyl, da, gỗ, lốp xe và bề mặt sơn",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "- Đạt tiêu chuẩn ISO 9001",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{LSDEk_0}}",
+                      "arguments": {
+                        "{{LSDEk_0}}": {
+                          "text_attribute": {
+                            "text": "- Đạt tiêu chuẩn ISO 9001",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hướng dẫn cách sử dụng Chai xịt bóng da ghế da, áo da, xalong Waxcare",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{SMaw4_0}}",
+                      "arguments": {
+                        "{{SMaw4_0}}": {
+                          "text_attribute": {
+                            "text": "Hướng dẫn cách sử dụng Chai xịt bóng da ghế da, áo da, xalong Waxcare",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Trước khi vệ sinh ghế ô tô chúng ta phải kiểm tra tình trạng của ghế da ô tô (Có bị thủng, nấm, vế bẩn,.. hay không), khi biết được tình trạng hiện tại của ghế da ô tô chúng ta mới biết nên làm thế nào.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{VHLGs_0}}",
+                      "arguments": {
+                        "{{VHLGs_0}}": {
+                          "text_attribute": {
+                            "text": "Trước khi vệ sinh ghế ô tô chúng ta phải kiểm tra tình trạng của ghế da ô tô (Có bị thủng, nấm, vế bẩn,.. hay không), khi biết được tình trạng hiện tại của ghế da ô tô chúng ta mới biết nên làm thế nào.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Dùng máy hút bụi: Nên sử dụng dầu hút phù hợp khi hút bụi ghế da ô tô, nên chọn những loại có công suất lớn để loại bỏ triệt để bụi bẩn. Tránh chà xát quá mạnh nếu không sẽ gây trầy xước bề mặt da của ghế.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{RMO5b_0}}",
+                      "arguments": {
+                        "{{RMO5b_0}}": {
+                          "text_attribute": {
+                            "text": "Dùng máy hút bụi: Nên sử dụng dầu hút phù hợp khi hút bụi ghế da ô tô, nên chọn những loại có công suất lớn để loại bỏ triệt để bụi bẩn. Tránh chà xát quá mạnh nếu không sẽ gây trầy xước bề mặt da của ghế.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "tùẏ theo mức độ bụi bẩn của bề mặt da mà chúng ta sẽ chọn cách loại bỏ chúng thích hợp. Bạn có thể sử dụng một chiếc khăn ẩm để loại sạch lớp bụi bẩn của ghế da, cũng có thể sử dụng các loại nước rửa ghế da ô tô. Để không làm hỏng lớp da bạn nên tìm kiếm những loại nước tẩy rửa ghế da phù hợp.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{dMO54_0}}",
+                      "arguments": {
+                        "{{dMO54_0}}": {
+                          "text_attribute": {
+                            "text": "tùẏ theo mức độ bụi bẩn của bề mặt da mà chúng ta sẽ chọn cách loại bỏ chúng thích hợp. Bạn có thể sử dụng một chiếc khăn ẩm để loại sạch lớp bụi bẩn của ghế da, cũng có thể sử dụng các loại nước rửa ghế da ô tô. Để không làm hỏng lớp da bạn nên tìm kiếm những loại nước tẩy rửa ghế da phù hợp.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Thông thường việc lau chùi bằng khăn chỉ có thể làm sạch bụi bẩn bám nhẹ trên bề mặt da, để có thể loại bỏ hoàn toàn bụi bẩn thì bạn nên sử dụng 1 chiếc bàn chải lông mềm. Sử dụng nước rửa ghế da ô tô phun trực tiếp lên bề mặt da sau đó dùng bàn chải chà một cách nhẹ nhàng. Trường hợp ghế da không có lổ thông hơi thì phun chất tẩy rửa lên bàn chải rồi chà.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{VGjDt_0}}",
+                      "arguments": {
+                        "{{VGjDt_0}}": {
+                          "text_attribute": {
+                            "text": "Thông thường việc lau chùi bằng khăn chỉ có thể làm sạch bụi bẩn bám nhẹ trên bề mặt da, để có thể loại bỏ hoàn toàn bụi bẩn thì bạn nên sử dụng 1 chiếc bàn chải lông mềm. Sử dụng nước rửa ghế da ô tô phun trực tiếp lên bề mặt da sau đó dùng bàn chải chà một cách nhẹ nhàng. Trường hợp ghế da không có lổ thông hơi thì phun chất tẩy rửa lên bàn chải rồi chà.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Sau khi loại bỏ hoàn toàn bụi bẩn thì bạn sử dụng một chiếc khăn khô để thấm và lau cho đến khi bề mặt da không còn chất tẩy rửa.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{U2F1I_0}}",
+                      "arguments": {
+                        "{{U2F1I_0}}": {
+                          "text_attribute": {
+                            "text": "Sau khi loại bỏ hoàn toàn bụi bẩn thì bạn sử dụng một chiếc khăn khô để thấm và lau cho đến khi bề mặt da không còn chất tẩy rửa.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Để ghế da không bám bụi quá nhiều và sâu thì bạn nên thường xuyên lau dọn, bên cạnh đó hạn ché ăn uống trên xe để tránh việc làm rơi rớt thức ăn xuống ghế.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{xJDhu_0}}",
+                      "arguments": {
+                        "{{xJDhu_0}}": {
+                          "text_attribute": {
+                            "text": "Để ghế da không bám bụi quá nhiều và sâu thì bạn nên thường xuyên lau dọn, bên cạnh đó hạn ché ăn uống trên xe để tránh việc làm rơi rớt thức ăn xuống ghế.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "price": {
+                  "symbol_position": 0,
+                  "is_interval_price": false,
+                  "real_price": "128.500₫",
+                  "currency": "VND",
+                  "currency_symbol": "₫",
+                  "min_sku_price": "128.500",
+                  "max_sku_price": "196.017"
+                },
+                "sale_props": [
+                  {
+                    "has_image": true,
+                    "has_extended_images": false,
+                    "prop_id": "100000",
+                    "prop_name": "Màu sắc",
+                    "sale_prop_values": [
+                      {
+                        "prop_value_id": "7358369505531348741",
+                        "prop_value": "Wax Care Cafe",
+                        "image": {
+                          "width": 800,
+                          "height": 800,
+                          "uri": "tos-maliva-i-o3syd03w52-us/18d93d6965aa47d5893059409b4a1e94",
+                          "url_list": [
+                            "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/18d93d6965aa47d5893059409b4a1e94~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/18d93d6965aa47d5893059409b4a1e94~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ],
+                          "thumb_uri": "tos-maliva-i-o3syd03w52-us/18d93d6965aa47d5893059409b4a1e94",
+                          "thumb_url_list": [
+                            "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/18d93d6965aa47d5893059409b4a1e94~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/18d93d6965aa47d5893059409b4a1e94~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ]
+                        }
+                      },
+                      {
+                        "prop_value_id": "7176991812287055621",
+                        "prop_value": "Wax One",
+                        "image": {
+                          "width": 800,
+                          "height": 800,
+                          "uri": "tos-maliva-i-o3syd03w52-us/42d3a70dedc44312a575ef819822b677",
+                          "url_list": [
+                            "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/42d3a70dedc44312a575ef819822b677~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/42d3a70dedc44312a575ef819822b677~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ],
+                          "thumb_uri": "tos-maliva-i-o3syd03w52-us/42d3a70dedc44312a575ef819822b677",
+                          "thumb_url_list": [
+                            "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/42d3a70dedc44312a575ef819822b677~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/42d3a70dedc44312a575ef819822b677~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ]
+                        }
+                      },
+                      {
+                        "prop_value_id": "7027793466398836486",
+                        "prop_value": "F096",
+                        "image": {
+                          "width": 800,
+                          "height": 800,
+                          "uri": "tos-maliva-i-o3syd03w52-us/33eed59450294630a026a88bd78c1b7e",
+                          "url_list": [
+                            "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/33eed59450294630a026a88bd78c1b7e~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/33eed59450294630a026a88bd78c1b7e~tplv-o3syd03w52-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ],
+                          "thumb_uri": "tos-maliva-i-o3syd03w52-us/33eed59450294630a026a88bd78c1b7e",
+                          "thumb_url_list": [
+                            "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/33eed59450294630a026a88bd78c1b7e~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/33eed59450294630a026a88bd78c1b7e~tplv-o3syd03w52-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "skus": [
+                  {
+                    "status": 2,
+                    "stock": 0,
+                    "purchase_limit": 200,
+                    "sku_id": "1730375805612689923",
+                    "sale_prop_value_ids": "7358369505531348741",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7358369505531348741",
+                        "prop_value": "Wax Care Cafe"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "130.678",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "130678",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "sold_out",
+                    "unavailable_info": {
+                      "reason": 3,
+                      "action": 1,
+                      "text": "This item is out of stock"
+                    },
+                    "warehouse_id": "7294018856527611653"
+                  },
+                  {
+                    "status": 2,
+                    "stock": 0,
+                    "purchase_limit": 200,
+                    "sku_id": "1730375805612755459",
+                    "sale_prop_value_ids": "7176991812287055621",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7176991812287055621",
+                        "prop_value": "Wax One"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "196.017",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "196017",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "sold_out",
+                    "unavailable_info": {
+                      "reason": 3,
+                      "action": 1,
+                      "text": "This item is out of stock"
+                    },
+                    "warehouse_id": "7294018856527611653"
+                  },
+                  {
+                    "status": 1,
+                    "stock": 33,
+                    "purchase_limit": 200,
+                    "sku_id": "1730339717680368131",
+                    "sale_prop_value_ids": "7027793466398836486",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7027793466398836486",
+                        "prop_value": "F096"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "128.500",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "128500",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7294018856527611653"
+                  }
+                ],
+                "default_sku_id": "1730339717680368131",
+                "logistic": {
+                  "delivery_option": 1,
+                  "is_default": true,
+                  "free_shipping": false,
+                  "reachable": true,
+                  "delivery_min_days": 1,
+                  "delivery_max_days": 2,
+                  "delivery_name": "Standard shipping",
+                  "lead_time": "Dec 10 - Dec 11",
+                  "shipping_fee": {
+                    "price_str": "From 15.800₫",
+                    "price_val": "15800",
+                    "currency": "VND"
+                  },
+                  "original_shipping_val": "15800",
+                  "logistics_service_id": "7057025213938009858",
+                  "event_tracking": {
+                    "global_shipping": "0",
+                    "is_display_fastest": "0",
+                    "is_instant_tag": "0",
+                    "is_late_guarantee": "0",
+                    "shipping_price_after_coupon": "15800",
+                    "est_delivery_day_expected": "0",
+                    "est_delivery_day_max": "2",
+                    "est_delivery_day_min": "1",
+                    "shipping_type": "standard",
+                    "logistics_test_info_v2": "{\"edt_metrics\":\"{\\\"base_info\\\":{\\\"time_zone\\\":\\\"Asia/Ho_Chi_Minh\\\",\\\"fulfill_solution\\\":1},\\\"exp_out\\\":{\\\"algo_edt\\\":\\\"1-2\\\",\\\"exp_edt\\\":\\\"1_2\\\",\\\"before_xdd_flatten\\\":\\\"1_2\\\"}}\"}",
+                    "select_service_id": "7057025213938009858",
+                    "shipping_currency": "VND",
+                    "is_plus_effective": "0",
+                    "ship_in_bd": "null",
+                    "shipping_price_origin": "15800",
+                    "est_logistic_delivery_day_max": "0",
+                    "holiday_flag": "0",
+                    "is_ontime_compensation_show": "0",
+                    "is_1_day_shipping": "0",
+                    "is_next_day_delivery": "0",
+                    "ship_from": "local",
+                    "ship_in_cd": "null",
+                    "shipping_price": "15800",
+                    "delivery_type": "4pl",
+                    "est_delivery_bday_min": "0",
+                    "est_logistic_delivery_day_min": "0"
+                  }
+                },
+                "seller": {
+                  "rating_value": 4.2,
+                  "product_count": "189",
+                  "seller_id": "7495363973584554499",
+                  "name": "Phụ Kiện Ô Tô Hữu Vương",
+                  "avatar": {
+                    "width": 300,
+                    "height": 300,
+                    "uri": "tos-maliva-i-o3syd03w52-us/66dce6e174b247678257f5c87ee2825c",
+                    "url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/66dce6e174b247678257f5c87ee2825c~tplv-o3syd03w52-resize-png:300:300.png?dr=15580&t=555f072d&ps=933b5bde&shp=905da467&shcp=6ce186a1&idc=my&from=2422056039",
+                      "https://p21-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/66dce6e174b247678257f5c87ee2825c~tplv-o3syd03w52-resize-png:300:300.png?dr=15580&t=555f072d&ps=933b5bde&shp=905da467&shcp=6ce186a1&idc=my&from=2422056039"
+                    ]
+                  },
+                  "shop_link": "aweme://ec/store?custom_params=%7B%22custom_id_type%22%3A0%2C%22decorate_insert_items%22%3A%5B1730339717680040451%5D%7D&sellerId=7495363973584554499&store_page_version=3&url_maker=shop_schema_sdk",
+                  "rating": "4.2"
+                },
+                "review": {
+                  "review_count_str": "0"
+                },
+                "legit_warnings": [],
+                "button_area_id": "default",
+                "page_sections": [
+                  "header_image",
+                  "lock_up",
+                  "sku_selection_top_divider",
+                  "sku_selection",
+                  "first_screen_bottom_divider",
+                  "logistic",
+                  "logistic_bottom_divider",
+                  "sea_creator_video",
+                  "sea_creator_video_bottom_divider",
+                  "shop_group",
+                  "about_this_product",
+                  "about_this_product_bottom_divider",
+                  "recommendation_ymal"
+                ]
+              },
+              "shop_info": {
+                "seller_id": "7495363973584554499",
+                "sold_count": 51157,
+                "on_sell_product_count": 189,
+                "review_count": 1259,
+                "global_seller_id": "7495363973584554499",
+                "rate_display_style": 2,
+                "global_sold_count": "51157",
+                "followers_count": "2776",
+                "video_count": "294",
+                "enable_follow": true,
+                "shop_name": "Phụ Kiện Ô Tô Hữu Vương",
+                "shop_logo": {
+                  "height": 300,
+                  "width": 300,
+                  "uri": "tos-maliva-i-o3syd03w52-us/66dce6e174b247678257f5c87ee2825c",
+                  "url_list": [
+                    "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/66dce6e174b247678257f5c87ee2825c~tplv-o3syd03w52-resize-webp:300:300.webp?dr=15582&t=555f072d&ps=933b5bde&shp=905da467&shcp=607f11de&idc=my&from=2422056039",
+                    "https://p21-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/66dce6e174b247678257f5c87ee2825c~tplv-o3syd03w52-resize-webp:300:300.webp?dr=15582&t=555f072d&ps=933b5bde&shp=905da467&shcp=607f11de&idc=my&from=2422056039"
+                  ]
+                },
+                "shop_rating": "4.2",
+                "shop_link": "https://shop.tiktok.com/vn/store/phu-kien-o-to-huu-vuong/7495363973584554499",
+                "background": {
+                  "is_default": true,
+                  "image": {
+                    "height": 300,
+                    "width": 300,
+                    "uri": "tos-maliva-i-o3syd03w52-us/66dce6e174b247678257f5c87ee2825c",
+                    "url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/66dce6e174b247678257f5c87ee2825c~tplv-o3syd03w52-resize-webp:300:300.webp?dr=15582&t=555f072d&ps=933b5bde&shp=905da467&shcp=607f11de&idc=my&from=2422056039",
+                      "https://p21-oec-va.ibyteimg.com/tos-maliva-i-o3syd03w52-us/66dce6e174b247678257f5c87ee2825c~tplv-o3syd03w52-resize-webp:300:300.webp?dr=15582&t=555f072d&ps=933b5bde&shp=905da467&shcp=607f11de&idc=my&from=2422056039"
+                    ]
+                  },
+                  "shop_background_type": 3
+                },
+                "format_sold_count": "51.2K",
+                "region": "VN",
+                "display_on_sell_product_count": "189",
+                "format_global_sold_count": "51.2K",
+                "format_followers_count": "2.7K+",
+                "format_video_count": "294",
+                "store_sub_score": [
+                  {
+                    "score": 1,
+                    "type": 1,
+                    "score_percentage": "100",
+                    "high_light_tag": 1,
+                    "platform_rate_type": 1
+                  },
+                  {
+                    "score": 0.9101123595505618,
+                    "type": 2,
+                    "score_percentage": "91",
+                    "high_light_tag": 1,
+                    "platform_rate_type": 1
+                  }
+                ],
+                "worst_rating": "0",
+                "best_rating": "5",
+                "creator_name": "Phụ Kiện Ô Tô Hữu Vương",
+                "desc": "Shop Phụ Kiện Ô Tô Hữu Vương on TikTok Shop! 51.2K sold, 2.7K+ followers. 91+% Ships in 48h, 100% replies in 24h. Join the trend!",
+                "shop_exp_scores": [
+                  {
+                    "shop_sub_score_type": 3,
+                    "format_score": "-",
+                    "score_description": "Positive feedback",
+                    "platform_rate_type": 0
+                  },
+                  {
+                    "shop_sub_score_type": 2,
+                    "format_score": "91%",
+                    "score_description": "Ships within 48h",
+                    "platform_rate_type": 1
+                  },
+                  {
+                    "shop_sub_score_type": 1,
+                    "format_score": "100%",
+                    "score_description": "24h response rate",
+                    "platform_rate_type": 1
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

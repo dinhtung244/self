@@ -1,0 +1,8 @@
+[
+ {"product_id":"1729472178710612129","classification_status":"outside_scope_suspect","category_id":null,"reason":"Tiêu đề mô tả túi điện thoại gắn xe máy; không phải túi lưu trữ gia đình."},
+ {"product_id":"1731077719145744959","classification_status":"outside_scope_suspect","category_id":null,"reason":"Tiêu đề mô tả túi treo sườn xe đạp có ngăn điện thoại; phụ kiện xe, không phải túi lưu trữ gia đình."},
+ {"product_id":"1730043149471877189","classification_status":"unknown","category_id":null,"reason":"Tiêu đề chỉ có túi nilon đựng chăn/lót bao tải, chưa có bằng chứng túi treo lưu trữ."},
+ {"product_id":"1730660587495786689","classification_status":"unknown","category_id":null,"reason":"Tiêu đề túi đựng giày cầm tay/du lịch có nhắc túi treo; chưa đủ bằng chứng túi treo lưu trữ gia đình."},
+ {"product_id":"1731139151582234692","classification_status":"category_only_candidate","category_id":"nha_cua","family":"hương thơm gia dụng","reason":"Tiêu đề túi thơm Hygien cho phòng/tủ quần áo, không phải túi chứa đồ. Chỉ gán category ứng viên theo công dụng được nêu."},
+ {"product_id":"1732731333881595328","classification_status":"outside_scope_suspect","category_id":null,"reason":"Tiêu đề mô tả chân đế điện thoại đầu giường/để bàn, không phải túi treo lưu trữ."}
+]

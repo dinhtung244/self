@@ -1,0 +1,22 @@
+{
+  "name": "vocab-studio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 43127",
+    "build": "next build",
+    "start": "next start --port 43127",
+    "test": "node --test lib/*.test.mjs",
+    "check:mcp": "node scripts/check-mcp.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "@supabase/supabase-js": "^2.90.0",
+    "jose": "6.3.0",
+    "mcp-handler": "2.5.0",
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "4.6.7"
+  }
+}

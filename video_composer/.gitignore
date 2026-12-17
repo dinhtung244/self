@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.egg-info/
+outputs/
+examples/media/
+models/
+.cache/
+.DS_Store
+dist/
+configs/flow/demo-music.wav
+configs/flow/stress media*/

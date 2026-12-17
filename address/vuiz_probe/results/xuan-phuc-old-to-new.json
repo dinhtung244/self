@@ -1,0 +1,35 @@
+{
+  "provinces": [
+    {
+      "code": "37",
+      "name": "Ninh Bình",
+      "name_en": "Ninh Binh",
+      "full_name": "Tỉnh Ninh Bình",
+      "full_name_en": "Ninh Binh Province",
+      "code_name": "ninh_binh",
+      "administrative_unit_id": 2
+    }
+  ],
+  "wards": [
+    {
+      "code": "14089",
+      "name": "Xuân Trường",
+      "name_en": "Xuan Truong",
+      "full_name": "Xã Xuân Trường",
+      "full_name_en": "Xuan Truong Commune",
+      "code_name": "xuan_truong",
+      "province_code": "37",
+      "administrative_unit_id": 4,
+      "status": "empty",
+      "Province": {
+        "code": "37",
+        "name": "Ninh Bình",
+        "name_en": "Ninh Binh",
+        "full_name": "Tỉnh Ninh Bình",
+        "full_name_en": "Ninh Binh Province",
+        "code_name": "ninh_binh",
+        "administrative_unit_id": 2
+      }
+    }
+  ]
+}

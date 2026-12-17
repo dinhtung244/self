@@ -1,0 +1,158 @@
+{
+  "old_provinces": [
+    {
+      "code": "36",
+      "name": "Nam Định",
+      "name_en": "Nam Dinh",
+      "full_name": "Tỉnh Nam Định",
+      "full_name_en": "Nam Dinh Province",
+      "code_name": "nam_dinh",
+      "old_administrative_unit_id": 2,
+      "old_administrative_region_id": 3
+    }
+  ],
+  "old_districts": [
+    {
+      "code": "364",
+      "name": "Xuân Trường",
+      "name_en": "Xuan Truong",
+      "full_name": "Huyện Xuân Trường",
+      "full_name_en": "Xuan Truong District",
+      "code_name": "xuan_truong",
+      "old_province_code": "36",
+      "old_administrative_unit_id": 7,
+      "old_provinces": {
+        "code": "36",
+        "name": "Nam Định",
+        "name_en": "Nam Dinh",
+        "full_name": "Tỉnh Nam Định",
+        "full_name_en": "Nam Dinh Province",
+        "code_name": "nam_dinh",
+        "old_administrative_unit_id": 2,
+        "old_administrative_region_id": 3
+      }
+    }
+  ],
+  "old_wards": [
+    {
+      "code": "14089",
+      "name": "Xuân Trường",
+      "name_en": "Xuan Truong",
+      "full_name": "Thị trấn Xuân Trường",
+      "full_name_en": "Xuan Truong Township",
+      "code_name": "xuan_truong",
+      "old_district_code": "364",
+      "old_administrative_unit_id": 9,
+      "old_districts": {
+        "code": "364",
+        "name": "Xuân Trường",
+        "name_en": "Xuan Truong",
+        "full_name": "Huyện Xuân Trường",
+        "full_name_en": "Xuan Truong District",
+        "code_name": "xuan_truong",
+        "old_province_code": "36",
+        "old_administrative_unit_id": 7,
+        "old_provinces": {
+          "code": "36",
+          "name": "Nam Định",
+          "name_en": "Nam Dinh",
+          "full_name": "Tỉnh Nam Định",
+          "full_name_en": "Nam Dinh Province",
+          "code_name": "nam_dinh",
+          "old_administrative_unit_id": 2,
+          "old_administrative_region_id": 3
+        }
+      }
+    },
+    {
+      "code": "14116",
+      "name": "Xuân Ngọc",
+      "name_en": "Xuan Ngoc",
+      "full_name": "Xã Xuân Ngọc",
+      "full_name_en": "Xuan Ngoc Commune",
+      "code_name": "xuan_ngoc",
+      "old_district_code": "364",
+      "old_administrative_unit_id": 10,
+      "old_districts": {
+        "code": "364",
+        "name": "Xuân Trường",
+        "name_en": "Xuan Truong",
+        "full_name": "Huyện Xuân Trường",
+        "full_name_en": "Xuan Truong District",
+        "code_name": "xuan_truong",
+        "old_province_code": "36",
+        "old_administrative_unit_id": 7,
+        "old_provinces": {
+          "code": "36",
+          "name": "Nam Định",
+          "name_en": "Nam Dinh",
+          "full_name": "Tỉnh Nam Định",
+          "full_name_en": "Nam Dinh Province",
+          "code_name": "nam_dinh",
+          "old_administrative_unit_id": 2,
+          "old_administrative_region_id": 3
+        }
+      }
+    },
+    {
+      "code": "14143",
+      "name": "Xuân Ninh",
+      "name_en": "Xuan Ninh",
+      "full_name": "Xã Xuân Ninh",
+      "full_name_en": "Xuan Ninh Commune",
+      "code_name": "xuan_ninh",
+      "old_district_code": "364",
+      "old_administrative_unit_id": 10,
+      "old_districts": {
+        "code": "364",
+        "name": "Xuân Trường",
+        "name_en": "Xuan Truong",
+        "full_name": "Huyện Xuân Trường",
+        "full_name_en": "Xuan Truong District",
+        "code_name": "xuan_truong",
+        "old_province_code": "36",
+        "old_administrative_unit_id": 7,
+        "old_provinces": {
+          "code": "36",
+          "name": "Nam Định",
+          "name_en": "Nam Dinh",
+          "full_name": "Tỉnh Nam Định",
+          "full_name_en": "Nam Dinh Province",
+          "code_name": "nam_dinh",
+          "old_administrative_unit_id": 2,
+          "old_administrative_region_id": 3
+        }
+      }
+    },
+    {
+      "code": "14146",
+      "name": "Xuân Phúc",
+      "name_en": "Xuan Phuc",
+      "full_name": "Xã Xuân Phúc",
+      "full_name_en": "Xuan Phuc Commune",
+      "code_name": "xuan_phuc",
+      "old_district_code": "364",
+      "old_administrative_unit_id": 10,
+      "old_districts": {
+        "code": "364",
+        "name": "Xuân Trường",
+        "name_en": "Xuan Truong",
+        "full_name": "Huyện Xuân Trường",
+        "full_name_en": "Xuan Truong District",
+        "code_name": "xuan_truong",
+        "old_province_code": "36",
+        "old_administrative_unit_id": 7,
+        "old_provinces": {
+          "code": "36",
+          "name": "Nam Định",
+          "name_en": "Nam Dinh",
+          "full_name": "Tỉnh Nam Định",
+          "full_name_en": "Nam Dinh Province",
+          "code_name": "nam_dinh",
+          "old_administrative_unit_id": 2,
+          "old_administrative_region_id": 3
+        }
+      }
+    }
+  ]
+}

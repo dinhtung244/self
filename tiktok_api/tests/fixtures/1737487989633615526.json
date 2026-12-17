@@ -1,0 +1,982 @@
+{
+  "loaderData": {
+    "layout": null,
+    "(region)/pdp/(product_name_slug$)/(product_id)/page": {
+      "page_config": {
+        "components_map": [
+          {
+            "component_name": "product_info",
+            "component_data": {
+              "error_code": 0,
+              "error_message": "success",
+              "product_info": {
+                "status": 1,
+                "biz_code": 0,
+                "biz_type": 0,
+                "sold_count": "0",
+                "product_id": "1737487989633615526",
+                "seller_id": "7494931402454567590",
+                "title": "Sách tô màu - Tô màu tương tác: Hôm nay thư giãn bằng màu gì? (Tặng kèm Sticker) - Ban Biên tập Human Guide",
+                "images": [
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/bead2853fab14ccea85ecb82b963f1a1",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/bead2853fab14ccea85ecb82b963f1a1~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/bead2853fab14ccea85ecb82b963f1a1~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/bead2853fab14ccea85ecb82b963f1a1",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/bead2853fab14ccea85ecb82b963f1a1~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/bead2853fab14ccea85ecb82b963f1a1~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/39e294075ae24578afae926271ec6767",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/39e294075ae24578afae926271ec6767~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/39e294075ae24578afae926271ec6767~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/39e294075ae24578afae926271ec6767",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/39e294075ae24578afae926271ec6767~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/39e294075ae24578afae926271ec6767~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/9cb575998bb6442cbfe8b344c210480b",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9cb575998bb6442cbfe8b344c210480b~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9cb575998bb6442cbfe8b344c210480b~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/9cb575998bb6442cbfe8b344c210480b",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9cb575998bb6442cbfe8b344c210480b~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9cb575998bb6442cbfe8b344c210480b~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/141baf549bd1476f91e850693d34eb96",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/141baf549bd1476f91e850693d34eb96~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/141baf549bd1476f91e850693d34eb96~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/141baf549bd1476f91e850693d34eb96",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/141baf549bd1476f91e850693d34eb96~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/141baf549bd1476f91e850693d34eb96~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/2060e0fbf85d49579708fce810d58723",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2060e0fbf85d49579708fce810d58723~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2060e0fbf85d49579708fce810d58723~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/2060e0fbf85d49579708fce810d58723",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2060e0fbf85d49579708fce810d58723~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/2060e0fbf85d49579708fce810d58723~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/b21168739e0c45e1965916b6d359fcbf",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b21168739e0c45e1965916b6d359fcbf~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b21168739e0c45e1965916b6d359fcbf~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/b21168739e0c45e1965916b6d359fcbf",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b21168739e0c45e1965916b6d359fcbf~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b21168739e0c45e1965916b6d359fcbf~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/5825bbae91434189b440206273f05b5b",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5825bbae91434189b440206273f05b5b~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5825bbae91434189b440206273f05b5b~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/5825bbae91434189b440206273f05b5b",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5825bbae91434189b440206273f05b5b~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/5825bbae91434189b440206273f05b5b~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ]
+                  }
+                ],
+                "specifications": [
+                  {
+                    "name": "Địa chỉ tổ chức chịu trách nhiệm hàng hóa",
+                    "value": "Hà Nội"
+                  },
+                  {
+                    "name": "Tên tổ chức chịu trách nhiệm hàng hóa",
+                    "value": "sách Bách Việt"
+                  },
+                  {
+                    "name": "Loại bìa",
+                    "value": "Bìa mềm"
+                  },
+                  {
+                    "name": "Số trang",
+                    "value": "76"
+                  },
+                  {
+                    "name": "Người dịch",
+                    "value": "Yang Ying"
+                  },
+                  {
+                    "name": "Tác giả",
+                    "value": "Ban biên tập Human Guide"
+                  },
+                  {
+                    "name": "ISBN/ISSN",
+                    "value": "978-632-05-1089-4"
+                  },
+                  {
+                    "name": "Ngôn ngữ",
+                    "value": "Tiếng Việt"
+                  },
+                  {
+                    "name": "Nhà xuất bản",
+                    "value": "NXB Phụ nữ Việt Nam"
+                  },
+                  {
+                    "name": "Loại ấn bản",
+                    "value": "Ấn bản thông thường"
+                  },
+                  {
+                    "name": "Năm",
+                    "value": "2026"
+                  },
+                  {
+                    "name": "Số lượng trên mỗi gói",
+                    "value": "1"
+                  },
+                  {
+                    "name": "Phiên bản",
+                    "value": "Không rút gọn"
+                  },
+                  {
+                    "name": "Quốc gia xuất xứ",
+                    "value": "Việt Nam"
+                  },
+                  {
+                    "name": "Brand",
+                    "value": "Lemonbooks"
+                  }
+                ],
+                "header_video": {
+                  "duration": 19.819,
+                  "id": "v10c21g50000daj2rj7og65pacsqo6b0",
+                  "post_url": "https://p16-oec-sg.ibyteimg.com/tos-alisg-v-f466fc-sg/o8wBN3qnCWFMEMpCFiDtWIQDMgSQpGYBsefQ5y~tplv-aphluv4xwc-resize-jpeg:300:300.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=c940a200&idc=my2&from=1826719393",
+                  "media_type": "video",
+                  "video_infos": [
+                    {
+                      "width": 576,
+                      "height": 1024,
+                      "url_expire": "1796888208",
+                      "size": "3058516",
+                      "main_url": "https://v77.tiktokcdn.com/38ff79cfb2210bd7f29ed283ae6397cc/6b1a5690/video/tos/alisg/tos-alisg-v-f466fc-sg/oQIWPqhB6mdqGw5YZaCEYzA0amCzQtUiAsLiU/?a=1180&bti=PDM8QDI2M2A%3D&&bt=1205&ft=.NpOcInz7ThkOa2VXq8Zmo&mime_type=video_mp4&rc=aTw1NDY6ZWg2ZjllN2U6OEBpMzl0ZnM5cm01ZDMzODRmNEAxMi8uY180NTExYzIzNC5gYSNfbHBeMmQ0b2dhLS1kLy1zcw%3D%3D&vvpl=1&l=202612091536290DC99E3F6894B11A32ED&btag=e000b8000",
+                      "backup_url": "https://v16m.tiktokcdn.com/cd2a6584afc2ee3a3723f0ecf3459c60/6b1a5690/video/tos/alisg/tos-alisg-v-f466fc-sg/oQIWPqhB6mdqGw5YZaCEYzA0amCzQtUiAsLiU/?a=1180&bti=PDM8QDI2M2A%3D&&bt=1205&ft=.NpOcInz7ThkOa2VXq8Zmo&mime_type=video_mp4&rc=aTw1NDY6ZWg2ZjllN2U6OEBpMzl0ZnM5cm01ZDMzODRmNEAxMi8uY180NTExYzIzNC5gYSNfbHBeMmQ0b2dhLS1kLy1zcw%3D%3D&vvpl=1&l=202612091536290DC99E3F6894B11A32ED&btag=e000b8000",
+                      "format": "mp4"
+                    },
+                    {
+                      "width": 720,
+                      "height": 1280,
+                      "url_expire": "1796888208",
+                      "size": "3998634",
+                      "main_url": "https://v77.tiktokcdn.com/68387cf8913819707c6c28c242197030/6b1a5690/video/tos/alisg/tos-alisg-v-f466fc-sg/o8PDZitEwAAmiLzUWGhdCaYLz5QqI30UsBmYd/?a=1180&bti=PDM8QDI2M2A%3D&&bt=1576&ft=.NpOcInz7ThkOa2VXq8Zmo&mime_type=video_mp4&rc=NWc6Zjk7aDo5ZjZlODo6OkBpMzl0ZnM5cm01ZDMzODRmNEAzLy4vYmAxNWAxMl8zNjFhYSNfbHBeMmQ0b2dhLS1kLy1zcw%3D%3D&vvpl=1&l=202612091536290DC99E3F6894B11A32ED&btag=e000b8000",
+                      "backup_url": "https://v16m.tiktokcdn.com/ce44c30d1b6822106282a9467b34c43f/6b1a5690/video/tos/alisg/tos-alisg-v-f466fc-sg/o8PDZitEwAAmiLzUWGhdCaYLz5QqI30UsBmYd/?a=1180&bti=PDM8QDI2M2A%3D&&bt=1576&ft=.NpOcInz7ThkOa2VXq8Zmo&mime_type=video_mp4&rc=NWc6Zjk7aDo5ZjZlODo6OkBpMzl0ZnM5cm01ZDMzODRmNEAzLy4vYmAxNWAxMl8zNjFhYSNfbHBeMmQ0b2dhLS1kLy1zcw%3D%3D&vvpl=1&l=202612091536290DC99E3F6894B11A32ED&btag=e000b8000",
+                      "format": "mp4"
+                    }
+                  ]
+                },
+                "desc_video": {
+                  "duration": 19.819,
+                  "id": "v10c21g50000daj2rj7og65pacsqo6b0",
+                  "post_url": "https://p16-oec-sg.ibyteimg.com/tos-alisg-v-f466fc-sg/o8wBN3qnCWFMEMpCFiDtWIQDMgSQpGYBsefQ5y~tplv-aphluv4xwc-resize-jpeg:300:300.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=c940a200&idc=my2&from=1826719393",
+                  "media_type": "video",
+                  "video_infos": [
+                    {
+                      "width": 576,
+                      "height": 1024,
+                      "url_expire": "1796888208",
+                      "size": "3058516",
+                      "main_url": "https://v77.tiktokcdn.com/38ff79cfb2210bd7f29ed283ae6397cc/6b1a5690/video/tos/alisg/tos-alisg-v-f466fc-sg/oQIWPqhB6mdqGw5YZaCEYzA0amCzQtUiAsLiU/?a=1180&bti=PDM8QDI2M2A%3D&&bt=1205&ft=.NpOcInz7ThkOa2VXq8Zmo&mime_type=video_mp4&rc=aTw1NDY6ZWg2ZjllN2U6OEBpMzl0ZnM5cm01ZDMzODRmNEAxMi8uY180NTExYzIzNC5gYSNfbHBeMmQ0b2dhLS1kLy1zcw%3D%3D&vvpl=1&l=202612091536290DC99E3F6894B11A32ED&btag=e000b8000",
+                      "backup_url": "https://v16m.tiktokcdn.com/cd2a6584afc2ee3a3723f0ecf3459c60/6b1a5690/video/tos/alisg/tos-alisg-v-f466fc-sg/oQIWPqhB6mdqGw5YZaCEYzA0amCzQtUiAsLiU/?a=1180&bti=PDM8QDI2M2A%3D&&bt=1205&ft=.NpOcInz7ThkOa2VXq8Zmo&mime_type=video_mp4&rc=aTw1NDY6ZWg2ZjllN2U6OEBpMzl0ZnM5cm01ZDMzODRmNEAxMi8uY180NTExYzIzNC5gYSNfbHBeMmQ0b2dhLS1kLy1zcw%3D%3D&vvpl=1&l=202612091536290DC99E3F6894B11A32ED&btag=e000b8000",
+                      "format": "mp4"
+                    },
+                    {
+                      "width": 720,
+                      "height": 1280,
+                      "url_expire": "1796888208",
+                      "size": "3998634",
+                      "main_url": "https://v77.tiktokcdn.com/68387cf8913819707c6c28c242197030/6b1a5690/video/tos/alisg/tos-alisg-v-f466fc-sg/o8PDZitEwAAmiLzUWGhdCaYLz5QqI30UsBmYd/?a=1180&bti=PDM8QDI2M2A%3D&&bt=1576&ft=.NpOcInz7ThkOa2VXq8Zmo&mime_type=video_mp4&rc=NWc6Zjk7aDo5ZjZlODo6OkBpMzl0ZnM5cm01ZDMzODRmNEAzLy4vYmAxNWAxMl8zNjFhYSNfbHBeMmQ0b2dhLS1kLy1zcw%3D%3D&vvpl=1&l=202612091536290DC99E3F6894B11A32ED&btag=e000b8000",
+                      "backup_url": "https://v16m.tiktokcdn.com/ce44c30d1b6822106282a9467b34c43f/6b1a5690/video/tos/alisg/tos-alisg-v-f466fc-sg/o8PDZitEwAAmiLzUWGhdCaYLz5QqI30UsBmYd/?a=1180&bti=PDM8QDI2M2A%3D&&bt=1576&ft=.NpOcInz7ThkOa2VXq8Zmo&mime_type=video_mp4&rc=NWc6Zjk7aDo5ZjZlODo6OkBpMzl0ZnM5cm01ZDMzODRmNEAzLy4vYmAxNWAxMl8zNjFhYSNfbHBeMmQ0b2dhLS1kLy1zcw%3D%3D&vvpl=1&l=202612091536290DC99E3F6894B11A32ED&btag=e000b8000",
+                      "format": "mp4"
+                    }
+                  ]
+                },
+                "desc_blocks": [
+                  {
+                    "type": "text",
+                    "text": "1. THÔNG TIN SÁCH:",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{MS4gV_0}}",
+                      "arguments": {
+                        "{{MS4gV_0}}": {
+                          "text_attribute": {
+                            "text": "1. THÔNG TIN SÁCH:",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Tên sách: TÔ MÀU TƯƠNG TÁC, HÔM NAY THƯ GIÃN BẰNG MÀU GÌ",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{VMOqb_0}}",
+                      "arguments": {
+                        "{{VMOqb_0}}": {
+                          "text_attribute": {
+                            "text": "Tên sách: TÔ MÀU TƯƠNG TÁC, HÔM NAY THƯ GIÃN BẰNG MÀU GÌ",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Thể loại: Sách tô màu",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{VGjhu_0}}",
+                      "arguments": {
+                        "{{VGjhu_0}}": {
+                          "text_attribute": {
+                            "text": "Thể loại: Sách tô màu",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Tác giả: Ban biên tập Human Guide",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{VMOhY_0}}",
+                      "arguments": {
+                        "{{VMOhY_0}}": {
+                          "text_attribute": {
+                            "text": "Tác giả: Ban biên tập Human Guide",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Dịch giả: Yang Ying",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{ROG7i_0}}",
+                      "arguments": {
+                        "{{ROG7i_0}}": {
+                          "text_attribute": {
+                            "text": "Dịch giả: Yang Ying",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Khổ sách: 19*24 cm",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{S2jhu_0}}",
+                      "arguments": {
+                        "{{S2jhu_0}}": {
+                          "text_attribute": {
+                            "text": "Khổ sách: 19*24 cm",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Số trang: 76",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{U+G7k_0}}",
+                      "arguments": {
+                        "{{U+G7k_0}}": {
+                          "text_attribute": {
+                            "text": "Số trang: 76",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hình thức: Bìa mềm",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{SMOsb_0}}",
+                      "arguments": {
+                        "{{SMOsb_0}}": {
+                          "text_attribute": {
+                            "text": "Hình thức: Bìa mềm",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Giá bìa: 89.000 VNĐ",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{R2nDo_0}}",
+                      "arguments": {
+                        "{{R2nDo_0}}": {
+                          "text_attribute": {
+                            "text": "Giá bìa: 89.000 VNĐ",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Số ISBN: 978-632-05-1089-4",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{U+G7k_0}}",
+                      "arguments": {
+                        "{{U+G7k_0}}": {
+                          "text_attribute": {
+                            "text": "Số ISBN: 978-632-05-1089-4",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "NXB Phụ nữ Việt Nam",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{TlhCI_0}}",
+                      "arguments": {
+                        "{{TlhCI_0}}": {
+                          "text_attribute": {
+                            "text": "NXB Phụ nữ Việt Nam",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Thời gian phát hành: Tháng 9/2026",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{VGjhu_0}}",
+                      "arguments": {
+                        "{{VGjhu_0}}": {
+                          "text_attribute": {
+                            "text": "Thời gian phát hành: Tháng 9/2026",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "2. GIỚI THIỆU NỘI DUNG:",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{Mi4gR_0}}",
+                      "arguments": {
+                        "{{Mi4gR_0}}": {
+                          "text_attribute": {
+                            "text": "2. GIỚI THIỆU NỘI DUNG:",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Không chỉ là cuốn sách tô màu, đây còn là hành trình đánh thức trí tưởng tượng và khám phá chính mình.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{S2jDt_0}}",
+                      "arguments": {
+                        "{{S2jDt_0}}": {
+                          "text_attribute": {
+                            "text": "Không chỉ là cuốn sách tô màu, đây còn là hành trình đánh thức trí tưởng tượng và khám phá chính mình.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Mỗi trang sách mở ra một thử thách nhỏ, nơi người đọc không chỉ tô màu mà còn biến những ý tưởng trên giấy thành một thế giới của riêng mình. Từng nhiệm vụ tưởng như đơn giản lại trở thành một trò chơi sáng tạo đầy bất ngờ, nơi đôi tay chuyển động, trí óc suy nghĩ và trí tưởng tượng được thỏa sức bay xa.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{TeG7l_0}}",
+                      "arguments": {
+                        "{{TeG7l_0}}": {
+                          "text_attribute": {
+                            "text": "Mỗi trang sách mở ra một thử thách nhỏ, nơi người đọc không chỉ tô màu mà còn biến những ý tưởng trên giấy thành một thế giới của riêng mình. Từng nhiệm vụ tưởng như đơn giản lại trở thành một trò chơi sáng tạo đầy bất ngờ, nơi đôi tay chuyển động, trí óc suy nghĩ và trí tưởng tượng được thỏa sức bay xa.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Với học sinh, cuốn sách là cách thư giãn thú vị sau giờ học, đồng thời giúp các em khám phá những khả năng mà có thể chính mình chưa từng nhận ra. Với",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{VuG7m_0}}",
+                      "arguments": {
+                        "{{VuG7m_0}}": {
+                          "text_attribute": {
+                            "text": "Với học sinh, cuốn sách là cách thư giãn thú vị sau giờ học, đồng thời giúp các em khám phá những khả năng mà có thể chính mình chưa từng nhận ra. Với",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "những người đi làm bận rộn, đây là khoảng lặng dịu dàng để tạm quên áp lực, tìm lại niềm vui sau một ngày căng thẳng. Còn với những tâm hồn yêu nghệ thuật, mỗi trang sách có thể trở thành một tia cảm hứng, khơi mở ý tưởng và thôi thúc họ mạnh dạn thể hiện cá tính sáng tạo.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{bmjhu_0}}",
+                      "arguments": {
+                        "{{bmjhu_0}}": {
+                          "text_attribute": {
+                            "text": "những người đi làm bận rộn, đây là khoảng lặng dịu dàng để tạm quên áp lực, tìm lại niềm vui sau một ngày căng thẳng. Còn với những tâm hồn yêu nghệ thuật, mỗi trang sách có thể trở thành một tia cảm hứng, khơi mở ý tưởng và thôi thúc họ mạnh dạn thể hiện cá tính sáng tạo.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hãy cầm bút và bắt đầu tạo nên thế giới của riêng bạn",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{SMOje_0}}",
+                      "arguments": {
+                        "{{SMOje_0}}": {
+                          "text_attribute": {
+                            "text": "Hãy cầm bút và bắt đầu tạo nên thế giới của riêng bạn",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "price": {
+                  "symbol_position": 0,
+                  "is_interval_price": false,
+                  "real_price": "67.392₫",
+                  "original_price": "103.680₫",
+                  "discount": "-35%",
+                  "currency": "VND",
+                  "currency_symbol": "₫",
+                  "min_sku_price": "67.392",
+                  "min_sku_original_price": "103.680"
+                },
+                "sale_props": [
+                  {
+                    "has_image": false,
+                    "has_extended_images": false,
+                    "prop_id": "7668891105865369351",
+                    "prop_name": "Thông số",
+                    "sale_prop_values": [
+                      {
+                        "prop_value_id": "7668891105865385735",
+                        "prop_value": "Mặc định"
+                      }
+                    ]
+                  }
+                ],
+                "skus": [
+                  {
+                    "status": 1,
+                    "stock": 100,
+                    "purchase_limit": 200,
+                    "sku_id": "1737487991507617446",
+                    "sale_prop_value_ids": "7668891105865385735",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "7668891105865369351",
+                        "prop_name": "Thông số",
+                        "prop_value_id": "7668891105865385735",
+                        "prop_value": "Mặc định"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "67.392",
+                      "origin_price_format": "103.680",
+                      "discount_format": "35%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "67392",
+                      "origin_price_decimal": "103680",
+                      "discount_decimal": "0.35",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7198558302980425477"
+                  }
+                ],
+                "default_sku_id": "1737487991507617446",
+                "logistic": {
+                  "delivery_option": 1,
+                  "is_default": true,
+                  "free_shipping": false,
+                  "reachable": true,
+                  "delivery_min_days": 4,
+                  "delivery_max_days": 4,
+                  "delivery_name": "J&T Express",
+                  "lead_time": "Dec 13",
+                  "shipping_fee": {
+                    "price_str": "From 35.500₫",
+                    "price_val": "35500",
+                    "currency": "VND"
+                  },
+                  "original_shipping_val": "35500",
+                  "logistics_service_id": "7638487515905099521",
+                  "event_tracking": {
+                    "select_service_id": "7638487515905099521",
+                    "shipping_price_after_coupon": "35500",
+                    "shipping_type": "standard",
+                    "global_shipping": "0",
+                    "is_display_fastest": "0",
+                    "is_instant_tag": "0",
+                    "is_late_guarantee": "0",
+                    "is_next_day_delivery": "0",
+                    "shipping_currency": "VND",
+                    "est_delivery_day_min": "4",
+                    "holiday_flag": "0",
+                    "is_1_day_shipping": "0",
+                    "ship_from": "local",
+                    "shipping_price_origin": "35500",
+                    "est_delivery_day_expected": "0",
+                    "est_logistic_delivery_day_min": "0",
+                    "is_plus_effective": "0",
+                    "est_logistic_delivery_day_max": "0",
+                    "logistics_test_info_v2": "{\"edt_metrics\":\"{\\\"base_info\\\":{\\\"time_zone\\\":\\\"Asia/Ho_Chi_Minh\\\"},\\\"exp_out\\\":{\\\"exp_edt\\\":\\\"4_4\\\",\\\"before_xdd_flatten\\\":\\\"4_4\\\"}}\"}",
+                    "ship_in_bd": "null",
+                    "ship_in_cd": "null",
+                    "shipping_price": "35500",
+                    "is_ontime_compensation_show": "0",
+                    "est_delivery_bday_min": "0",
+                    "est_delivery_day_max": "4"
+                  }
+                },
+                "seller": {
+                  "rating_value": 4.4,
+                  "product_count": "146",
+                  "seller_id": "7494931402454567590",
+                  "name": "Sách Bách Việt",
+                  "avatar": {
+                    "width": 300,
+                    "height": 300,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/14c0548b33c14fd7b81298d82d1238c5",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/14c0548b33c14fd7b81298d82d1238c5~tplv-aphluv4xwc-resize-png:300:300.png?dr=15580&t=555f072d&ps=933b5bde&shp=905da467&shcp=6ce186a1&idc=my2&from=2422056039",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/14c0548b33c14fd7b81298d82d1238c5~tplv-aphluv4xwc-resize-png:300:300.png?dr=15580&t=555f072d&ps=933b5bde&shp=905da467&shcp=6ce186a1&idc=my2&from=2422056039"
+                    ]
+                  },
+                  "shop_link": "aweme://ec/store?custom_params=%7B%22custom_id_type%22%3A0%2C%22decorate_insert_items%22%3A%5B1737487989633615526%5D%7D&sellerId=7494931402454567590&store_page_version=3&url_maker=shop_schema_sdk",
+                  "rating": "4.4"
+                },
+                "review": {
+                  "review_count_str": "0"
+                },
+                "legit_warnings": [],
+                "button_area_id": "default",
+                "page_sections": [
+                  "header_image",
+                  "lock_up",
+                  "sku_selection_top_divider",
+                  "sku_selection",
+                  "first_screen_bottom_divider",
+                  "deals",
+                  "deals_bottom_divider",
+                  "logistic",
+                  "logistic_bottom_divider",
+                  "sea_creator_video",
+                  "sea_creator_video_bottom_divider",
+                  "shop_group",
+                  "about_this_product",
+                  "about_this_product_bottom_divider",
+                  "recommendation_ymal"
+                ],
+                "promotion_logos": [
+                  {
+                    "width": 183,
+                    "height": 45,
+                    "uri": "tos-maliva-i-acgf4d7es9-us/top_choice_star_shop.png",
+                    "url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-acgf4d7es9-us/top_choice_star_shop.png~tplv-o3syd03w52-resize-png:183:45.png?dr=15580&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-acgf4d7es9-us/top_choice_star_shop.png~tplv-o3syd03w52-resize-png:183:45.png?dr=15580&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my2&from=3376456192"
+                    ]
+                  }
+                ]
+              },
+              "shop_info": {
+                "seller_id": "7494931402454567590",
+                "sold_count": 18168,
+                "on_sell_product_count": 146,
+                "review_count": 1573,
+                "global_seller_id": "7494931402454567590",
+                "rate_display_style": 2,
+                "global_sold_count": "18168",
+                "followers_count": "6266",
+                "video_count": "637",
+                "enable_follow": true,
+                "shop_name": "Sách Bách Việt",
+                "shop_logo": {
+                  "height": 300,
+                  "width": 300,
+                  "uri": "tos-alisg-i-aphluv4xwc-sg/14c0548b33c14fd7b81298d82d1238c5",
+                  "url_list": [
+                    "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/14c0548b33c14fd7b81298d82d1238c5~tplv-aphluv4xwc-resize-webp:300:300.webp?dr=15582&t=555f072d&ps=933b5bde&shp=905da467&shcp=607f11de&idc=my2&from=2422056039",
+                    "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/14c0548b33c14fd7b81298d82d1238c5~tplv-aphluv4xwc-resize-webp:300:300.webp?dr=15582&t=555f072d&ps=933b5bde&shp=905da467&shcp=607f11de&idc=my2&from=2422056039"
+                  ]
+                },
+                "shop_rating": "4.4",
+                "shop_link": "https://shop.tiktok.com/vn/store/sach-bach-viet/7494931402454567590",
+                "background": {
+                  "is_default": true,
+                  "image": {
+                    "height": 300,
+                    "width": 300,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/14c0548b33c14fd7b81298d82d1238c5",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/14c0548b33c14fd7b81298d82d1238c5~tplv-aphluv4xwc-resize-webp:300:300.webp?dr=15582&t=555f072d&ps=933b5bde&shp=905da467&shcp=607f11de&idc=my2&from=2422056039",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/14c0548b33c14fd7b81298d82d1238c5~tplv-aphluv4xwc-resize-webp:300:300.webp?dr=15582&t=555f072d&ps=933b5bde&shp=905da467&shcp=607f11de&idc=my2&from=2422056039"
+                    ]
+                  },
+                  "shop_background_type": 3
+                },
+                "format_sold_count": "18.2K",
+                "region": "VN",
+                "display_on_sell_product_count": "146",
+                "format_global_sold_count": "18.2K",
+                "format_followers_count": "6.2K+",
+                "format_video_count": "637",
+                "store_sub_score": [
+                  {
+                    "score": 0.7323,
+                    "type": 1,
+                    "score_percentage": "73",
+                    "high_light_tag": 0,
+                    "platform_rate_type": 0
+                  },
+                  {
+                    "score": 0.7510180337405469,
+                    "type": 2,
+                    "score_percentage": "75",
+                    "high_light_tag": 0,
+                    "platform_rate_type": 0
+                  }
+                ],
+                "worst_rating": "0",
+                "best_rating": "5",
+                "creator_name": "Sách Bách Việt",
+                "desc": "Shop Sách Bách Việt on TikTok Shop! 18.2K sold, 6.2K+ followers. 75+% Ships in 48h, 73+% replies in 24h. Join the trend!",
+                "shop_exp_scores": [
+                  {
+                    "shop_sub_score_type": 3,
+                    "format_score": "-",
+                    "score_description": "Positive feedback",
+                    "platform_rate_type": 0
+                  },
+                  {
+                    "shop_sub_score_type": 2,
+                    "format_score": "75%",
+                    "score_description": "Ships within 48h",
+                    "platform_rate_type": 0
+                  },
+                  {
+                    "shop_sub_score_type": 1,
+                    "format_score": "73%",
+                    "score_description": "24h response rate",
+                    "platform_rate_type": 0
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

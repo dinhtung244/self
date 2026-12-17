@@ -1,0 +1,24 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.sqlite3
+local_uploads/
+node_modules/
+.next/
+.DS_Store
+
+# Private credentials, logs and local tooling
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+.coverage
+htmlcov/
+
+# Vercel project links and downloaded credentials remain local.
+.vercel/

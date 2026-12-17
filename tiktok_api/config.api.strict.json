@@ -1,0 +1,20 @@
+{
+  "search_keywords": [
+    "kem đánh răng",
+    "dầu gội"
+  ],
+  "include_keywords": [],
+  "exclude_keywords": [
+    "SLS",
+    "triclosan",
+    "paraben"
+  ],
+  "exclude_brands": [
+    "Colgate",
+    "P/S",
+    "Sensodyne"
+  ],
+  "filter_mode": "strict_ingredient",
+  "max_pages_per_keyword": 1,
+  "max_detail_requests": 15
+}

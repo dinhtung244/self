@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-video-composer"
+version = "0.1.0"
+description = "JSON-driven local FFmpeg post-production for affiliate videos"
+requires-python = ">=3.11,<3.14"
+dependencies = []
+
+[project.optional-dependencies]
+asr = ["faster-whisper==1.2.1", "av>=11,<19"]
+tts = ["vieneu==3.8.7"]
+benchmark = ["psutil==7.2.2"]
+
+[project.scripts]
+video-composer = "video_composer.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["video_composer*"]
+
+[tool.setuptools.package-data]
+video_composer = ["web/*.html", "web/*.css", "web/*.js"]

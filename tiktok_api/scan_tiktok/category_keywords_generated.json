@@ -1,0 +1,64 @@
+{
+  "859400": "ly cốc bình nước",
+  "859528": "dụng cụ nhà bếp",
+  "859016": "dụng cụ làm bánh",
+  "858632": "dao nhà bếp",
+  "859144": "nồi chảo",
+  "858888": "dụng cụ pha chế",
+  "859272": "bát đĩa thìa đũa",
+  "858760": "dụng cụ nướng BBQ",
+  "858504": "dụng cụ pha trà cà phê",
+  "902408": "túi xách nữ",
+  "902536": "túi xách nam",
+  "902792": "túi đa năng",
+  "902664": "vali túi du lịch",
+  "902920": "phụ kiện túi xách",
+  "852232": "đồ vệ sinh nhà cửa",
+  "851976": "đồ dùng nhà tắm",
+  "851848": [
+    {
+      "keyword": "đồ sắp xếp nhà cửa",
+      "group": "nha_cua"
+    },
+    {
+      "keyword": "túi treo đựng đồ",
+      "group": "tui_treo"
+    },
+    {
+      "keyword": "túi vải treo tường",
+      "group": "tui_treo"
+    },
+    {
+      "keyword": "túi treo nhiều ngăn",
+      "group": "tui_treo"
+    },
+    {
+      "keyword": "túi treo sau cửa",
+      "group": "tui_treo"
+    },
+    {
+      "keyword": "túi treo đầu giường",
+      "group": "tui_treo"
+    },
+    {
+      "keyword": "giỏ vải treo tường",
+      "group": "tui_treo"
+    },
+    {
+      "keyword": "túi lưới treo đựng đồ",
+      "group": "tui_treo"
+    },
+    {
+      "keyword": "túi treo tủ quần áo",
+      "group": "tui_treo"
+    },
+    {
+      "keyword": "túi treo đựng túi nilon",
+      "group": "tui_treo"
+    }
+  ],
+  "852104": "đồ trang trí nhà cửa",
+  "852488": "đồ trang trí tiệc",
+  "852360": "dụng cụ giặt giũ",
+  "852616": "đồ gia dụng tiện ích"
+}

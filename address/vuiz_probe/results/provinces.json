@@ -1,0 +1,172 @@
+[
+  {
+    "code": "91",
+    "name": "An Giang",
+    "full_name": "Tỉnh An Giang"
+  },
+  {
+    "code": "24",
+    "name": "Bắc Ninh",
+    "full_name": "Tỉnh Bắc Ninh"
+  },
+  {
+    "code": "96",
+    "name": "Cà Mau",
+    "full_name": "Tỉnh Cà Mau"
+  },
+  {
+    "code": "92",
+    "name": "Cần Thơ",
+    "full_name": "Thành phố Cần Thơ"
+  },
+  {
+    "code": "04",
+    "name": "Cao Bằng",
+    "full_name": "Tỉnh Cao Bằng"
+  },
+  {
+    "code": "48",
+    "name": "Đà Nẵng",
+    "full_name": "Thành phố Đà Nẵng"
+  },
+  {
+    "code": "66",
+    "name": "Đắk Lắk",
+    "full_name": "Tỉnh Đắk Lắk"
+  },
+  {
+    "code": "11",
+    "name": "Điện Biên",
+    "full_name": "Tỉnh Điện Biên"
+  },
+  {
+    "code": "75",
+    "name": "Đồng Nai",
+    "full_name": "Thành phố Đồng Nai"
+  },
+  {
+    "code": "82",
+    "name": "Đồng Tháp",
+    "full_name": "Tỉnh Đồng Tháp"
+  },
+  {
+    "code": "52",
+    "name": "Gia Lai",
+    "full_name": "Tỉnh Gia Lai"
+  },
+  {
+    "code": "01",
+    "name": "Hà Nội",
+    "full_name": "Thành phố Hà Nội"
+  },
+  {
+    "code": "42",
+    "name": "Hà Tĩnh",
+    "full_name": "Tỉnh Hà Tĩnh"
+  },
+  {
+    "code": "31",
+    "name": "Hải Phòng",
+    "full_name": "Thành phố Hải Phòng"
+  },
+  {
+    "code": "79",
+    "name": "Hồ Chí Minh",
+    "full_name": "Thành phố Hồ Chí Minh"
+  },
+  {
+    "code": "46",
+    "name": "Huế",
+    "full_name": "Thành phố Huế"
+  },
+  {
+    "code": "33",
+    "name": "Hưng Yên",
+    "full_name": "Tỉnh Hưng Yên"
+  },
+  {
+    "code": "56",
+    "name": "Khánh Hoà",
+    "full_name": "Tỉnh Khánh Hoà"
+  },
+  {
+    "code": "12",
+    "name": "Lai Châu",
+    "full_name": "Tỉnh Lai Châu"
+  },
+  {
+    "code": "68",
+    "name": "Lâm Đồng",
+    "full_name": "Tỉnh Lâm Đồng"
+  },
+  {
+    "code": "20",
+    "name": "Lạng Sơn",
+    "full_name": "Tỉnh Lạng Sơn"
+  },
+  {
+    "code": "15",
+    "name": "Lào Cai",
+    "full_name": "Tỉnh Lào Cai"
+  },
+  {
+    "code": "40",
+    "name": "Nghệ An",
+    "full_name": "Tỉnh Nghệ An"
+  },
+  {
+    "code": "37",
+    "name": "Ninh Bình",
+    "full_name": "Tỉnh Ninh Bình"
+  },
+  {
+    "code": "25",
+    "name": "Phú Thọ",
+    "full_name": "Tỉnh Phú Thọ"
+  },
+  {
+    "code": "51",
+    "name": "Quảng Ngãi",
+    "full_name": "Tỉnh Quảng Ngãi"
+  },
+  {
+    "code": "22",
+    "name": "Quảng Ninh",
+    "full_name": "Tỉnh Quảng Ninh"
+  },
+  {
+    "code": "44",
+    "name": "Quảng Trị",
+    "full_name": "Tỉnh Quảng Trị"
+  },
+  {
+    "code": "14",
+    "name": "Sơn La",
+    "full_name": "Tỉnh Sơn La"
+  },
+  {
+    "code": "80",
+    "name": "Tây Ninh",
+    "full_name": "Tỉnh Tây Ninh"
+  },
+  {
+    "code": "19",
+    "name": "Thái Nguyên",
+    "full_name": "Tỉnh Thái Nguyên"
+  },
+  {
+    "code": "38",
+    "name": "Thanh Hoá",
+    "full_name": "Tỉnh Thanh Hoá"
+  },
+  {
+    "code": "08",
+    "name": "Tuyên Quang",
+    "full_name": "Tỉnh Tuyên Quang"
+  },
+  {
+    "code": "86",
+    "name": "Vĩnh Long",
+    "full_name": "Tỉnh Vĩnh Long"
+  }
+]

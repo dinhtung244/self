@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lightning · Product Research</title>
+  <link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/research.css">
+  <script defer src="/assets/research.js"></script>
+</head>
+<body>
+<header><a class="wordmark" href="/">LIGHTNING <span>LAB</span></a><nav class="r-nav" aria-label="Điều hướng"><a href="/">Sàng lọc sản phẩm</a><a href="/research" aria-current="page">Product Research</a></nav></header>
+<main>
+  <section class="intro r-intro"><p class="eyebrow">TIKTOK → FACEBOOK ADS</p><h1>Từ listing đến<br><span>quảng cáo liên quan.</span></h1><p>Tra cứu dữ liệu đã thu thập. Chọn một sản phẩm TikTok để xem quảng cáo ứng viên cùng loại sản phẩm.</p></section>
+  <p class="note r-disclaimer">Matching ở cấp loại sản phẩm, chưa xác minh cùng thương hiệu, mẫu mã hoặc SKU. Lượt bán và trạng thái quảng cáo phản ánh dữ liệu tại lần thu thập, không phải dữ liệu trực tiếp.</p>
+  <div id="r-error" class="error" role="alert" hidden></div>
+  <div class="r-layout">
+    <section class="panel r-list-panel" aria-labelledby="r-list-title">
+      <div class="panel-title"><span class="step">01</span><div><h2 id="r-list-title">Chọn listing TikTok</h2><p>Tra cứu trong ba nhóm ngành hàng.</p></div></div>
+      <form id="r-filters">
+        <label>Ngành hàng<select id="r-category" name="category" required><option value="nha_bep">Nhà bếp</option><option value="tui_treo">Túi treo lưu trữ</option><option value="nha_cua">Nhà cửa</option></select></label>
+        <label>Tên sản phẩm<input id="r-query" name="q" type="search" maxlength="150" placeholder="Tìm có dấu hoặc không dấu"></label>
+        <div class="field-row"><label>Giá từ (₫)<input id="r-min" name="min_price" type="number" min="0" max="1000000000000" placeholder="Không giới hạn"></label><label>Giá đến (₫)<input id="r-max" name="max_price" type="number" min="0" max="1000000000000" placeholder="Không giới hạn"></label></div>
+        <label>Keyword cụm<input name="keyword" maxlength="150"></label><label>Shop<input name="shop" maxlength="150"></label>
+<div class="field-row"><label>Lượt bán từ<input name="min_sold" type="number" min="0"></label><label>Lượt bán đến<input name="max_sold" type="number" min="0"></label></div>
+<label>Phân loại<select name="classification_status"><option value="">Các nhãn thuộc ngành</option><option value="candidate_assigned">Nhãn chi tiết · ứng viên</option><option value="category_only_candidate">Chỉ category</option></select></label>
+<label>Quảng cáo liên quan<select name="has_ads"><option value="">Tất cả</option><option value="true">Có ứng viên</option><option value="false">Chưa có ứng viên</option></select></label>
+<label>Sắp xếp<select id="r-sort" name="sort"><option value="sold_desc">Lượt bán: cao → thấp</option><option value="price_asc">Giá: thấp → cao</option><option value="price_desc">Giá: cao → thấp</option></select></label>
+        <button class="primary" type="submit">Xem sản phẩm <span>↗</span></button>
+      </form>
+      <p id="r-product-status" class="r-status" role="status" aria-live="polite">Đang kết nối dữ liệu…</p>
+      <div id="r-products" class="r-products" aria-busy="true"></div>
+      <nav id="r-products-pager" class="r-pager" aria-label="Trang sản phẩm"></nav>
+    </section>
+    <section class="r-ad-panel" aria-labelledby="r-ads-title">
+      <div class="result-heading"><div><p class="eyebrow">02 · QUẢNG CÁO ỨNG VIÊN</p><h2 id="r-ads-title">Chọn một sản phẩm để xem</h2></div></div>
+      <p id="r-ad-status" class="status" role="status" aria-live="polite">Ứng viên được xếp trong từng phương pháp; điểm V8 và V11 không so sánh trực tiếp.</p>
+      <div id="r-ads" class="r-ads"><div class="empty"><div class="empty-icon">↗</div><h3>Bắt đầu từ một listing</h3><p>Danh sách giữ cả sản phẩm chưa có cluster hoặc chưa có quảng cáo ứng viên.</p></div></div>
+      <nav id="r-ads-pager" class="r-pager" aria-label="Trang quảng cáo"></nav>
+    </section>
+  </div>
+  <footer>Product Research · Dữ liệu offline đã thu thập · Không gọi API Search/Detail khi tra cứu. Media CDN có thể hết hạn.</footer>
+</main>
+</body></html>

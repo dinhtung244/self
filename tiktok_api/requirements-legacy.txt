@@ -1,0 +1,3 @@
+# Optional browser fallback for the archived PDP CLI; never deployed with web demo.
+-r requirements.txt
+playwright==1.65.3

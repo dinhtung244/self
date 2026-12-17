@@ -1,0 +1,20 @@
+{
+  "search_keywords": [
+    "dầu gội thảo dược"
+  ],
+  "include_keywords": [],
+  "exclude_keywords": [
+    "SLS",
+    "triclosan",
+    "paraben"
+  ],
+  "exclude_brands": [
+    "Colgate",
+    "P/S",
+    "Sensodyne"
+  ],
+  "filter_mode": "keyword_screening",
+  "max_pages_per_keyword": 2,
+  "max_detail_requests": 5,
+  "max_search_requests": 2
+}

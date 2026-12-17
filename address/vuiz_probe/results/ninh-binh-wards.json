@@ -1,0 +1,647 @@
+[
+  {
+    "code": "13579",
+    "name": "Bắc Lý",
+    "full_name": "Xã Bắc Lý"
+  },
+  {
+    "code": "13540",
+    "name": "Bình An",
+    "full_name": "Xã Bình An"
+  },
+  {
+    "code": "13531",
+    "name": "Bình Giang",
+    "full_name": "Xã Bình Giang"
+  },
+  {
+    "code": "13504",
+    "name": "Bình Lục",
+    "full_name": "Xã Bình Lục"
+  },
+  {
+    "code": "14623",
+    "name": "Bình Minh",
+    "full_name": "Xã Bình Minh"
+  },
+  {
+    "code": "13501",
+    "name": "Bình Mỹ",
+    "full_name": "Xã Bình Mỹ"
+  },
+  {
+    "code": "13558",
+    "name": "Bình Sơn",
+    "full_name": "Xã Bình Sơn"
+  },
+  {
+    "code": "14056",
+    "name": "Cát Thành",
+    "full_name": "Xã Cát Thành"
+  },
+  {
+    "code": "14653",
+    "name": "Chất Bình",
+    "full_name": "Xã Chất Bình"
+  },
+  {
+    "code": "13318",
+    "name": "Châu Sơn",
+    "full_name": "Phường Châu Sơn"
+  },
+  {
+    "code": "14026",
+    "name": "Cổ Lễ",
+    "full_name": "Xã Cổ Lễ"
+  },
+  {
+    "code": "14404",
+    "name": "Cúc Phương",
+    "full_name": "Xã Cúc Phương"
+  },
+  {
+    "code": "13336",
+    "name": "Duy Hà",
+    "full_name": "Phường Duy Hà"
+  },
+  {
+    "code": "13330",
+    "name": "Duy Tân",
+    "full_name": "Phường Duy Tân"
+  },
+  {
+    "code": "13324",
+    "name": "Duy Tiên",
+    "full_name": "Phường Duy Tiên"
+  },
+  {
+    "code": "14500",
+    "name": "Đại Hoàng",
+    "full_name": "Xã Đại Hoàng"
+  },
+  {
+    "code": "14677",
+    "name": "Định Hoá",
+    "full_name": "Xã Định Hoá"
+  },
+  {
+    "code": "13693",
+    "name": "Đông A",
+    "full_name": "Phường Đông A"
+  },
+  {
+    "code": "14566",
+    "name": "Đông Hoa Lư",
+    "full_name": "Phường Đông Hoa Lư"
+  },
+  {
+    "code": "14746",
+    "name": "Đồng Thái",
+    "full_name": "Xã Đồng Thái"
+  },
+  {
+    "code": "13900",
+    "name": "Đồng Thịnh",
+    "full_name": "Xã Đồng Thịnh"
+  },
+  {
+    "code": "13348",
+    "name": "Đồng Văn",
+    "full_name": "Phường Đồng Văn"
+  },
+  {
+    "code": "14482",
+    "name": "Gia Hưng",
+    "full_name": "Xã Gia Hưng"
+  },
+  {
+    "code": "14389",
+    "name": "Gia Lâm",
+    "full_name": "Xã Gia Lâm"
+  },
+  {
+    "code": "14524",
+    "name": "Gia Phong",
+    "full_name": "Xã Gia Phong"
+  },
+  {
+    "code": "14494",
+    "name": "Gia Trấn",
+    "full_name": "Xã Gia Trấn"
+  },
+  {
+    "code": "14401",
+    "name": "Gia Tường",
+    "full_name": "Xã Gia Tường"
+  },
+  {
+    "code": "14488",
+    "name": "Gia Vân",
+    "full_name": "Xã Gia Vân"
+  },
+  {
+    "code": "14464",
+    "name": "Gia Viễn",
+    "full_name": "Xã Gia Viễn"
+  },
+  {
+    "code": "14194",
+    "name": "Giao Bình",
+    "full_name": "Xã Giao Bình"
+  },
+  {
+    "code": "14182",
+    "name": "Giao Hoà",
+    "full_name": "Xã Giao Hoà"
+  },
+  {
+    "code": "14179",
+    "name": "Giao Hưng",
+    "full_name": "Xã Giao Hưng"
+  },
+  {
+    "code": "14161",
+    "name": "Giao Minh",
+    "full_name": "Xã Giao Minh"
+  },
+  {
+    "code": "14212",
+    "name": "Giao Ninh",
+    "full_name": "Xã Giao Ninh"
+  },
+  {
+    "code": "14203",
+    "name": "Giao Phúc",
+    "full_name": "Xã Giao Phúc"
+  },
+  {
+    "code": "14167",
+    "name": "Giao Thuỷ",
+    "full_name": "Xã Giao Thuỷ"
+  },
+  {
+    "code": "13366",
+    "name": "Hà Nam",
+    "full_name": "Phường Hà Nam"
+  },
+  {
+    "code": "14281",
+    "name": "Hải An",
+    "full_name": "Xã Hải An"
+  },
+  {
+    "code": "14236",
+    "name": "Hải Anh",
+    "full_name": "Xã Hải Anh"
+  },
+  {
+    "code": "14215",
+    "name": "Hải Hậu",
+    "full_name": "Xã Hải Hậu"
+  },
+  {
+    "code": "14248",
+    "name": "Hải Hưng",
+    "full_name": "Xã Hải Hưng"
+  },
+  {
+    "code": "14287",
+    "name": "Hải Quang",
+    "full_name": "Xã Hải Quang"
+  },
+  {
+    "code": "14221",
+    "name": "Hải Thịnh",
+    "full_name": "Xã Hải Thịnh"
+  },
+  {
+    "code": "14218",
+    "name": "Hải Tiến",
+    "full_name": "Xã Hải Tiến"
+  },
+  {
+    "code": "14308",
+    "name": "Hải Xuân",
+    "full_name": "Xã Hải Xuân"
+  },
+  {
+    "code": "13753",
+    "name": "Hiển Khánh",
+    "full_name": "Xã Hiển Khánh"
+  },
+  {
+    "code": "14329",
+    "name": "Hoa Lư",
+    "full_name": "Phường Hoa Lư"
+  },
+  {
+    "code": "13927",
+    "name": "Hồng Phong",
+    "full_name": "Xã Hồng Phong"
+  },
+  {
+    "code": "13984",
+    "name": "Hồng Quang",
+    "full_name": "Phường Hồng Quang"
+  },
+  {
+    "code": "14614",
+    "name": "Khánh Hội",
+    "full_name": "Xã Khánh Hội"
+  },
+  {
+    "code": "14611",
+    "name": "Khánh Nhạc",
+    "full_name": "Xã Khánh Nhạc"
+  },
+  {
+    "code": "14563",
+    "name": "Khánh Thiện",
+    "full_name": "Xã Khánh Thiện"
+  },
+  {
+    "code": "14608",
+    "name": "Khánh Trung",
+    "full_name": "Xã Khánh Trung"
+  },
+  {
+    "code": "13384",
+    "name": "Kim Bảng",
+    "full_name": "Phường Kim Bảng"
+  },
+  {
+    "code": "14698",
+    "name": "Kim Đông",
+    "full_name": "Xã Kim Đông"
+  },
+  {
+    "code": "14638",
+    "name": "Kim Sơn",
+    "full_name": "Xã Kim Sơn"
+  },
+  {
+    "code": "13402",
+    "name": "Kim Thanh",
+    "full_name": "Phường Kim Thanh"
+  },
+  {
+    "code": "14674",
+    "name": "Lai Thành",
+    "full_name": "Xã Lai Thành"
+  },
+  {
+    "code": "13393",
+    "name": "Lê Hồ",
+    "full_name": "Phường Lê Hồ"
+  },
+  {
+    "code": "13456",
+    "name": "Liêm Hà",
+    "full_name": "Xã Liêm Hà"
+  },
+  {
+    "code": "13444",
+    "name": "Liêm Tuyền",
+    "full_name": "Phường Liêm Tuyền"
+  },
+  {
+    "code": "13786",
+    "name": "Liên Minh",
+    "full_name": "Xã Liên Minh"
+  },
+  {
+    "code": "13573",
+    "name": "Lý Nhân",
+    "full_name": "Xã Lý Nhân"
+  },
+  {
+    "code": "13435",
+    "name": "Lý Thường Kiệt",
+    "full_name": "Phường Lý Thường Kiệt"
+  },
+  {
+    "code": "13750",
+    "name": "Minh Tân",
+    "full_name": "Xã Minh Tân"
+  },
+  {
+    "code": "14071",
+    "name": "Minh Thái",
+    "full_name": "Xã Minh Thái"
+  },
+  {
+    "code": "13708",
+    "name": "Mỹ Lộc",
+    "full_name": "Phường Mỹ Lộc"
+  },
+  {
+    "code": "13669",
+    "name": "Nam Định",
+    "full_name": "Phường Nam Định"
+  },
+  {
+    "code": "14014",
+    "name": "Nam Đồng",
+    "full_name": "Xã Nam Đồng"
+  },
+  {
+    "code": "14359",
+    "name": "Nam Hoa Lư",
+    "full_name": "Phường Nam Hoa Lư"
+  },
+  {
+    "code": "13987",
+    "name": "Nam Hồng",
+    "full_name": "Xã Nam Hồng"
+  },
+  {
+    "code": "13627",
+    "name": "Nam Lý",
+    "full_name": "Xã Nam Lý"
+  },
+  {
+    "code": "14011",
+    "name": "Nam Minh",
+    "full_name": "Xã Nam Minh"
+  },
+  {
+    "code": "14005",
+    "name": "Nam Ninh",
+    "full_name": "Xã Nam Ninh"
+  },
+  {
+    "code": "13966",
+    "name": "Nam Trực",
+    "full_name": "Xã Nam Trực"
+  },
+  {
+    "code": "13591",
+    "name": "Nam Xang",
+    "full_name": "Xã Nam Xang"
+  },
+  {
+    "code": "13891",
+    "name": "Nghĩa Hưng",
+    "full_name": "Xã Nghĩa Hưng"
+  },
+  {
+    "code": "13957",
+    "name": "Nghĩa Lâm",
+    "full_name": "Xã Nghĩa Lâm"
+  },
+  {
+    "code": "13918",
+    "name": "Nghĩa Sơn",
+    "full_name": "Xã Nghĩa Sơn"
+  },
+  {
+    "code": "13396",
+    "name": "Nguyễn Úy",
+    "full_name": "Phường Nguyễn Úy"
+  },
+  {
+    "code": "13609",
+    "name": "Nhân Hà",
+    "full_name": "Xã Nhân Hà"
+  },
+  {
+    "code": "14428",
+    "name": "Nho Quan",
+    "full_name": "Xã Nho Quan"
+  },
+  {
+    "code": "14077",
+    "name": "Ninh Cường",
+    "full_name": "Xã Ninh Cường"
+  },
+  {
+    "code": "14038",
+    "name": "Ninh Giang",
+    "full_name": "Xã Ninh Giang"
+  },
+  {
+    "code": "14620",
+    "name": "Phát Diệm",
+    "full_name": "Xã Phát Diệm"
+  },
+  {
+    "code": "13822",
+    "name": "Phong Doanh",
+    "full_name": "Xã Phong Doanh"
+  },
+  {
+    "code": "14458",
+    "name": "Phú Long",
+    "full_name": "Xã Phú Long"
+  },
+  {
+    "code": "13285",
+    "name": "Phủ Lý",
+    "full_name": "Phường Phủ Lý"
+  },
+  {
+    "code": "14407",
+    "name": "Phú Sơn",
+    "full_name": "Xã Phú Sơn"
+  },
+  {
+    "code": "13291",
+    "name": "Phù Vân",
+    "full_name": "Phường Phù Vân"
+  },
+  {
+    "code": "14062",
+    "name": "Quang Hưng",
+    "full_name": "Xã Quang Hưng"
+  },
+  {
+    "code": "14647",
+    "name": "Quang Thiện",
+    "full_name": "Xã Quang Thiện"
+  },
+  {
+    "code": "13939",
+    "name": "Quỹ Nhất",
+    "full_name": "Xã Quỹ Nhất"
+  },
+  {
+    "code": "14452",
+    "name": "Quỳnh Lưu",
+    "full_name": "Xã Quỳnh Lưu"
+  },
+  {
+    "code": "13894",
+    "name": "Rạng Đông",
+    "full_name": "Xã Rạng Đông"
+  },
+  {
+    "code": "13420",
+    "name": "Tam Chúc",
+    "full_name": "Phường Tam Chúc"
+  },
+  {
+    "code": "14362",
+    "name": "Tam Điệp",
+    "full_name": "Phường Tam Điệp"
+  },
+  {
+    "code": "13807",
+    "name": "Tân Minh",
+    "full_name": "Xã Tân Minh"
+  },
+  {
+    "code": "13474",
+    "name": "Tân Thanh",
+    "full_name": "Xã Tân Thanh"
+  },
+  {
+    "code": "14533",
+    "name": "Tây Hoa Lư",
+    "full_name": "Phường Tây Hoa Lư"
+  },
+  {
+    "code": "13483",
+    "name": "Thanh Bình",
+    "full_name": "Xã Thanh Bình"
+  },
+  {
+    "code": "13489",
+    "name": "Thanh Lâm",
+    "full_name": "Xã Thanh Lâm"
+  },
+  {
+    "code": "13495",
+    "name": "Thanh Liêm",
+    "full_name": "Xã Thanh Liêm"
+  },
+  {
+    "code": "13699",
+    "name": "Thành Nam",
+    "full_name": "Phường Thành Nam"
+  },
+  {
+    "code": "14434",
+    "name": "Thanh Sơn",
+    "full_name": "Xã Thanh Sơn"
+  },
+  {
+    "code": "13684",
+    "name": "Thiên Trường",
+    "full_name": "Phường Thiên Trường"
+  },
+  {
+    "code": "13363",
+    "name": "Tiên Sơn",
+    "full_name": "Phường Tiên Sơn"
+  },
+  {
+    "code": "13594",
+    "name": "Trần Thương",
+    "full_name": "Xã Trần Thương"
+  },
+  {
+    "code": "14053",
+    "name": "Trực Ninh",
+    "full_name": "Xã Trực Ninh"
+  },
+  {
+    "code": "14365",
+    "name": "Trung Sơn",
+    "full_name": "Phường Trung Sơn"
+  },
+  {
+    "code": "13777",
+    "name": "Trường Thi",
+    "full_name": "Phường Trường Thi"
+  },
+  {
+    "code": "13864",
+    "name": "Vạn Thắng",
+    "full_name": "Xã Vạn Thắng"
+  },
+  {
+    "code": "13972",
+    "name": "Vị Khê",
+    "full_name": "Phường Vị Khê"
+  },
+  {
+    "code": "13597",
+    "name": "Vĩnh Trụ",
+    "full_name": "Xã Vĩnh Trụ"
+  },
+  {
+    "code": "13741",
+    "name": "Vụ Bản",
+    "full_name": "Xã Vụ Bản"
+  },
+  {
+    "code": "13834",
+    "name": "Vũ Dương",
+    "full_name": "Xã Vũ Dương"
+  },
+  {
+    "code": "14104",
+    "name": "Xuân Giang",
+    "full_name": "Xã Xuân Giang"
+  },
+  {
+    "code": "14095",
+    "name": "Xuân Hồng",
+    "full_name": "Xã Xuân Hồng"
+  },
+  {
+    "code": "14122",
+    "name": "Xuân Hưng",
+    "full_name": "Xã Xuân Hưng"
+  },
+  {
+    "code": "14089",
+    "name": "Xuân Trường",
+    "full_name": "Xã Xuân Trường"
+  },
+  {
+    "code": "13795",
+    "name": "Ý Yên",
+    "full_name": "Xã Ý Yên"
+  },
+  {
+    "code": "13870",
+    "name": "Yên Cường",
+    "full_name": "Xã Yên Cường"
+  },
+  {
+    "code": "13879",
+    "name": "Yên Đồng",
+    "full_name": "Xã Yên Đồng"
+  },
+  {
+    "code": "14560",
+    "name": "Yên Khánh",
+    "full_name": "Xã Yên Khánh"
+  },
+  {
+    "code": "14743",
+    "name": "Yên Mạc",
+    "full_name": "Xã Yên Mạc"
+  },
+  {
+    "code": "14701",
+    "name": "Yên Mô",
+    "full_name": "Xã Yên Mô"
+  },
+  {
+    "code": "14371",
+    "name": "Yên Sơn",
+    "full_name": "Phường Yên Sơn"
+  },
+  {
+    "code": "14725",
+    "name": "Yên Thắng",
+    "full_name": "Phường Yên Thắng"
+  },
+  {
+    "code": "14728",
+    "name": "Yên Từ",
+    "full_name": "Xã Yên Từ"
+  }
+]

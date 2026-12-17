@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lightning · Tìm sản phẩm phù hợp</title><link rel="stylesheet" href="/assets/style.css"><script defer src="/assets/app.js"></script></head>
+<body><header><a class="wordmark" href="/">LIGHTNING <span>LAB</span></a><div><span class="badge">Product Discovery · POC</span> <a class="badge" href="/research">Product Research ↗</a></div></header>
+<main><section class="intro"><p class="eyebrow">TỪ TIÊU CHÍ ĐẾN ỨNG VIÊN</p><h1>Tìm sản phẩm.<br><span>Giữ lại điều phù hợp.</span></h1><p>Tìm trên TikTok Shop Việt Nam, đối chiếu thông tin sản phẩm và xem rõ lý do cho từng kết quả.</p></section>
+<div class="layout"><form id="search-form" class="panel"><div class="panel-title"><span class="step">01</span><div><h2>Tiêu chí tìm kiếm</h2><p>Mỗi dòng là một từ khóa hoặc thương hiệu.</p></div></div>
+<label>Từ khóa tìm kiếm<textarea id="search_keywords" rows="2" required placeholder="Ví dụ: dầu gội thảo dược"></textarea><small>Tối đa 2 từ khóa, tổng cộng 2 trang Search mỗi lượt.</small></label>
+<label>Từ khóa bắt buộc<textarea id="include_keywords" rows="2" placeholder="Để trống nếu không yêu cầu"></textarea></label>
+<label>Từ khóa / thành phần cần loại<textarea id="exclude_keywords" rows="2">SLS
+triclosan
+paraben</textarea><small>SLS và SLES được kiểm tra riêng.</small></label>
+<label>Thương hiệu cần loại<textarea id="exclude_brands" rows="2" placeholder="Nhập danh sách thương hiệu bạn muốn loại"></textarea></label>
+<div class="field-row"><label>Số trang / từ khóa<input id="max_pages_per_keyword" type="number" value="2" min="1" max="2" required></label><label>Giới hạn Detail<input id="max_detail_requests" type="number" value="5" min="0" max="5" required></label></div>
+<label>Chế độ lọc<select id="filter_mode"><option value="keyword_screening">Sàng lọc từ khóa</option><option value="strict_ingredient">Bằng chứng thành phần nghiêm ngặt</option></select></label>
+<p class="note" id="mode-note">MATCH là ứng viên vượt sàng lọc theo nội dung hiện có; không xác nhận sản phẩm không chứa chất cấm.</p><button class="primary" id="submit" type="submit">Tìm & sàng lọc <span>↗</span></button><p class="budget">Chỉ dùng quota miễn phí đã xác minh. Server giới hạn ngân sách và mỗi lần chỉ chạy một lượt.</p></form>
+<section class="results"><div class="result-heading"><div><p class="eyebrow">KẾT QUẢ CÓ BẰNG CHỨNG</p><h2>Danh sách sản phẩm</h2></div><button id="download" disabled class="secondary">Tải CSV</button></div>
+<div id="status" role="status" aria-live="polite" class="status">Sẵn sàng · Nhập tiêu chí để bắt đầu.</div><div id="error" class="error" role="alert" hidden></div>
+<div class="stats"><div><span>Tìm thấy</span><strong id="found">—</strong></div><div><span>Đã có Detail</span><strong id="detailed">—</strong></div><div><span>MATCH</span><strong id="match">—</strong></div><div><span>REJECTED</span><strong id="rejected">—</strong></div><div><span>UNKNOWN</span><strong id="unknown">—</strong></div></div>
+<div class="filters" role="group" aria-label="Nhóm kết quả"><button type="button" class="active" data-filter="ALL">Tất cả</button><button type="button" data-filter="MATCH">MATCH</button><button type="button" data-filter="REJECTED">REJECTED</button><button type="button" data-filter="UNKNOWN">UNKNOWN</button></div>
+<div id="empty" class="empty"><div class="empty-icon">⌕</div><h3>Chưa có kết quả</h3><p>Tên, giá, mô tả, thành phần và lý do lọc sẽ xuất hiện tại đây.</p></div><div id="table-wrap" hidden><table><thead><tr><th>Sản phẩm</th><th>Thương hiệu / giá</th><th>Thành phần & mô tả</th><th>Kết quả / lý do</th></tr></thead><tbody id="products"></tbody></table></div><p id="quota" class="quota"></p>
+</section></div><footer>SandBase Search → SearchAPI Detail · Dữ liệu do nguồn công bố, chưa được kiểm nghiệm độc lập.</footer></main></body></html>

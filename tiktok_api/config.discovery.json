@@ -1,0 +1,10 @@
+{
+  "search_keywords": ["kem đánh răng"],
+  "include_keywords": [],
+  "exclude_keywords": ["triclosan", "SLS", "paraben"],
+  "exclude_brands": ["Colgate", "Sensodyne", "P/S"],
+  "product_type": "kem đánh răng",
+  "filter_mode": "keyword_screening",
+  "max_products": 10,
+  "request_interval_seconds": 8
+}

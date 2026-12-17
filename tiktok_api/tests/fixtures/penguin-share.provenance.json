@@ -1,0 +1,6 @@
+{
+  "source_file": "validation/2026-12-09-round2/U01/output/unresolved-f4aa203403f8/http.html",
+  "source_sha256": "be782547bb99379074fce44463f8fdebfd6f0284b5f00df1f5e3838cf2b6482e",
+  "fixture_sha256": "3db2bbd0f77d8f7a273dc6197ff68ae8e64f39e132d9ab1339cff3ba64a252c4",
+  "retained": "Actual product_info, shop_info, categories, error_code/error_message from captured /view/product HTML; omitted reviews and request tracking. No invented product values."
+}

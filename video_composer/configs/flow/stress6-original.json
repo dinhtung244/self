@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "output": "../../outputs/stress6-original.mp4",
+  "script": "Khám phá từng góc nhìn của chai nước hoa Bleu de Chanel.\nTừ thiết kế chai đến những khung hình gợi cảm giác tươi mát.\nMột điểm nhấn cho phong cách của bạn.\nXem thông tin sản phẩm và ưu đãi tại liên kết bên dưới.",
+  "settings": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "encoder": "auto",
+    "threads": 4
+  },
+  "clips": [
+    {
+      "path": "../../sample/scene1.mp4",
+      "transition": {
+        "type": "none",
+        "duration": 0
+      }
+    },
+    {
+      "path": "stress media tiếng Việt/hevc-2997.mp4",
+      "transition": {
+        "type": "fade",
+        "duration": 0.3
+      }
+    },
+    {
+      "path": "stress media tiếng Việt/mpeg4-60.mp4",
+      "transition": {
+        "type": "wipeleft",
+        "duration": 0.4
+      }
+    },
+    {
+      "path": "stress media tiếng Việt/h264-25-silent.mp4",
+      "transition": {
+        "type": "slideright",
+        "duration": 0.2
+      }
+    },
+    {
+      "path": "stress media tiếng Việt/h264-vfr-quiet.mp4",
+      "transition": {
+        "type": "fade",
+        "duration": 0.3
+      }
+    },
+    {
+      "path": "../../sample/scene4.mp4"
+    }
+  ],
+  "font": {
+    "family": "Arial"
+  },
+  "product": {
+    "text": "BLEU DE CHANEL",
+    "start": 0,
+    "end": 5,
+    "fontSize": 60
+  },
+  "cta": {
+    "text": "XEM THÔNG TIN Ở LIÊN KẾT BÊN DƯỚI",
+    "fontSize": 54,
+    "color": "#FFE066"
+  },
+  "music": {
+    "path": "demo-music.wav",
+    "volume": 0.1,
+    "duck": true
+  },
+  "voiceover": {
+    "enabled": false,
+    "voice": "Hải Đăng",
+    "precision": "fp32"
+  },
+  "subtitles": {
+    "mode": "none",
+    "fontSize": 52
+  },
+  "audio": {
+    "mode": "original",
+    "normalizeOriginal": true,
+    "targetLufs": -16
+  }
+}

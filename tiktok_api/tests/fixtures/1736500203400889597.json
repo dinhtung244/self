@@ -1,0 +1,1757 @@
+{
+  "loaderData": {
+    "layout": null,
+    "(region)/pdp/(product_name_slug$)/(product_id)/page": {
+      "page_config": {
+        "components_map": [
+          {
+            "component_name": "product_info",
+            "component_data": {
+              "error_code": 0,
+              "error_message": "success",
+              "product_info": {
+                "status": 1,
+                "biz_code": 0,
+                "biz_type": 0,
+                "sold_count": "1123",
+                "product_id": "1736500203400889597",
+                "seller_id": "7495323993209080061",
+                "title": "[ Mã S082 ] Áo Yếm Dây Choàng Cổ Đính Khoen Kim Loại Nữ – Áo Halter Body Ôm Eo Màu Đỏ Đô Sang Chảnh, Chất Thun Co Giãn Mềm Mịn",
+                "sold_count_note": {
+                  "title": "About this data",
+                  "text": "The figure represents the sum of this seller's sales for this product (i) across all e-commerce platforms in Vietnam as of 2026-11-24, and (ii) on TikTok Shop.\n\nWhile TikTok Shop has used reasonable efforts to verify sales figures across all e-commerce platforms in Vietnam are accurate as of 2026-11-24, TikTok Shop does not make any express or implied warranty or representation concerning the figure displayed."
+                },
+                "images": [
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/0de626376d854a4bbe10ef8d14cdfdf6",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0de626376d854a4bbe10ef8d14cdfdf6~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0de626376d854a4bbe10ef8d14cdfdf6~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/0de626376d854a4bbe10ef8d14cdfdf6",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0de626376d854a4bbe10ef8d14cdfdf6~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/0de626376d854a4bbe10ef8d14cdfdf6~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/36c915c381cf4bd89685aa4fffef10bb",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/36c915c381cf4bd89685aa4fffef10bb~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/36c915c381cf4bd89685aa4fffef10bb~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/36c915c381cf4bd89685aa4fffef10bb",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/36c915c381cf4bd89685aa4fffef10bb~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/36c915c381cf4bd89685aa4fffef10bb~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/57ba98c391e549f380e5e55252077ff8",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/57ba98c391e549f380e5e55252077ff8~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/57ba98c391e549f380e5e55252077ff8~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/57ba98c391e549f380e5e55252077ff8",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/57ba98c391e549f380e5e55252077ff8~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/57ba98c391e549f380e5e55252077ff8~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/ad34f594f22b4c8999e50eb79aa74ac3",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ad34f594f22b4c8999e50eb79aa74ac3~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ad34f594f22b4c8999e50eb79aa74ac3~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/ad34f594f22b4c8999e50eb79aa74ac3",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ad34f594f22b4c8999e50eb79aa74ac3~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/ad34f594f22b4c8999e50eb79aa74ac3~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/1d64868c608d4536a35c9610b5c8d35f",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/1d64868c608d4536a35c9610b5c8d35f~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/1d64868c608d4536a35c9610b5c8d35f~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/1d64868c608d4536a35c9610b5c8d35f",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/1d64868c608d4536a35c9610b5c8d35f~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/1d64868c608d4536a35c9610b5c8d35f~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/6711cd81fbe145e99374b83a55893f1f",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6711cd81fbe145e99374b83a55893f1f~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6711cd81fbe145e99374b83a55893f1f~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/6711cd81fbe145e99374b83a55893f1f",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6711cd81fbe145e99374b83a55893f1f~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/6711cd81fbe145e99374b83a55893f1f~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/326fe85dc05f4f5d8d6b1dbae40396b4",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/326fe85dc05f4f5d8d6b1dbae40396b4~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/326fe85dc05f4f5d8d6b1dbae40396b4~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/326fe85dc05f4f5d8d6b1dbae40396b4",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/326fe85dc05f4f5d8d6b1dbae40396b4~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/326fe85dc05f4f5d8d6b1dbae40396b4~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/16f5cd91e8f245f7ad02c747f5dcdff7",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/16f5cd91e8f245f7ad02c747f5dcdff7~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/16f5cd91e8f245f7ad02c747f5dcdff7~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/16f5cd91e8f245f7ad02c747f5dcdff7",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/16f5cd91e8f245f7ad02c747f5dcdff7~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/16f5cd91e8f245f7ad02c747f5dcdff7~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  {
+                    "width": 800,
+                    "height": 800,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/dbca9da682424ea293db98aafb676b67",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/dbca9da682424ea293db98aafb676b67~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/dbca9da682424ea293db98aafb676b67~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/dbca9da682424ea293db98aafb676b67",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/dbca9da682424ea293db98aafb676b67~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/dbca9da682424ea293db98aafb676b67~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  }
+                ],
+                "specifications": [
+                  {
+                    "name": "Địa chỉ tổ chức chịu trách nhiệm hàng hóa",
+                    "value": "Hồ chí minh"
+                  },
+                  {
+                    "name": "Tên tổ chức chịu trách nhiệm hàng hóa",
+                    "value": "L’s Store"
+                  },
+                  {
+                    "name": "Quốc gia xuất xứ",
+                    "value": "Việt Nam"
+                  }
+                ],
+                "header_video": {
+                  "duration": 8.103,
+                  "id": "v10c21g50000d9fcfj7og65ktsi9mmhg",
+                  "post_url": "https://p16-oec-sg.ibyteimg.com/tos-alisg-v-f466fc-sg/o8t3qDfIGlFYDoMfEApekgU9xiL2vGXSEQkCAh~tplv-aphluv4xwc-resize-jpeg:300:300.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=c940a200&idc=my&from=1826719393",
+                  "media_type": "video",
+                  "video_infos": [
+                    {
+                      "width": 472,
+                      "height": 640,
+                      "url_expire": "1796888172",
+                      "size": "681235",
+                      "main_url": "https://v77.tiktokcdn.com/1f01a99afeeeb83a09513989a51fc753/6b1a566c/video/tos/alisg/tos-alisg-v-f466fc-sg/oYaLDEAkQ3UU24E9ICeitgFykvGTxDfYpkGtfM/?a=1180&bti=PDM8QDI2M2A%3D&&bt=656&ft=.NpOcInz7ThUOa2VXq8Zmo&mime_type=video_mp4&rc=PDo0Ozg1ZmY8OTQzNWc5OkBpanA8dm45cm1mPDMzODRmNEAxYzM1My8yXmExLV5jLjU0YSNlamZxMmQ0Y2NhLS1kLy1zcw%3D%3D&vvpl=1&l=20261209153600744B2FBBCBB1BA0173A7&btag=e000b0000",
+                      "backup_url": "https://v16m.tiktokcdn.com/84b7aca627b82d72f8c2dd6ae1af1c7a/6b1a566c/video/tos/alisg/tos-alisg-v-f466fc-sg/oYaLDEAkQ3UU24E9ICeitgFykvGTxDfYpkGtfM/?a=1180&bti=PDM8QDI2M2A%3D&&bt=656&ft=.NpOcInz7ThUOa2VXq8Zmo&mime_type=video_mp4&rc=PDo0Ozg1ZmY8OTQzNWc5OkBpanA8dm45cm1mPDMzODRmNEAxYzM1My8yXmExLV5jLjU0YSNlamZxMmQ0Y2NhLS1kLy1zcw%3D%3D&vvpl=1&l=20261209153600744B2FBBCBB1BA0173A7&btag=e000b0000",
+                      "format": "mp4"
+                    }
+                  ]
+                },
+                "desc_video": {
+                  "duration": 8.103,
+                  "id": "v10c21g50000d9fcfj7og65ktsi9mmhg",
+                  "post_url": "https://p16-oec-sg.ibyteimg.com/tos-alisg-v-f466fc-sg/o8t3qDfIGlFYDoMfEApekgU9xiL2vGXSEQkCAh~tplv-aphluv4xwc-resize-jpeg:300:300.jpeg?dr=15584&t=555f072d&ps=933b5bde&shp=6ce186a1&shcp=c940a200&idc=my&from=1826719393",
+                  "media_type": "video",
+                  "video_infos": [
+                    {
+                      "width": 472,
+                      "height": 640,
+                      "url_expire": "1796888172",
+                      "size": "681235",
+                      "main_url": "https://v77.tiktokcdn.com/1f01a99afeeeb83a09513989a51fc753/6b1a566c/video/tos/alisg/tos-alisg-v-f466fc-sg/oYaLDEAkQ3UU24E9ICeitgFykvGTxDfYpkGtfM/?a=1180&bti=PDM8QDI2M2A%3D&&bt=656&ft=.NpOcInz7ThUOa2VXq8Zmo&mime_type=video_mp4&rc=PDo0Ozg1ZmY8OTQzNWc5OkBpanA8dm45cm1mPDMzODRmNEAxYzM1My8yXmExLV5jLjU0YSNlamZxMmQ0Y2NhLS1kLy1zcw%3D%3D&vvpl=1&l=20261209153600744B2FBBCBB1BA0173A7&btag=e000b0000",
+                      "backup_url": "https://v16m.tiktokcdn.com/84b7aca627b82d72f8c2dd6ae1af1c7a/6b1a566c/video/tos/alisg/tos-alisg-v-f466fc-sg/oYaLDEAkQ3UU24E9ICeitgFykvGTxDfYpkGtfM/?a=1180&bti=PDM8QDI2M2A%3D&&bt=656&ft=.NpOcInz7ThUOa2VXq8Zmo&mime_type=video_mp4&rc=PDo0Ozg1ZmY8OTQzNWc5OkBpanA8dm45cm1mPDMzODRmNEAxYzM1My8yXmExLV5jLjU0YSNlamZxMmQ0Y2NhLS1kLy1zcw%3D%3D&vvpl=1&l=20261209153600744B2FBBCBB1BA0173A7&btag=e000b0000",
+                      "format": "mp4"
+                    }
+                  ]
+                },
+                "desc_blocks": [
+                  {
+                    "type": "text",
+                    "text": "Hot trend 2026 – Thiết kế tôn dáng, sang trọng và quyến rũ",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{SG90I_0}}",
+                      "arguments": {
+                        "{{SG90I_0}}": {
+                          "text_attribute": {
+                            "text": "Hot trend 2026 – Thiết kế tôn dáng, sang trọng và quyến rũ",
+                            "font": {
+                              "font_weight": 3,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Áo yếm cổ đổ đính khoen kim loại nổi bật với gam đỏ đô thời thượng, giúp tôn da và tạo vẻ ngoài thanh lịch nhưng vẫn cuốn hút. Thiết kế ôm eo chuẩn form, phần tà trước rủ dài tạo điểm nhấn thời trang, dễ phối cho nhiều phong cách từ đi chơi, hẹn hò đến dự tiệc.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{w4FvI_0}}{{w4FvI_1}}{{w4FvI_2}}{{w4FvI_3}}{{w4FvI_4}}",
+                      "arguments": {
+                        "{{w4FvI_0}}": {
+                          "text_attribute": {
+                            "text": "Áo yếm cổ đổ đính khoen kim loại nổi bật với gam ",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{w4FvI_1}}": {
+                          "text_attribute": {
+                            "text": "đỏ đô thời thượng",
+                            "font": {
+                              "font_weight": 3,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{w4FvI_2}}": {
+                          "text_attribute": {
+                            "text": ", giúp tôn da và tạo vẻ ngoài thanh lịch nhưng vẫn cuốn hút. Thiết kế ",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{w4FvI_3}}": {
+                          "text_attribute": {
+                            "text": "ôm eo chuẩn form",
+                            "font": {
+                              "font_weight": 3,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{w4FvI_4}}": {
+                          "text_attribute": {
+                            "text": ", phần tà trước rủ dài tạo điểm nhấn thời trang, dễ phối cho nhiều phong cách từ đi chơi, hẹn hò đến dự tiệc.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Thông tin sản phẩm",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{VGjDt_0}}",
+                      "arguments": {
+                        "{{VGjDt_0}}": {
+                          "text_attribute": {
+                            "text": "Thông tin sản phẩm",
+                            "font": {
+                              "font_weight": 3,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ul",
+                    "content": [
+                      "Chất liệu: Thun co giãn mềm mịn, thoáng mát, ôm dáng.",
+                      "Kiểu dáng: Áo yếm halter cổ đổ, đính khoen kim loại cao cấp.",
+                      "Form: Body ôm eo, tôn vòng hai.",
+                      "Màu sắc: Đỏ đô, Đỏ tươi, Đen, Nude, Trắng",
+                      "Size: S – M – L.",
+                      "Phù hợp: Đi chơi, cafe, du lịch, hẹn hò, chụp ảnh, tiệc nhẹ."
+                    ],
+                    "rich_content": [
+                      {
+                        "text_alignment": 1,
+                        "template": "{{Q2jhu_0}}",
+                        "arguments": {
+                          "{{Q2jhu_0}}": {
+                            "text_attribute": {
+                              "text": "Chất liệu: Thun co giãn mềm mịn, thoáng mát, ôm dáng.",
+                              "font": {
+                                "font_weight": 1,
+                                "font_class": 5
+                              }
+                            }
+                          }
+                        },
+                        "text_attribute": {
+                          "font": {
+                            "font_weight": 1,
+                            "font_class": 4
+                          },
+                          "font_color": {
+                            "color": "#FF202020"
+                          }
+                        }
+                      },
+                      {
+                        "text_alignment": 1,
+                        "template": "{{S2nhu_0}}",
+                        "arguments": {
+                          "{{S2nhu_0}}": {
+                            "text_attribute": {
+                              "text": "Kiểu dáng: Áo yếm halter cổ đổ, đính khoen kim loại cao cấp.",
+                              "font": {
+                                "font_weight": 1,
+                                "font_class": 5
+                              }
+                            }
+                          }
+                        },
+                        "text_attribute": {
+                          "font": {
+                            "font_weight": 1,
+                            "font_class": 4
+                          },
+                          "font_color": {
+                            "color": "#FF202020"
+                          }
+                        }
+                      },
+                      {
+                        "text_alignment": 1,
+                        "template": "{{Rm9yb_0}}",
+                        "arguments": {
+                          "{{Rm9yb_0}}": {
+                            "text_attribute": {
+                              "text": "Form: Body ôm eo, tôn vòng hai.",
+                              "font": {
+                                "font_weight": 1,
+                                "font_class": 5
+                              }
+                            }
+                          }
+                        },
+                        "text_attribute": {
+                          "font": {
+                            "font_weight": 1,
+                            "font_class": 4
+                          },
+                          "font_color": {
+                            "color": "#FF202020"
+                          }
+                        }
+                      },
+                      {
+                        "text_alignment": 1,
+                        "template": "{{TcOgd_0}}",
+                        "arguments": {
+                          "{{TcOgd_0}}": {
+                            "text_attribute": {
+                              "text": "Màu sắc: Đỏ đô, Đỏ tươi, Đen, Nude, Trắng",
+                              "font": {
+                                "font_weight": 1,
+                                "font_class": 5
+                              }
+                            }
+                          }
+                        },
+                        "text_attribute": {
+                          "font": {
+                            "font_weight": 1,
+                            "font_class": 4
+                          },
+                          "font_color": {
+                            "color": "#FF202020"
+                          }
+                        }
+                      },
+                      {
+                        "text_alignment": 1,
+                        "template": "{{U2l6Z_0}}",
+                        "arguments": {
+                          "{{U2l6Z_0}}": {
+                            "text_attribute": {
+                              "text": "Size: S – M – L.",
+                              "font": {
+                                "font_weight": 1,
+                                "font_class": 5
+                              }
+                            }
+                          }
+                        },
+                        "text_attribute": {
+                          "font": {
+                            "font_weight": 1,
+                            "font_class": 4
+                          },
+                          "font_color": {
+                            "color": "#FF202020"
+                          }
+                        }
+                      },
+                      {
+                        "text_alignment": 1,
+                        "template": "{{UGjDu_0}}",
+                        "arguments": {
+                          "{{UGjDu_0}}": {
+                            "text_attribute": {
+                              "text": "Phù hợp: Đi chơi, cafe, du lịch, hẹn hò, chụp ảnh, tiệc nhẹ.",
+                              "font": {
+                                "font_weight": 1,
+                                "font_class": 5
+                              }
+                            }
+                          }
+                        },
+                        "text_attribute": {
+                          "font": {
+                            "font_weight": 1,
+                            "font_class": 4
+                          },
+                          "font_color": {
+                            "color": "#FF202020"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "Ưu điểm nổi bật",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{xq91I_0}}",
+                      "arguments": {
+                        "{{xq91I_0}}": {
+                          "text_attribute": {
+                            "text": "Ưu điểm nổi bật",
+                            "font": {
+                              "font_weight": 3,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "✔️ Chất vải mềm, co giãn tốt, mặc thoải mái.\n✔️ Thiết kế sang trọng, tôn vai và xương quai xanh.\n✔️ Đường may chắc chắn, lên form đẹp.\n✔️ Dễ phối cùng quần jean, chân váy, quần suông hoặc quần trắng.\n✔️ Phong cách Hàn Quốc trẻ trung, thời thượng.",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{4pyU7_0}}{{4pyU7_1}}{{4pyU7_2}}{{4pyU7_3}}{{4pyU7_4}}{{4pyU7_5}}{{4pyU7_6}}{{4pyU7_7}}{{4pyU7_8}}",
+                      "arguments": {
+                        "{{4pyU7_1}}": {
+                          "text_attribute": {
+                            "text": "\n",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{4pyU7_3}}": {
+                          "text_attribute": {
+                            "text": "\n",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{4pyU7_4}}": {
+                          "text_attribute": {
+                            "text": "✔️ Đường may chắc chắn, lên form đẹp.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{4pyU7_6}}": {
+                          "text_attribute": {
+                            "text": "✔️ Dễ phối cùng quần jean, chân váy, quần suông hoặc quần trắng.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{4pyU7_7}}": {
+                          "text_attribute": {
+                            "text": "\n",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{4pyU7_2}}": {
+                          "text_attribute": {
+                            "text": "✔️ Thiết kế sang trọng, tôn vai và xương quai xanh.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{4pyU7_5}}": {
+                          "text_attribute": {
+                            "text": "\n",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{4pyU7_8}}": {
+                          "text_attribute": {
+                            "text": "✔️ Phong cách Hàn Quốc trẻ trung, thời thượng.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{4pyU7_0}}": {
+                          "text_attribute": {
+                            "text": "✔️ Chất vải mềm, co giãn tốt, mặc thoải mái.",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "Hướng dẫn bảo quản",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{SMaw4_0}}",
+                      "arguments": {
+                        "{{SMaw4_0}}": {
+                          "text_attribute": {
+                            "text": "Hướng dẫn bảo quản",
+                            "font": {
+                              "font_weight": 3,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "ul",
+                    "content": [
+                      "Giặt tay hoặc giặt túi lưới.",
+                      "Không sử dụng chất tẩy mạnh.",
+                      "Phơi nơi thoáng mát, tránh ánh nắng gắt.",
+                      "Ủi ở nhiệt độ thấp."
+                    ],
+                    "rich_content": [
+                      {
+                        "text_alignment": 1,
+                        "template": "{{R2nhu_0}}",
+                        "arguments": {
+                          "{{R2nhu_0}}": {
+                            "text_attribute": {
+                              "text": "Giặt tay hoặc giặt túi lưới.",
+                              "font": {
+                                "font_weight": 1,
+                                "font_class": 5
+                              }
+                            }
+                          }
+                        },
+                        "text_attribute": {
+                          "font": {
+                            "font_weight": 1,
+                            "font_class": 4
+                          },
+                          "font_color": {
+                            "color": "#FF202020"
+                          }
+                        }
+                      },
+                      {
+                        "text_alignment": 1,
+                        "template": "{{S2jDt_0}}",
+                        "arguments": {
+                          "{{S2jDt_0}}": {
+                            "text_attribute": {
+                              "text": "Không sử dụng chất tẩy mạnh.",
+                              "font": {
+                                "font_weight": 1,
+                                "font_class": 5
+                              }
+                            }
+                          }
+                        },
+                        "text_attribute": {
+                          "font": {
+                            "font_weight": 1,
+                            "font_class": 4
+                          },
+                          "font_color": {
+                            "color": "#FF202020"
+                          }
+                        }
+                      },
+                      {
+                        "text_alignment": 1,
+                        "template": "{{UGjGo_0}}",
+                        "arguments": {
+                          "{{UGjGo_0}}": {
+                            "text_attribute": {
+                              "text": "Phơi nơi thoáng mát, tránh ánh nắng gắt.",
+                              "font": {
+                                "font_weight": 1,
+                                "font_class": 5
+                              }
+                            }
+                          }
+                        },
+                        "text_attribute": {
+                          "font": {
+                            "font_weight": 1,
+                            "font_class": 4
+                          },
+                          "font_color": {
+                            "color": "#FF202020"
+                          }
+                        }
+                      },
+                      {
+                        "text_alignment": 1,
+                        "template": "{{4buma_0}}",
+                        "arguments": {
+                          "{{4buma_0}}": {
+                            "text_attribute": {
+                              "text": "Ủi ở nhiệt độ thấp.",
+                              "font": {
+                                "font_weight": 1,
+                                "font_class": 5
+                              }
+                            }
+                          }
+                        },
+                        "text_attribute": {
+                          "font": {
+                            "font_weight": 1,
+                            "font_class": 4
+                          },
+                          "font_color": {
+                            "color": "#FF202020"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text",
+                    "text": "💖 L’s Store cam kết sản phẩm đúng mô tả, hỗ trợ đổi trả nếu sản phẩm lỗi từ nhà sản xuất",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{8J+Sl_0}}{{8J+Sl_1}}{{8J+Sl_2}}",
+                      "arguments": {
+                        "{{8J+Sl_0}}": {
+                          "text_attribute": {
+                            "text": "💖 ",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{8J+Sl_1}}": {
+                          "text_attribute": {
+                            "text": "L’s Store",
+                            "font": {
+                              "font_weight": 3,
+                              "font_class": 5
+                            }
+                          }
+                        },
+                        "{{8J+Sl_2}}": {
+                          "text_attribute": {
+                            "text": " cam kết sản phẩm đúng mô tả, hỗ trợ đổi trả nếu sản phẩm lỗi từ nhà sản xuất",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "text",
+                    "text": "#aoyem #aohalter #aobody #aodo #aododo #aonu #thoitrangnu #outfitnu #fashion #xuhuongtiktok #tiktokshop #lstore #aoomeo #aocodo #aoditiec",
+                    "rich_text": {
+                      "text_alignment": 1,
+                      "template": "{{I2Fve_0}}",
+                      "arguments": {
+                        "{{I2Fve_0}}": {
+                          "text_attribute": {
+                            "text": "#aoyem #aohalter #aobody #aodo #aododo #aonu #thoitrangnu #outfitnu #fashion #xuhuongtiktok #tiktokshop #lstore #aoomeo #aocodo #aoditiec",
+                            "font": {
+                              "font_weight": 1,
+                              "font_class": 5
+                            }
+                          }
+                        }
+                      },
+                      "text_attribute": {
+                        "font": {
+                          "font_weight": 1,
+                          "font_class": 4
+                        },
+                        "font_color": {
+                          "color": "#FF202020"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "image",
+                    "image": {
+                      "width": 800,
+                      "height": 1269,
+                      "uri": "tos-alisg-i-aphluv4xwc-sg/f07e26922a254b6b8649d58e163d6da8",
+                      "url_list": [
+                        "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/f07e26922a254b6b8649d58e163d6da8~tplv-aphluv4xwc-resize-webp:800:1269.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                        "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/f07e26922a254b6b8649d58e163d6da8~tplv-aphluv4xwc-resize-webp:800:1269.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                      ]
+                    }
+                  },
+                  {
+                    "type": "image",
+                    "image": {
+                      "width": 800,
+                      "height": 1271,
+                      "uri": "tos-alisg-i-aphluv4xwc-sg/d496e47cfde847ebae6b0b14dff1048a",
+                      "url_list": [
+                        "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/d496e47cfde847ebae6b0b14dff1048a~tplv-aphluv4xwc-resize-webp:800:1271.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                        "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/d496e47cfde847ebae6b0b14dff1048a~tplv-aphluv4xwc-resize-webp:800:1271.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                      ]
+                    }
+                  },
+                  {
+                    "type": "image",
+                    "image": {
+                      "width": 800,
+                      "height": 1268,
+                      "uri": "tos-alisg-i-aphluv4xwc-sg/b20e2498011d43e48227221fcd3626a5",
+                      "url_list": [
+                        "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b20e2498011d43e48227221fcd3626a5~tplv-aphluv4xwc-resize-webp:800:1268.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                        "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/b20e2498011d43e48227221fcd3626a5~tplv-aphluv4xwc-resize-webp:800:1268.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                      ]
+                    }
+                  },
+                  {
+                    "type": "image",
+                    "image": {
+                      "width": 800,
+                      "height": 1269,
+                      "uri": "tos-alisg-i-aphluv4xwc-sg/1b5a671d6062417cb43b2068c0190525",
+                      "url_list": [
+                        "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/1b5a671d6062417cb43b2068c0190525~tplv-aphluv4xwc-resize-webp:800:1269.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                        "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/1b5a671d6062417cb43b2068c0190525~tplv-aphluv4xwc-resize-webp:800:1269.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                      ]
+                    }
+                  },
+                  {
+                    "type": "image",
+                    "image": {
+                      "width": 800,
+                      "height": 1273,
+                      "uri": "tos-alisg-i-aphluv4xwc-sg/8ca9a2d540f0481a9e2ecbaec34e91e1",
+                      "url_list": [
+                        "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8ca9a2d540f0481a9e2ecbaec34e91e1~tplv-aphluv4xwc-resize-webp:800:1273.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                        "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/8ca9a2d540f0481a9e2ecbaec34e91e1~tplv-aphluv4xwc-resize-webp:800:1273.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                      ]
+                    }
+                  }
+                ],
+                "price": {
+                  "symbol_position": 0,
+                  "is_interval_price": false,
+                  "real_price": "113.692₫",
+                  "original_price": "211.024₫",
+                  "discount": "-46%",
+                  "currency": "VND",
+                  "currency_symbol": "₫",
+                  "min_sku_price": "113.692",
+                  "min_sku_original_price": "211.024"
+                },
+                "size_guide": {
+                  "image": {
+                    "width": 756,
+                    "height": 412,
+                    "uri": "tos-alisg-i-aphluv4xwc-sg/344983264bcd4a5f8bdaaf9a3b45a403",
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/344983264bcd4a5f8bdaaf9a3b45a403~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/344983264bcd4a5f8bdaaf9a3b45a403~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ],
+                    "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/344983264bcd4a5f8bdaaf9a3b45a403",
+                    "thumb_url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/344983264bcd4a5f8bdaaf9a3b45a403~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/344983264bcd4a5f8bdaaf9a3b45a403~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                    ]
+                  },
+                  "title": "Size guide"
+                },
+                "sale_props": [
+                  {
+                    "has_image": true,
+                    "has_extended_images": false,
+                    "prop_id": "100000",
+                    "prop_name": "Màu sắc",
+                    "sale_prop_values": [
+                      {
+                        "prop_value_id": "7641903068426176276",
+                        "prop_value": "Đen",
+                        "image": {
+                          "width": 800,
+                          "height": 800,
+                          "uri": "tos-alisg-i-aphluv4xwc-sg/08fda455babc46c383e1381451e80049",
+                          "url_list": [
+                            "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/08fda455babc46c383e1381451e80049~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/08fda455babc46c383e1381451e80049~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ],
+                          "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/08fda455babc46c383e1381451e80049",
+                          "thumb_url_list": [
+                            "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/08fda455babc46c383e1381451e80049~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/08fda455babc46c383e1381451e80049~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ]
+                        }
+                      },
+                      {
+                        "prop_value_id": "7068110205095134981",
+                        "prop_value": "Đỏ đô",
+                        "image": {
+                          "width": 800,
+                          "height": 800,
+                          "uri": "tos-alisg-i-aphluv4xwc-sg/769b945dbf5c49a1b8b15dde112a041b",
+                          "url_list": [
+                            "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/769b945dbf5c49a1b8b15dde112a041b~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/769b945dbf5c49a1b8b15dde112a041b~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ],
+                          "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/769b945dbf5c49a1b8b15dde112a041b",
+                          "thumb_url_list": [
+                            "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/769b945dbf5c49a1b8b15dde112a041b~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/769b945dbf5c49a1b8b15dde112a041b~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ]
+                        }
+                      },
+                      {
+                        "prop_value_id": "7071997880403248901",
+                        "prop_value": "Đỏ tươi",
+                        "image": {
+                          "width": 800,
+                          "height": 800,
+                          "uri": "tos-alisg-i-aphluv4xwc-sg/791b4db7124e4236b5c8759b56db96ae",
+                          "url_list": [
+                            "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/791b4db7124e4236b5c8759b56db96ae~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/791b4db7124e4236b5c8759b56db96ae~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ],
+                          "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/791b4db7124e4236b5c8759b56db96ae",
+                          "thumb_url_list": [
+                            "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/791b4db7124e4236b5c8759b56db96ae~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/791b4db7124e4236b5c8759b56db96ae~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ]
+                        }
+                      },
+                      {
+                        "prop_value_id": "7655453890762098453",
+                        "prop_value": "Trắng",
+                        "image": {
+                          "width": 800,
+                          "height": 800,
+                          "uri": "tos-alisg-i-aphluv4xwc-sg/a2e565fb8eec4fdf88517e5914cdfed5",
+                          "url_list": [
+                            "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a2e565fb8eec4fdf88517e5914cdfed5~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a2e565fb8eec4fdf88517e5914cdfed5~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ],
+                          "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/a2e565fb8eec4fdf88517e5914cdfed5",
+                          "thumb_url_list": [
+                            "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a2e565fb8eec4fdf88517e5914cdfed5~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/a2e565fb8eec4fdf88517e5914cdfed5~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ]
+                        }
+                      },
+                      {
+                        "prop_value_id": "7628880537303533332",
+                        "prop_value": "Nude",
+                        "image": {
+                          "width": 800,
+                          "height": 800,
+                          "uri": "tos-alisg-i-aphluv4xwc-sg/9507ba63496b4cc8a807616cb29d7005",
+                          "url_list": [
+                            "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9507ba63496b4cc8a807616cb29d7005~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9507ba63496b4cc8a807616cb29d7005~tplv-aphluv4xwc-resize-webp:800:800.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ],
+                          "thumb_uri": "tos-alisg-i-aphluv4xwc-sg/9507ba63496b4cc8a807616cb29d7005",
+                          "thumb_url_list": [
+                            "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9507ba63496b4cc8a807616cb29d7005~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192",
+                            "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/9507ba63496b4cc8a807616cb29d7005~tplv-aphluv4xwc-resize-webp:200:200.webp?dr=15582&t=555f072d&ps=933b5bde&shp=c940a200&shcp=9b759fb9&idc=my&from=3376456192"
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "has_image": false,
+                    "has_extended_images": false,
+                    "prop_id": "100007",
+                    "prop_name": "Kích cỡ",
+                    "sale_prop_values": [
+                      {
+                        "prop_value_id": "7077089930706552582",
+                        "prop_value": "S < 45Kg"
+                      },
+                      {
+                        "prop_value_id": "7099971649193182982",
+                        "prop_value": "M < 55Kg"
+                      },
+                      {
+                        "prop_value_id": "7517270986108552966",
+                        "prop_value": "L 65Kg"
+                      }
+                    ]
+                  }
+                ],
+                "skus": [
+                  {
+                    "status": 1,
+                    "stock": 482,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862202109",
+                    "sale_prop_value_ids": "7641903068426176276_7077089930706552582",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7641903068426176276",
+                        "prop_value": "Đen"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7077089930706552582",
+                        "prop_value": "S < 45Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 467,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862267645",
+                    "sale_prop_value_ids": "7641903068426176276_7099971649193182982",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7641903068426176276",
+                        "prop_value": "Đen"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7099971649193182982",
+                        "prop_value": "M < 55Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 476,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862333181",
+                    "sale_prop_value_ids": "7641903068426176276_7517270986108552966",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7641903068426176276",
+                        "prop_value": "Đen"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7517270986108552966",
+                        "prop_value": "L 65Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 494,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862398717",
+                    "sale_prop_value_ids": "7068110205095134981_7077089930706552582",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7068110205095134981",
+                        "prop_value": "Đỏ đô"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7077089930706552582",
+                        "prop_value": "S < 45Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 476,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862464253",
+                    "sale_prop_value_ids": "7068110205095134981_7099971649193182982",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7068110205095134981",
+                        "prop_value": "Đỏ đô"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7099971649193182982",
+                        "prop_value": "M < 55Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 487,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862529789",
+                    "sale_prop_value_ids": "7068110205095134981_7517270986108552966",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7068110205095134981",
+                        "prop_value": "Đỏ đô"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7517270986108552966",
+                        "prop_value": "L 65Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 498,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862595325",
+                    "sale_prop_value_ids": "7071997880403248901_7077089930706552582",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7071997880403248901",
+                        "prop_value": "Đỏ tươi"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7077089930706552582",
+                        "prop_value": "S < 45Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 487,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862660861",
+                    "sale_prop_value_ids": "7071997880403248901_7099971649193182982",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7071997880403248901",
+                        "prop_value": "Đỏ tươi"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7099971649193182982",
+                        "prop_value": "M < 55Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 484,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862726397",
+                    "sale_prop_value_ids": "7071997880403248901_7517270986108552966",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7071997880403248901",
+                        "prop_value": "Đỏ tươi"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7517270986108552966",
+                        "prop_value": "L 65Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 496,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862791933",
+                    "sale_prop_value_ids": "7655453890762098453_7077089930706552582",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7655453890762098453",
+                        "prop_value": "Trắng"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7077089930706552582",
+                        "prop_value": "S < 45Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 489,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862857469",
+                    "sale_prop_value_ids": "7655453890762098453_7099971649193182982",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7655453890762098453",
+                        "prop_value": "Trắng"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7099971649193182982",
+                        "prop_value": "M < 55Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 491,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862923005",
+                    "sale_prop_value_ids": "7655453890762098453_7517270986108552966",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7655453890762098453",
+                        "prop_value": "Trắng"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7517270986108552966",
+                        "prop_value": "L 65Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 495,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246862988541",
+                    "sale_prop_value_ids": "7628880537303533332_7077089930706552582",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7628880537303533332",
+                        "prop_value": "Nude"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7077089930706552582",
+                        "prop_value": "S < 45Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 494,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246863054077",
+                    "sale_prop_value_ids": "7628880537303533332_7099971649193182982",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7628880537303533332",
+                        "prop_value": "Nude"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7099971649193182982",
+                        "prop_value": "M < 55Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  },
+                  {
+                    "status": 0,
+                    "stock": 496,
+                    "purchase_limit": 200,
+                    "sku_id": "1736500246863119613",
+                    "sale_prop_value_ids": "7628880537303533332_7517270986108552966",
+                    "sku_sale_props": [
+                      {
+                        "prop_id": "100000",
+                        "prop_name": "Màu sắc",
+                        "prop_value_id": "7628880537303533332",
+                        "prop_value": "Nude"
+                      },
+                      {
+                        "prop_id": "100007",
+                        "prop_name": "Kích cỡ",
+                        "prop_value_id": "7517270986108552966",
+                        "prop_value": "L 65Kg"
+                      }
+                    ],
+                    "price": {
+                      "symbol_position": 0,
+                      "price_type": 0,
+                      "show_currency_space": false,
+                      "sale_price_format": "113.692",
+                      "origin_price_format": "211.024",
+                      "discount_format": "46%",
+                      "currency_symbol": "₫",
+                      "sale_price_decimal": "113692",
+                      "origin_price_decimal": "211024",
+                      "discount_decimal": "0.46",
+                      "currency_name": "VND"
+                    },
+                    "pdp_button_area_id": "default",
+                    "warehouse_id": "7350587004245706502"
+                  }
+                ],
+                "default_sku_id": "1736500246862202109",
+                "logistic": {
+                  "delivery_option": 1,
+                  "is_default": true,
+                  "free_shipping": false,
+                  "reachable": true,
+                  "delivery_min_days": 4,
+                  "delivery_max_days": 4,
+                  "delivery_name": "J&T Express",
+                  "lead_time": "Dec 13",
+                  "shipping_fee": {
+                    "price_str": "From 14.000₫",
+                    "price_val": "14000",
+                    "currency": "VND"
+                  },
+                  "original_shipping_val": "14000",
+                  "logistics_service_id": "7638487515905099521",
+                  "event_tracking": {
+                    "logistics_test_info_v2": "{\"edt_metrics\":\"{\\\"base_info\\\":{\\\"time_zone\\\":\\\"Asia/Ho_Chi_Minh\\\"},\\\"exp_out\\\":{\\\"exp_edt\\\":\\\"4_4\\\",\\\"before_xdd_flatten\\\":\\\"4_4\\\"}}\"}",
+                    "select_service_id": "7638487515905099521",
+                    "ship_from": "local",
+                    "shipping_currency": "VND",
+                    "shipping_price_after_coupon": "14000",
+                    "is_1_day_shipping": "0",
+                    "is_plus_effective": "0",
+                    "est_delivery_day_expected": "0",
+                    "est_delivery_day_max": "4",
+                    "global_shipping": "0",
+                    "holiday_flag": "0",
+                    "ship_in_cd": "null",
+                    "shipping_price_origin": "14000",
+                    "is_late_guarantee": "0",
+                    "is_ontime_compensation_show": "0",
+                    "shipping_price": "14000",
+                    "shipping_type": "standard",
+                    "est_delivery_bday_min": "0",
+                    "est_logistic_delivery_day_max": "0",
+                    "est_logistic_delivery_day_min": "0",
+                    "is_display_fastest": "0",
+                    "is_instant_tag": "0",
+                    "ship_in_bd": "null",
+                    "is_next_day_delivery": "0",
+                    "est_delivery_day_min": "4"
+                  }
+                },
+                "seller": {
+                  "rating_value": 4.2,
+                  "product_count": "58",
+                  "seller_id": "7495323993209080061",
+                  "name": "Store L’s",
+                  "avatar": {
+                    "width": 300,
+                    "height": 300,
+                    "uri": "tos-alisg-avt-0068/7628b8b1c531c11d2f15f80dd00bb6d8",
+                    "url_list": [
+                      "https://p16-oec-general-sign.tiktokcdn.com/tos-alisg-avt-0068/7628b8b1c531c11d2f15f80dd00bb6d8~tplv-aphluv4xwc-resize-png:300:300.png?dr=18475&x-expires=1797404400&x-signature=wdNveSWoi2OWs9YMLt1Fqa0ri2Y%3D&t=555f072d&ps=4f142ebe&shp=905da467&shcp=6ce186a1&idc=my&from=2422056039",
+                      "https://p19-oec-general-sign.tiktokcdn.com/tos-alisg-avt-0068/7628b8b1c531c11d2f15f80dd00bb6d8~tplv-aphluv4xwc-resize-png:300:300.png?dr=18475&x-expires=1797404400&x-signature=lLmm0dSswegcrUusgF6MXihCu1A%3D&t=555f072d&ps=4f142ebe&shp=905da467&shcp=6ce186a1&idc=my&from=2422056039"
+                    ]
+                  },
+                  "shop_link": "aweme://ec/store?custom_params=%7B%22custom_id_type%22%3A0%2C%22decorate_insert_items%22%3A%5B1736500203400889597%5D%7D&sellerId=7495323993209080061&store_page_version=3&url_maker=shop_schema_sdk",
+                  "rating": "4.2"
+                },
+                "review": {
+                  "product_rating": 4.3,
+                  "review_count": "33",
+                  "product_rating_str": "4.3",
+                  "review_count_str": "33"
+                },
+                "legit_warnings": [],
+                "button_area_id": "default",
+                "page_sections": [
+                  "header_image",
+                  "lock_up",
+                  "sku_selection_top_divider",
+                  "sku_selection",
+                  "first_screen_bottom_divider",
+                  "deals",
+                  "promotion_entrance_top_line",
+                  "promotion_entrance",
+                  "promotion_entrance_bottom_divider",
+                  "logistic",
+                  "logistic_bottom_divider",
+                  "sea_creator_video",
+                  "sea_creator_video_bottom_divider",
+                  "review_group",
+                  "shop_group",
+                  "size_guide_group",
+                  "about_this_product",
+                  "about_this_product_bottom_divider",
+                  "recommendation_ymal"
+                ],
+                "promotion_logos": [
+                  {
+                    "width": 164,
+                    "height": 64,
+                    "url_list": [
+                      "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/400745901ab4428eb7c3b3e8f77befd8~tplv-aphluv4xwc-origin-image.image?dr=15570&t=555f072d&ps=933b5bde&shp=cde50ccb&shcp=9b759fb9&idc=my&from=3454340299",
+                      "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/400745901ab4428eb7c3b3e8f77befd8~tplv-aphluv4xwc-origin-image.image?dr=15570&t=555f072d&ps=933b5bde&shp=cde50ccb&shcp=9b759fb9&idc=my&from=3454340299"
+                    ]
+                  }
+                ]
+              },
+              "shop_info": {
+                "seller_id": "7495323993209080061",
+                "sold_count": 126186,
+                "on_sell_product_count": 58,
+                "review_count": 6870,
+                "global_seller_id": "7495323993209080061",
+                "rate_display_style": 2,
+                "global_sold_count": "126186",
+                "followers_count": "740",
+                "video_count": "228",
+                "enable_follow": true,
+                "shop_name": "Store L’s",
+                "shop_logo": {
+                  "height": 300,
+                  "width": 300,
+                  "uri": "tos-alisg-i-aphluv4xwc-sg/7220334d431949e0972ce009d8d8d09b",
+                  "url_list": [
+                    "https://p16-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/7220334d431949e0972ce009d8d8d09b~tplv-aphluv4xwc-resize-webp:300:300.webp?dr=15582&t=555f072d&ps=933b5bde&shp=905da467&shcp=607f11de&idc=my&from=2422056039",
+                    "https://p19-oec-sg.ibyteimg.com/tos-alisg-i-aphluv4xwc-sg/7220334d431949e0972ce009d8d8d09b~tplv-aphluv4xwc-resize-webp:300:300.webp?dr=15582&t=555f072d&ps=933b5bde&shp=905da467&shcp=607f11de&idc=my&from=2422056039"
+                  ]
+                },
+                "shop_rating": "4.2",
+                "shop_link": "https://shop.tiktok.com/vn/store/store-l-s/7495323993209080061",
+                "background": {
+                  "is_default": true,
+                  "image": {
+                    "height": 300,
+                    "width": 366,
+                    "uri": "tos-maliva-i-acgf4d7es9-us/0f0d63703363871ee4924ab3747be171.png",
+                    "url_list": [
+                      "https://p16-oec-va.ibyteimg.com/tos-maliva-i-acgf4d7es9-us/0f0d63703363871ee4924ab3747be171.png~tplv-o3syd03w52-resize-webp:366:300.webp?dr=15582&t=555f072d&ps=933b5bde&shp=905da467&shcp=607f11de&idc=my&from=2422056039",
+                      "https://p19-oec-va.ibyteimg.com/tos-maliva-i-acgf4d7es9-us/0f0d63703363871ee4924ab3747be171.png~tplv-o3syd03w52-resize-webp:366:300.webp?dr=15582&t=555f072d&ps=933b5bde&shp=905da467&shcp=607f11de&idc=my&from=2422056039"
+                    ]
+                  },
+                  "shop_background_type": 4
+                },
+                "format_sold_count": "126.2K",
+                "region": "VN",
+                "display_on_sell_product_count": "58",
+                "format_global_sold_count": "126.2K",
+                "format_followers_count": "700+",
+                "format_video_count": "228",
+                "store_sub_score": [
+                  {
+                    "score": 1,
+                    "type": 1,
+                    "score_percentage": "100",
+                    "high_light_tag": 1,
+                    "platform_rate_type": 1
+                  },
+                  {
+                    "score": 0.8394716394716395,
+                    "type": 2,
+                    "score_percentage": "84",
+                    "high_light_tag": 0,
+                    "platform_rate_type": 1
+                  }
+                ],
+                "worst_rating": "0",
+                "best_rating": "5",
+                "creator_name": "Store L’s",
+                "desc": "Shop Store L’s on TikTok Shop! 126.2K sold, 700+ followers. 84+% Ships in 48h, 100% replies in 24h. Join the trend!",
+                "shop_exp_scores": [
+                  {
+                    "shop_sub_score_type": 3,
+                    "format_score": "-",
+                    "score_description": "Positive feedback",
+                    "platform_rate_type": 0
+                  },
+                  {
+                    "shop_sub_score_type": 2,
+                    "format_score": "84%",
+                    "score_description": "Ships within 48h",
+                    "platform_rate_type": 1
+                  },
+                  {
+                    "shop_sub_score_type": 1,
+                    "format_score": "100%",
+                    "score_description": "24h response rate",
+                    "platform_rate_type": 1
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

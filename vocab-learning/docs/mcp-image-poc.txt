@@ -1,0 +1,139 @@
+Vocab Studio — Remote MCP image POC
+==================================
+Status: implementation and local tests complete; NOT deployed or verified in ChatGPT.
+Target URL: https://www.tungdinh244.site/api/mcp
+
+SCOPE
+Three tools: list_pending_images, get_pending_image, save_image_draft.
+Upload once on the website. Start the processing turn in ChatGPT. ChatGPT obtains
+actual image content, reads handwriting itself, then writes a reviewable draft.
+The website checks pending results every five seconds while the set page is open.
+The user still reviews and confirms before official vocabulary insertion.
+No Gemini, OpenRouter, dictionary lookup or paid OpenAI key in the MCP flow.
+MCP does not let the standalone website start an inference turn in ChatGPT Plus.
+The presence of Add custom MCP server alone does not prove image/model support.
+
+ARCHITECTURE
+Next.js /api/mcp (mcp-handler, stateless Streamable HTTP)
+ -> verified Supabase OAuth token (MCP audience, specific client and user)
+ -> signed narrow server-to-server request, no OAuth token forwarding
+ -> FastAPI /api/v1/mcp-poc/*
+ -> existing private storage and source_documents table.
+No database migration. Existing source_documents.status accepts mcp_pending.
+MCP documents have server-generated paths USER_ID/mcp-DOCUMENT_ID.jpg.
+Only these documents are exposed. Existing ordinary uploads are not exposed.
+No commit/delete/quiz/progress tools. No arbitrary SQL, URL fetch or provider calls.
+Writes are one-shot: same result retry is idempotent; different result returns 409.
+Confirmed drafts cannot be overwritten through MCP.
+
+DEPLOYMENT PREREQUISITES — DO NOT ENABLE PUBLICLY UNTIL ALL ARE READY
+1. Access to both existing Vercel projects and the existing Supabase project.
+   Vercel project links and CLI credentials are local-only; they are not shipped
+   in Git. Each developer/deployment environment must authenticate separately.
+2. In Supabase Authentication -> OAuth Server, enable OAuth 2.1 and configure
+   Authorization Path /oauth/consent. Keep the correct existing Site URL:
+   https://www.tungdinh244.site . Do not replace unrelated auth configuration.
+3. Register a dedicated OAuth client for this personal ChatGPT POC. Pre-registration
+   avoids opening dynamic registration to arbitrary clients. Register ChatGPT's
+   exact callback URI(s) from its current OAuth configuration/documentation.
+   Do not guess a callback or put the website's own /oauth/consent in that field.
+   Put the issued client ID and, if applicable, secret in ChatGPT's Advanced OAuth
+   settings, not in website JavaScript or a screenshot. Do not grant write beyond
+   image draft saving in this POC. OAuth openid scopes do not enforce data access;
+   the app's server-side client/user allowlist and ownership checks enforce it.
+4. Tokens MUST have issuer https://PROJECT.supabase.co/auth/v1, asymmetric signing
+   ES256/RS256, role authenticated, the configured client_id and owner sub,
+   and audience https://www.tungdinh244.site/api/mcp . Ordinary website tokens
+   with aud=authenticated are intentionally rejected by this MCP server.
+   Configure a Supabase Custom Access Token Hook changing aud ONLY for this
+   dedicated MCP client. If a hook already exists, merge this rule into it; do not
+   replace it. Preserve all required claims and leave normal website tokens alone.
+   See docs/mcp-token-hook.example.sql for the reviewable hook example. It is
+   not executed by this POC; replace the client-ID placeholder and review first.
+   Confirm the flow supports resource=https://www.tungdinh244.site/api/mcp through
+   authorization/token exchange. Check actual OAuth metadata and a test login.
+   Do not weaken audience checks to work around a failed OAuth integration.
+   If the current Supabase project cannot issue that grant correctly, stop and
+   report the incompatibility before enabling the endpoint.
+5. Configure a single personal owner UUID (Supabase Authentication -> Users).
+6. Create one random >=32-character MCP_BRIDGE_SECRET via a secret manager;
+   set it only in server-side environment variables in both Vercel projects.
+   Never prefix it NEXT_PUBLIC_, put it in Git, or send it through chat.
+
+FRONTEND VERCEL ENVIRONMENT
+NEXT_PUBLIC_MCP_POC_ENABLED=true
+MCP_POC_ENABLED=true
+MCP_SERVER_URL=https://www.tungdinh244.site/api/mcp
+MCP_BACKEND_URL=https://YOUR-EXISTING-FASTAPI-DEPLOYMENT
+MCP_POC_USER_ID=YOUR-SUPABASE-USER-UUID
+MCP_OAUTH_CLIENT_ID=ISSUED-DEDICATED-OAUTH-CLIENT-ID
+MCP_BRIDGE_SECRET=SERVER-SIDE-SECRET
+Existing NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY stay.
+NEXT_PUBLIC_DEMO_MODE must remain false on Vercel.
+
+BACKEND VERCEL ENVIRONMENT
+MCP_POC_ENABLED=true
+MCP_POC_USER_ID=SAME-OWNER-UUID
+MCP_BRIDGE_SECRET=SAME-SERVER-SIDE-SECRET
+Keep existing database/storage/auth configuration. Do not enable DEMO_MODE.
+
+RELEASE ORDER
+Prepare OAuth client/hook/settings; deploy backend with feature off, then frontend
+with feature off. Configure both sets of environment variables, enable and redeploy
+both. NEXT_PUBLIC flags are baked into the frontend build. A preview requires its
+own exact resource audience/callback/consent configuration; do not assume the
+production domain points to a preview deployment.
+Default-off 404 is expected until the environment is configured.
+Run: node frontend/scripts/check-mcp.mjs
+Expect resource metadata 200 and unauthenticated MCP 401 with a resource challenge.
+A Vercel deployment-protection login page is not an OAuth challenge. MCP must be
+reachable over HTTPS; data access remains protected by application OAuth.
+
+CHATGPT SETUP (USER ACTION)
+Plugins -> Add -> Add custom MCP server
+Name: Vocab Studio image POC
+Server URL: https://www.tungdinh244.site/api/mcp
+Authentication: OAuth; configure the pre-registered client if required.
+Review the permission/risk prompt and approve only the intended connection.
+Authenticate using the EXISTING Vocab Studio account and inspect the consent page.
+Never send OAuth tokens, secrets or callback URLs back to the coding chat.
+
+EXACT IMAGE ACCEPTANCE TEST — STILL PENDING
+1. On the website, create/open a test set.
+2. Expand 'Thử nghiệm: xử lý ảnh bằng ChatGPT qua MCP'. Upload one notebook page.
+   The image is stored privately; it has status 'Chờ ChatGPT xử lý'.
+3. In ChatGPT select the Vocab Studio plugin and ask:
+   'Đọc ảnh đang chờ bằng get_pending_image, trích từ và nghĩa tiếng Việt theo
+   từng nghĩa, chỗ không rõ để null và needs_review=true. Lưu bằng
+   save_image_draft. Không gọi provider AI khác.'
+4. Confirm ChatGPT actually sees the image. It must not infer from filenames or
+   claim it used an image when only receiving a URL/text. If image blocks are not
+   passed to the model by this host, STOP: this critical POC requirement failed.
+5. Return to the same set: the pending row should become extracted, with Duyệt.
+   Open it, check spelling/POS/meaning and missing fields. No official word yet.
+6. Explicitly confirm on website. Existing confirm inserts words; verify the set.
+7. Retry the same tool write: same draft idempotent, changed/confirmed draft 409.
+8. Verify another user/token/client cannot read or write these images.
+
+LIMITS
+POC uses current single-example/single-IPA schema, not the proposed rich JSON
+contract. Unknown extra fields are rejected. Missing word/meaning is retained and
+flagged for review, never invented automatically. Max 300 rows/image and 20 queued
+images. Image returned as JPEG content, not public signed URL; max 2000px and 2.5MB
+JPEG before base64. Website status polling is not model token streaming.
+The POC has not proved ChatGPT Plus image tools, live OAuth, or real handwriting
+quality. Those require the actual connected account and a live server.
+
+ROLLBACK
+Disable MCP_POC_ENABLED on both deployments and NEXT_PUBLIC_MCP_POC_ENABLED on
+frontend; redeploy. Revoke the dedicated OAuth grant/client. Keep existing images
+and drafts; ordinary website editing/learning remains intact. No destructive DB
+rollback is needed.
+
+OFFICIAL REFERENCES
+https://developers.openai.com/api/docs/guides/custom-mcp-server
+https://developers.openai.com/plugins/build/auth
+https://supabase.com/docs/guides/auth/oauth-server/getting-started
+https://supabase.com/docs/guides/auth/oauth-server/token-security
+https://github.com/vercel/mcp-handler
+https://modelcontextprotocol.io/specification/2025-11-25/server/tools

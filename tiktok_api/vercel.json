@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "fastapi",
+  "functions": {
+    "app.py": {
+      "maxDuration": 300,
+      "excludeFiles": "{.env*,.venv*/**,.demo-state/**,.git/**,output/**,research/**,validation/**,tests/**,scraper.py,discovery_flow.py,scan_tiktok/**/*.{json,jsonl,csv,xml,html,png,jpg,webp,mp4,parquet,zip},**/__pycache__/**,**/.DS_Store}"
+    }
+  }
+}

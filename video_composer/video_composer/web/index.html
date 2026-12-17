@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Video Composer · Hậu kỳ affiliate</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/design.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Video Composer"><span class="brand-icon">▶</span><span>Video Composer<small>HẬU KỲ AFFILIATE</small></span></a>
+    <span class="local-badge"><i></i> Chạy trên máy của bạn</span>
+  </header>
+  <main>
+    <div class="page-heading"><div><p class="eyebrow">KHÔNG GIAN LÀM VIỆC</p><h1>Ghép clip. Thêm câu chuyện của bạn.</h1><p>Import video từ Google Flow, cấu hình hậu kỳ và xuất video hoàn chỉnh.</p></div><span id="summary" class="summary">Chưa có clip</span></div>
+    <div id="alert" class="alert" role="alert" hidden></div>
+    <div class="workspace">
+      <section class="panel clips-panel">
+        <div class="panel-heading"><div><span class="step">01</span><h2>Clip của bạn</h2></div><label class="button small secondary" for="clip-input">＋ Thêm clip</label></div>
+        <input id="clip-input" type="file" accept="video/mp4,.mp4" multiple hidden>
+        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Import nhiều video MP4">
+          <div class="upload-icon">↥</div><strong>Kéo clip MP4 vào đây</strong><span>hoặc bấm để chọn nhiều file</span><small>Thứ tự storyboard có thể thay đổi bên dưới</small>
+        </div>
+        <div id="import-status" class="helper" aria-live="polite"></div>
+        <ol id="clip-list" class="clip-list"></ol>
+        <div id="clip-help" class="empty-note"><span>01 → 02 → 03</span><p>Chỉ cần sắp xếp clip theo thứ tự mong muốn.<br>Tool tự lấy thời lượng từ video.</p></div>
+      </section>
+
+      <section class="settings-column" aria-label="Cấu hình hậu kỳ">
+        <div class="panel">
+          <div class="panel-heading"><div><span class="step">02</span><h2>Âm thanh &amp; lời thoại</h2></div></div>
+          <div class="segmented" role="group" aria-label="Chế độ âm thanh">
+            <button type="button" data-mode="original" class="active" aria-pressed="true">Tiếng gốc</button><button type="button" data-mode="tts" aria-pressed="false">Giọng đọc</button><button type="button" data-mode="music" aria-pressed="false">Chỉ nhạc</button>
+          </div>
+          <p id="mode-help" class="helper">Giữ tiếng Google Flow. Bạn có thể tắt tiếng riêng từng clip.</p>
+          <div id="tts-fields" hidden>
+            <label class="field">Lời thoại<textarea id="script" rows="5" placeholder="Dán lời thoại đã chuẩn bị của bạn vào đây…"></textarea></label>
+            <div class="two-fields"><label class="field">Giọng đọc<select id="voice"><option>Hải Đăng</option></select></label><label class="field">Âm lượng giọng <output id="voice-volume-label">100%</output><input id="voice-volume" type="range" min="0" max="2" step="0.05" value="1"></label></div>
+            <p class="helper">Tạo giọng tiếng Việt bằng VieNeu trên máy. Nội dung lời thoại do bạn cung cấp.</p>
+          </div>
+          <label class="switch-row"><span><strong>Phụ đề tự động</strong><small id="subtitle-help">Nhận dạng lời nói từ các clip giữ tiếng.</small></span><input id="subtitles" type="checkbox" role="switch"></label>
+          <details class="caption-design"><summary>Trình bày phụ đề</summary><div id="caption-style" class="style-editor" data-style="caption"></div></details>
+          <div class="music-box">
+            <div class="music-top"><span class="music-symbol">♫</span><div><strong id="music-name">Nhạc nền</strong><small id="music-detail">Chưa chọn file nhạc</small></div><label for="music-input" class="button small secondary">Chọn file</label><button id="remove-music" class="icon-button" title="Bỏ nhạc nền" hidden>×</button></div>
+            <input id="music-input" type="file" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac" hidden>
+            <audio id="music-preview" controls preload="none" hidden></audio>
+            <label class="range-field">Âm lượng nhạc <output id="music-volume-label">12%</output><input id="music-volume" type="range" min="0" max="1" step="0.01" value="0.12"></label>
+            <label class="check-row"><input id="duck" type="checkbox" checked> Hạ nhạc khi có giọng nói</label>
+            <div class="two-fields"><label class="field">Nhạc vào dần (giây)<input id="music-fade-in" type="number" min="0" max="10" step="0.1" value="0.4"></label><label class="field">Nhạc ra dần (giây)<input id="music-fade-out" type="number" min="0" max="10" step="0.1" value="1"></label></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-heading"><div><span class="step">03</span><h2>Chữ &amp; chuyển cảnh</h2></div></div>
+          <div class="preset-picker" aria-label="Phong cách hậu kỳ">
+            <button type="button" data-preset="clean" class="preset-card"><span class="preset-art clean">Aa <i>CTA</i></span><strong>Gọn &amp; rõ</strong><small>Nhãn gọn, CTA xanh</small></button>
+            <button type="button" data-preset="premium" class="preset-card"><span class="preset-art premium">Aa <i>CTA</i></span><strong>Thanh lịch</strong><small>Chữ kem, nền trầm</small></button>
+            <button type="button" data-preset="offer" class="preset-card"><span class="preset-art offer">Aa <i>CTA</i></span><strong>Chốt ưu đãi</strong><small>Thẻ màu, CTA nổi</small></button>
+          </div>
+          <p id="preset-note" class="helper">Preset phối kiểu chữ, màu, hiệu ứng và chuyển cảnh. Bạn có thể chỉnh từng phần.</p>
+          <div class="design-tabs" role="tablist" aria-label="Đối tượng chữ">
+            <button type="button" id="tab-product" role="tab" aria-selected="true" data-design="product">Sản phẩm</button>
+            <button type="button" id="tab-cta" role="tab" aria-selected="false" data-design="cta">CTA</button>
+            <button type="button" id="tab-extra" role="tab" aria-selected="false" data-design="extra">Text khác</button>
+          </div>
+          <div id="design-product" role="tabpanel" aria-labelledby="tab-product">
+            <label class="field">Thông tin sản phẩm<input id="product" maxlength="200" placeholder="Tên sản phẩm hoặc thông điệp chính"></label>
+            <div id="product-style" class="style-editor" data-style="product"></div>
+          </div>
+          <div id="design-cta" role="tabpanel" aria-labelledby="tab-cta" hidden>
+            <label class="field">Nội dung CTA<textarea id="cta" rows="2" maxlength="200" placeholder="Xem ưu đãi tại liên kết bên dưới"></textarea></label>
+            <div id="cta-style" class="style-editor" data-style="cta"></div>
+          </div>
+          <div id="design-extra" role="tabpanel" aria-labelledby="tab-extra" hidden>
+            <label class="field">Thông điệp thêm<textarea id="extra-text" rows="2" maxlength="300" placeholder="Ví dụ: Một điểm nhấn cho phong cách của bạn"></textarea></label>
+            <div id="extra-style" class="style-editor" data-style="extra"></div>
+          </div>
+          <details class="finishing-controls"><summary>Hình ảnh &amp; chuyển cảnh</summary>
+            <div class="two-fields"><label class="field">Màu video<select id="look"><option value="original">Giữ màu gốc</option><option value="crisp">Rõ nét, tương phản nhẹ</option><option value="warm">Ấm áp</option><option value="cinema">Trầm, cinematic</option></select></label><label class="field">Chuyển cảnh<select id="transition"><option value="fade">Mờ dần</option><option value="none">Cắt thẳng</option><option value="wipeleft">Gạt sang trái</option><option value="slideright">Trượt sang phải</option></select></label></div>
+            <div class="two-fields"><label class="field">Overlap (giây)<input id="transition-duration" type="number" min="0.04" max="2" step="0.1" value="0.3"></label><label class="field">Hình vào dần (giây)<input id="video-fade-in" type="number" min="0" max="3" step="0.1" value="0"></label></div>
+            <label class="field">Hình ra dần (giây)<input id="video-fade-out" type="number" min="0" max="3" step="0.1" value="0"></label>
+          </details>
+          <details><summary>Font riêng</summary><label class="field">Font chung<input id="font-family" value="Arial"></label><label class="field">Font file (tùy chọn)<input id="font-input" type="file" accept=".ttf,.otf"></label><p id="font-name" class="helper">Tên font phải khớp family trong file bạn import.</p></details>
+        </div>
+      </section>
+
+      <aside class="preview-column">
+        <div class="panel preview-panel">
+          <div class="panel-heading"><h2 id="preview-heading">Xem trước</h2><span id="preview-badge" class="tag">9:16</span></div>
+          <div id="preview-stage" class="preview-stage"><div id="preview-empty"><span>▷</span><strong>Video của bạn ở đây</strong><small>Chọn một clip để xem trước.<br>Video hoàn chỉnh xuất hiện sau khi render.</small></div><video id="preview" controls playsinline preload="metadata" hidden></video><img id="layout-preview" alt="Khung hình bố cục từ FFmpeg" hidden></div>
+          <div class="layout-actions"><select id="preview-target" aria-label="Phần muốn xem thử"><option value="product">Tên sản phẩm</option><option value="cta">CTA cuối video</option><option value="caption">Phụ đề mẫu</option><option value="extra">Text bổ sung</option></select><button id="preview-layout" type="button" class="button small secondary" disabled>Xem bố cục</button></div>
+          <p id="preview-caption" class="helper">Chưa chọn clip</p>
+          <p id="layout-hint" class="helper" hidden>Khung hình thật bằng FFmpeg. Phụ đề mẫu chưa có timing lời đọc; chuyển cảnh xem ở video render.</p>
+          <div id="result-actions" class="result-actions" hidden><a id="download" class="button primary" download>↓ Tải MP4</a><a id="download-config" class="text-link" download>Tải cấu hình JSON</a></div>
+        </div>
+        <div class="panel output-panel">
+          <h2>Xuất video</h2>
+          <label class="field">Tên file<input id="output-name" value="affiliate.mp4" maxlength="80"></label>
+          <div class="two-fields"><label class="field">Kích thước<select id="resolution"><option value="1080x1920">1080 × 1920 · Dọc</option><option value="720x1280">720 × 1280 · Dọc</option><option value="1920x1080">1920 × 1080 · Ngang</option><option value="1080x1080">1080 × 1080 · Vuông</option></select></label><label class="field">FPS<select id="fps"><option value="30">30 FPS</option><option value="24">24 FPS</option><option value="60">60 FPS</option></select></label></div>
+          <details><summary>Tùy chọn xuất</summary><label class="field">Bộ mã hóa<select id="encoder"><option value="auto">Tự động · GPU nếu khả dụng</option><option value="libx264">CPU · H.264</option><option value="h264_nvenc">NVIDIA NVENC</option></select></label><label class="field">Chất lượng<select id="quality"><option value="20">Cao</option><option value="23">Tiêu chuẩn</option><option value="18">Rất cao</option></select></label></details>
+          <div id="render-status" class="render-status" aria-live="polite"><div class="status-line"><span id="status-label">Sẵn sàng khi bạn thêm clip</span><span id="elapsed"></span></div><progress id="progress" value="0" max="100"></progress><small id="status-detail">MP4 · H.264 / AAC · Render trên máy</small></div>
+          <button id="render" class="button primary render-button" disabled><span>▶</span> Render video</button>
+          <button id="cancel" class="button secondary cancel-button" hidden>Hủy render</button>
+          <p class="local-note">File và video được xử lý trên máy của bạn.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <template id="clip-template"><li class="clip-card"><div class="clip-top"><button class="clip-thumb" title="Xem trước clip"><img alt=""><span>▶</span></button><div class="clip-description"><strong class="clip-name"></strong><small class="clip-meta"></small></div><div class="order-actions"><button data-action="up" class="icon-button" title="Đưa clip lên">↑</button><button data-action="down" class="icon-button" title="Đưa clip xuống">↓</button><button data-action="remove" class="icon-button remove" title="Xóa clip">×</button></div></div><div class="clip-timing" aria-label="Mốc thời gian tự động"></div><div class="clip-audio"><label class="check-row"><input data-field="keepAudio" type="checkbox"> Giữ tiếng gốc</label><label class="clip-gain">Âm lượng <input data-field="volume" type="number" min="0" max="4" step="0.1" value="1"></label></div><p class="clip-error" hidden></p></li></template>
+</body>
+</html>

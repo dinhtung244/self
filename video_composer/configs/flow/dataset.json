@@ -1,0 +1,78 @@
+{
+  "originals": [
+    "/Users/tung244/Documents/self/video_composer/sample/scene1.mp4",
+    "/Users/tung244/Documents/self/video_composer/sample/scene2.mp4",
+    "/Users/tung244/Documents/self/video_composer/sample/scene3.mp4",
+    "/Users/tung244/Documents/self/video_composer/sample/scene4.mp4"
+  ],
+  "derived": [
+    {
+      "path": "/Users/tung244/Documents/self/video_composer/configs/flow/stress media tiếng Việt/hevc-2997.mp4",
+      "from": "/Users/tung244/Documents/self/video_composer/sample/scene1.mp4",
+      "ffmpeg_options": [
+        "-vf",
+        "scale=540:960,fps=30000/1001",
+        "-af",
+        "volume=0.1",
+        "-c:v",
+        "libx265",
+        "-preset",
+        "ultrafast",
+        "-x265-params",
+        "log-level=error:pools=2:frame-threads=1",
+        "-tag:v",
+        "hvc1",
+        "-c:a",
+        "aac"
+      ]
+    },
+    {
+      "path": "/Users/tung244/Documents/self/video_composer/configs/flow/stress media tiếng Việt/mpeg4-60.mp4",
+      "from": "/Users/tung244/Documents/self/video_composer/sample/scene2.mp4",
+      "ffmpeg_options": [
+        "-vf",
+        "scale=360:640,fps=60",
+        "-af",
+        "volume=2",
+        "-c:v",
+        "mpeg4",
+        "-q:v",
+        "3",
+        "-c:a",
+        "aac"
+      ]
+    },
+    {
+      "path": "/Users/tung244/Documents/self/video_composer/configs/flow/stress media tiếng Việt/h264-25-silent.mp4",
+      "from": "/Users/tung244/Documents/self/video_composer/sample/scene3.mp4",
+      "ffmpeg_options": [
+        "-vf",
+        "scale=432:768,fps=25",
+        "-an",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "ultrafast"
+      ]
+    },
+    {
+      "path": "/Users/tung244/Documents/self/video_composer/configs/flow/stress media tiếng Việt/h264-vfr-quiet.mp4",
+      "from": "/Users/tung244/Documents/self/video_composer/sample/scene4.mp4",
+      "ffmpeg_options": [
+        "-vf",
+        "select=not(mod(n\\,3))+not(mod(n\\,7))",
+        "-fps_mode",
+        "vfr",
+        "-af",
+        "volume=0.03",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "ultrafast",
+        "-c:a",
+        "aac"
+      ]
+    }
+  ],
+  "note": "User-supplied Flow sources; no asserted 8-second duration. Derived files are stress variants, not independent Flow generations."
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "code": "14089001",
+    "name": "Thôn 1",
+    "verified": false
+  },
+  {
+    "code": "14089010",
+    "name": "Thôn 10",
+    "verified": false
+  },
+  {
+    "code": "14089011",
+    "name": "Thôn 11",
+    "verified": false
+  },
+  {
+    "code": "14089012",
+    "name": "Thôn 12",
+    "verified": false
+  },
+  {
+    "code": "14089013",
+    "name": "Thôn 14",
+    "verified": false
+  },
+  {
+    "code": "14089014",
+    "name": "Thôn 15",
+    "verified": false
+  },
+  {
+    "code": "14089015",
+    "name": "Thôn 17",
+    "verified": false
+  },
+  {
+    "code": "14089016",
+    "name": "Thôn 19",
+    "verified": false
+  },
+  {
+    "code": "14089002",
+    "name": "Thôn 2",
+    "verified": false
+  },
+  {
+    "code": "14089017",
+    "name": "Thôn 20",
+    "verified": false
+  },
+  {
+    "code": "14089018",
+    "name": "Thôn 21",
+    "verified": false
+  },
+  {
+    "code": "14089019",
+    "name": "Thôn 22",
+    "verified": false
+  },
+  {
+    "code": "14089020",
+    "name": "Thôn 23",
+    "verified": false
+  },
+  {
+    "code": "14089021",
+    "name": "Thôn 24",
+    "verified": false
+  },
+  {
+    "code": "14089022",
+    "name": "Thôn 25",
+    "verified": false
+  },
+  {
+    "code": "14089023",
+    "name": "Thôn 26",
+    "verified": false
+  },
+  {
+    "code": "14089024",
+    "name": "Thôn 27",
+    "verified": false
+  },
+  {
+    "code": "14089025",
+    "name": "Thôn 28",
+    "verified": false
+  },
+  {
+    "code": "14089026",
+    "name": "Thôn 29",
+    "verified": false
+  },
+  {
+    "code": "14089003",
+    "name": "Thôn 3",
+    "verified": false
+  },
+  {
+    "code": "14089027",
+    "name": "Thôn 30",
+    "verified": false
+  },
+  {
+    "code": "14089028",
+    "name": "Thôn 31",
+    "verified": false
+  },
+  {
+    "code": "14089029",
+    "name": "Thôn 32",
+    "verified": false
+  },
+  {
+    "code": "14089030",
+    "name": "Thôn 33",
+    "verified": false
+  },
+  {
+    "code": "14089031",
+    "name": "Thôn 34",
+    "verified": false
+  },
+  {
+    "code": "14089032",
+    "name": "Thôn 35",
+    "verified": false
+  },
+  {
+    "code": "14089033",
+    "name": "Thôn 36",
+    "verified": false
+  },
+  {
+    "code": "14089034",
+    "name": "Thôn 37",
+    "verified": false
+  },
+  {
+    "code": "14089035",
+    "name": "Thôn 38",
+    "verified": false
+  },
+  {
+    "code": "14089036",
+    "name": "Thôn 39",
+    "verified": false
+  },
+  {
+    "code": "14089004",
+    "name": "Thôn 4",
+    "verified": false
+  },
+  {
+    "code": "14089037",
+    "name": "Thôn 40",
+    "verified": false
+  },
+  {
+    "code": "14089038",
+    "name": "Thôn 41",
+    "verified": false
+  },
+  {
+    "code": "14089039",
+    "name": "Thôn 42",
+    "verified": false
+  },
+  {
+    "code": "14089005",
+    "name": "Thôn 5",
+    "verified": false
+  },
+  {
+    "code": "14089006",
+    "name": "Thôn 6",
+    "verified": false
+  },
+  {
+    "code": "14089007",
+    "name": "Thôn 7",
+    "verified": false
+  },
+  {
+    "code": "14089008",
+    "name": "Thôn 8",
+    "verified": false
+  },
+  {
+    "code": "14089009",
+    "name": "Thôn 9",
+    "verified": false
+  },
+  {
+    "code": "14089053",
+    "name": "Thôn Bắc Dương",
+    "verified": false
+  },
+  {
+    "code": "14089042",
+    "name": "Thôn Bùi Chu",
+    "verified": false
+  },
+  {
+    "code": "14089051",
+    "name": "Thôn Đoài Nam",
+    "verified": false
+  },
+  {
+    "code": "14089047",
+    "name": "Thôn Đoài Ngoại",
+    "verified": false
+  },
+  {
+    "code": "14089052",
+    "name": "Thôn Đông Dương",
+    "verified": false
+  },
+  {
+    "code": "14089048",
+    "name": "Thôn Hiệp Hoà",
+    "verified": false
+  },
+  {
+    "code": "14089041",
+    "name": "Thôn Liên Thượng",
+    "verified": false
+  },
+  {
+    "code": "14089045",
+    "name": "Thôn Liên Trung",
+    "verified": false
+  },
+  {
+    "code": "14089046",
+    "name": "Thôn Nam Thắng",
+    "verified": false
+  },
+  {
+    "code": "14089049",
+    "name": "Thôn Ngọc Liên",
+    "verified": false
+  },
+  {
+    "code": "14089043",
+    "name": "Thôn Phố Bùi Chu",
+    "verified": false
+  },
+  {
+    "code": "14089040",
+    "name": "Thôn Phú Linh",
+    "verified": false
+  },
+  {
+    "code": "14089054",
+    "name": "Thôn Tây",
+    "verified": false
+  },
+  {
+    "code": "14089050",
+    "name": "Thôn Tiền Phong",
+    "verified": false
+  },
+  {
+    "code": "14089044",
+    "name": "Thôn Trung Linh",
+    "verified": false
+  }
+]
