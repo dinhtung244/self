@@ -23,7 +23,7 @@ cookies.json
 **/.git/
 
 # Dependencies, caches and build artifacts
-node_modules/
+node_modules
 .venv/
 .venv-web/
 venv/
