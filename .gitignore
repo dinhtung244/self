@@ -1,0 +1,59 @@
+# Local secrets and authentication material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+credentials.json
+credentials*.json
+*service-account*.json
+secrets.json
+secrets.*
+cookies.txt
+cookies.json
+*storage_state*.json
+.aws/
+.ssh/
+.vercel/
+
+# Local Git histories (projects are included as ordinary directories)
+**/.git/
+
+# Dependencies, caches and build artifacts
+node_modules/
+.venv/
+.venv-web/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.next/
+*.egg-info/
+build/
+dist/
+.DS_Store
+*.log
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.tsbuildinfo
+.coverage
+htmlcov/
+
+# Downloaded datasets larger than GitHub's file limit
+/address/vietnam-261130-free.shp.zip
+/address/vietnam-250101.osm.pbf
+
+# Generated audit and embedding caches
+/address/audit/results/
+**/embedding_cache/
+*.bak
+# Duplicate source archive; extracted source is included.
+/address/vn-village-crawler.zip
